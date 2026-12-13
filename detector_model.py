@@ -46,6 +46,8 @@ class TrackResult:
     distractors: list[tuple[float, float, float, float]] = field(default_factory=list)
     mover_bbox: tuple[float, float, float, float] | None = None
     mover_active: bool = False
+    miss: int = 0
+    coasting: bool = False  # True when this frame is a prediction-only hold (no fresh detection)
 
 
 def _hann2d(sz: int) -> np.ndarray:
@@ -86,6 +88,30 @@ def _search_window(cw: float, ch: float, extra_margin: float = 0.0) -> tuple[int
 def _crop_context(arr: np.ndarray, cx: float, cy: float, cw: float, ch: float, extra_margin: float = 0.0) -> np.ndarray:
     pw, ph = _search_window(cw, ch, extra_margin=extra_margin)
     return cv2.getRectSubPix(arr, (pw, ph), (float(cx), float(cy)))
+
+
+def _crop_inside(arr: np.ndarray, cx: float, cy: float, cw: float, ch: float, extra_margin: float = 0.0) -> tuple[np.ndarray, float, float, int, int]:
+    """Search patch that is always a real crop of the frame (no border reflection).
+
+    `getRectSubPix` mirrors pixels at the frame border; a mirrored border is a strong
+    synthetic edge that MOSSE happily locks onto (recorded t-sessions: box climbing the
+    top/right frame edge). Shifting the window inside the frame removes that artifact.
+    Returns (patch, patch_center_x, patch_center_y, pw, ph).
+    """
+    H, W = arr.shape[:2]
+    pw, ph = _search_window(cw, ch, extra_margin=extra_margin)
+    pw, ph = min(max(16, pw), W), min(max(16, ph), H)
+    x_in = cx - pw * 0.5
+    y_in = cy - ph * 0.5
+    if x_in >= 0.0 and y_in >= 0.0 and x_in + pw <= W and y_in + ph <= H:
+        # Fully inside: keep the interpolated crop (matches the original PSR scale exactly).
+        return cv2.getRectSubPix(arr, (pw, ph), (float(cx), float(cy))), float(cx), float(cy), pw, ph
+    x0 = float(np.clip(cx - pw * 0.5, 0.0, max(0.0, W - pw)))
+    y0 = float(np.clip(cy - ph * 0.5, 0.0, max(0.0, H - ph)))
+    patch = arr[int(round(y0)) : int(round(y0)) + ph, int(round(x0)) : int(round(x0)) + pw]
+    if patch.shape[0] != ph or patch.shape[1] != pw:
+        patch = cv2.copyMakeBorder(patch, 0, ph - patch.shape[0], 0, pw - patch.shape[1], cv2.BORDER_REPLICATE)
+    return np.ascontiguousarray(patch), x0 + pw * 0.5, y0 + ph * 0.5, pw, ph
 
 
 def _mosse_psr(resp: np.ndarray, py: int, px: int) -> float:
@@ -161,6 +187,7 @@ class CustomObjectModel:
         self.approx_size_m: list[float] | None = None
         self.bbox = [0.0, 0.0, 0.0, 0.0]
         self.wh0 = (0.0, 0.0)
+        self.scale_s = 1.0  # slow, wh0-anchored object scale state (MOSSE is scale-invariant)
         self.miss = 0
         self.frame_idx = 0
         self.color_weight = 0.30
@@ -439,6 +466,29 @@ class CustomObjectModel:
         min_a, max_a = (0.30, 3.3) if rig in ("deformable", "articulated") else (0.38, 2.6)
         return (min_a * asp0) <= asp <= (max_a * asp0)
 
+    def _fit_track_box(self, w: float, h: float, frame_wh: tuple[int, int]) -> tuple[float, float]:
+        """Project a tracked box onto the admissible size/aspect manifold around `wh0`.
+
+        Stops the two recorded failure modes: box ballooning (area grew 17-21x, whole-frame
+        box at psr~5) and sliver collapse (35x164 -> 12x57). MOSSE resizes every patch to
+        48x48, so it cannot reject either on its own; the prior has to be explicit.
+        """
+        W_f, H_f = frame_wh
+        w0, h0 = max(12.0, self.wh0[0]), max(12.0, self.wh0[1])
+        rig = self.rigidity
+        cap = 3.0 if rig == "deformable" else 2.2
+        area_lo = 0.30 if rig == "deformable" else 0.35
+        asp_lo, asp_hi = (0.45, 2.2) if rig == "deformable" else (0.62, 1.6)
+        asp0 = w0 / h0
+        asp = float(np.clip(w / max(1.0, h), asp0 * asp_lo, asp0 * asp_hi))
+        a0 = w0 * h0
+        area = float(np.clip(w * h, area_lo * a0, cap * cap * a0))
+        h = float(np.sqrt(area / asp))
+        w = asp * h
+        w = float(np.clip(w, 12.0, max(12.0, min(cap * w0, W_f - 2.0))))
+        h = float(np.clip(h, 12.0, max(12.0, min(cap * h0, H_f - 2.0))))
+        return w, h
+
     def _frame_contour(self, x: float, y: float) -> np.ndarray | None:
         cnt = self.shape_guesser.last_cnt
         return None if cnt is None else (cnt.astype(np.float32) + np.array([[[x, y]]], dtype=np.float32)).astype(np.int32)
@@ -476,14 +526,15 @@ class CustomObjectModel:
         extra_margin = min(36.0, 0.35 * max(pred_w, pred_h), max(0.0, (self.physics.speed - 80.0) * dt * 1.4)) if self.physics.speed > 80.0 else 0.0
         best_r, best_psr, best_score_s, best_peak, best_sc = None, 0.0, -1e9, (PATCH_SZ // 2, PATCH_SZ // 2), 1.0
         best_pw, best_ph = _search_window(pred_w, pred_h, extra_margin=extra_margin)
+        best_pc = (pred_cx, pred_cy)
         for sc in scales:
-            pw_s, ph_s = _search_window(pred_w * sc, pred_h * sc, extra_margin=extra_margin)
-            pb = cv2.getRectSubPix(frame, (pw_s, ph_s), (float(pred_cx), float(pred_cy)))
+            pb, pcx, pcy, pw_s, ph_s = _crop_inside(frame, pred_cx, pred_cy, pred_w * sc, pred_h * sc, extra_margin=extra_margin)
             R, psr, peak = self._eval_mosse(pb)
             score_s = psr * (1.0 if sc == 1.0 else 0.985)
             if best_r is None or score_s > best_score_s:
                 best_r, best_psr, best_score_s, best_peak, best_sc = R, psr, score_s, peak, sc
                 best_pw, best_ph = pw_s, ph_s
+                best_pc = (pcx, pcy)
 
         py, px = best_peak
         half = PATCH_SZ / 2.0
@@ -497,8 +548,8 @@ class CustomObjectModel:
             if d > 1e-6:
                 sub_y = float(np.clip(0.5 * (best_r[py + 1, px] - best_r[py - 1, px]) / d, -0.5, 0.5))
 
-        m_cx = pred_cx + (px + sub_x - half) * (best_pw / PATCH_SZ)
-        m_cy = pred_cy + (py + sub_y - half) * (best_ph / PATCH_SZ)
+        m_cx = best_pc[0] + (px + sub_x - half) * (best_pw / PATCH_SZ)
+        m_cy = best_pc[1] + (py + sub_y - half) * (best_ph / PATCH_SZ)
 
         # Unoccluded sub-half rescue ONLY when center MOSSE PSR dips (e.g. hand gripping middle)
         grip_hit = None
@@ -529,8 +580,31 @@ class CustomObjectModel:
             new_cx = w_m * m_cx + (1.0 - w_m) * pred_cx
             new_cy = w_m * m_cy + (1.0 - w_m) * pred_cy
 
-        nw = float(np.clip(0.5 * w + 0.5 * (pred_w * best_sc), max(12.0, 0.25 * self.wh0[0]), min(float(W_f), 4.5 * self.wh0[0])))
-        nh = float(np.clip(0.5 * h + 0.5 * (pred_h * best_sc), max(12.0, 0.25 * self.wh0[1]), min(float(H_f), 4.5 * self.wh0[1])))
+        # Anchored scale: a per-frame multiplicative gain compounds (1.05^n -> 21x area in
+        # 60 frames, seen in t1/t10). Track one slow scale state, only move it on confident
+        # frames, and let the box follow it with bounded per-frame growth.
+        w0, h0 = max(12.0, self.wh0[0]), max(12.0, self.wh0[1])
+        meas_s = 0.5 * (w / w0) + 0.5 * (h / h0)
+        cap_s = 3.0 if rigidity == "deformable" else 2.2
+        if self.scale_adapt:
+            gain = 0.12 if best_psr >= 6.0 else 0.02
+            tgt_s = meas_s * (best_sc if best_psr >= 6.0 else 1.0)
+            self.scale_s = float(np.clip((1.0 - gain) * self.scale_s + gain * tgt_s, 0.45, cap_s))
+        else:
+            self.scale_s = float(np.clip(meas_s, 0.45, cap_s))
+        nw = float(np.clip(0.70 * w + 0.30 * w0 * self.scale_s, 12.0, min(float(W_f), cap_s * w0)))
+        nh = float(np.clip(0.70 * h + 0.30 * h0 * self.scale_s, 12.0, min(float(H_f), cap_s * h0)))
+        nw, nh = self._fit_track_box(nw, nh, (W_f, H_f))
+
+        # Implausible displacement gate: a 90 px/frame teleport onto a wall edge is not the
+        # subject. Only a strong correlation may move the lock further than physics allows.
+        jump = float(np.hypot(new_cx - pred_cx, new_cy - pred_cy))
+        gate = max(0.55 * max(nw, nh), 2.5 * self.physics.speed * dt + 12.0)
+        if jump > gate and best_psr < 7.0 and grip_hit is None:
+            self.miss += 1
+            self.last_psr, self.last_color, self.last_patch = best_psr, float(self.last_color), patch_sc
+            self.physics.damp_missed()
+            return None if self.miss > 8 else self._result(label, acp_st, sz_m, notes)
 
         # Distractor update & check
         wx1, wy1 = max(0, int(round(new_cx - 1.6 * nw))), max(0, int(round(new_cy - 1.6 * nh)))
@@ -571,9 +645,12 @@ class CustomObjectModel:
 
         if rigidity == "deformable" and fg_prob >= 0.48 and self.shape_guesser.last_cnt is not None:
             bx, by, bw, bh = cv2.boundingRect(self.shape_guesser.last_cnt)
-            if bw >= 14 and bh >= 14 and bw * bh >= 0.25 * nw * nh:
-                nw = float(np.clip(0.8 * nw + 0.2 * bw, 14.0, 2.8 * self.wh0[0]))
-                nh = float(np.clip(0.8 * nh + 0.2 * bh, 14.0, 2.8 * self.wh0[1]))
+            # Only a contour of comparable extent refines the box; a tiny fragment or a
+            # background contour must not drag the box wider (whole-frame ballooning case).
+            if bw >= 14 and bh >= 14 and 0.55 * nw * nh <= bw * bh <= 1.8 * nw * nh:
+                nw = float(np.clip(0.8 * nw + 0.2 * bw, 14.0, 3.0 * self.wh0[0]))
+                nh = float(np.clip(0.8 * nh + 0.2 * bh, 14.0, 3.0 * self.wh0[1]))
+                nw, nh = self._fit_track_box(nw, nh, (W_f, H_f))
                 nx, ny, nw, nh = clamp_bbox(0.85 * nx + 0.15 * (ix1 + bx), 0.85 * ny + 0.15 * (iy1 + by), nw, nh, W_f, H_f)
 
         grip_score = grip_hit[2] if grip_hit is not None else 0.0
@@ -586,10 +663,16 @@ class CustomObjectModel:
         ))
 
         if rigidity == "deformable":
-            good_lock = (best_psr >= 4.2) or (patch_sc >= 0.60 and fg_prob >= 0.40) or (fg_prob >= 0.58 and shape_sim >= 0.45)
+            # A deformable target may fold, so PSR alone is not enough evidence: t1 slid from the
+            # ceramic donut (col 0.59) onto bare table (col 0.32) at psr 7.2 and kept LOCKED.
+            good_lock = (
+                (best_psr >= 4.2 and fg_prob >= 0.42)
+                or (patch_sc >= 0.60 and fg_prob >= 0.40)
+                or (fg_prob >= 0.58 and shape_sim >= 0.45)
+            )
         else:
             good_lock = (
-                (best_psr >= 4.2)
+                (best_psr >= 4.2 and fg_prob >= 0.38)  # PSR alone let t1 park on bare table (col 0.32)
                 or (grip_score >= 0.56 and best_psr >= 2.2)
                 or (best_psr >= 3.2 and patch_sc >= 0.80 and fg_prob >= 0.35)
                 or (best_psr >= 2.6 and patch_sc >= 0.75 and fg_prob >= 0.60)
@@ -667,6 +750,8 @@ class CustomObjectModel:
             distractors=[t.bbox for t in self.distractors.tracks],
             mover_bbox=self.causal_mover.bbox if self.causal_mover.active else None,
             mover_active=self.causal_mover.active,
+            miss=int(self.miss),
+            coasting=self.miss > 0,
         )
 
     def _snapshot_locked(self) -> dict | None:
@@ -690,6 +775,11 @@ class CustomObjectModel:
     def snapshot_for_redetect(self) -> dict | None:
         with self._lock:
             return self._snapshot_locked()
+
+    def bbox_snapshot(self) -> tuple[float, float, float, float] | None:
+        """Thread-safe bbox read (the ACP trigger runs on the capture thread while update() mutates it)."""
+        with self._lock:
+            return tuple(self.bbox) if self.active else None
 
     def _template_proposals(self, small_bgr: np.ndarray, tpl_bgr: np.ndarray | None, scale: float, wh0: tuple[float, float]) -> list[tuple[float, float, float, float]]:
         """Multi-scale Edge+Gray template matching for achromatic/reflective targets."""
@@ -886,7 +976,10 @@ class CustomObjectModel:
             bx, by, bw, bh = cb
             inter = max(0.0, min(ax + aw, bx + bw) - max(ax, bx)) * max(0.0, min(ay + ah, by + bh) - max(ay, by))
             iou = inter / max(1e-6, aw * ah + bw * bh - inter)
-            accept = (self.miss > 0) or (iou < 0.35 and cand["psr"] >= 5.0 and cand["score"] > self.last_score + score_margin)
+            # A coasting lock may be rescued, but only by a candidate that is itself strong;
+            # otherwise a weak background hit silently hijacks a healthy track.
+            rescued = self.miss > 0 and cand["psr"] >= 4.2 and cand["score"] >= self.last_score - 0.10
+            accept = rescued or (iou < 0.35 and cand["psr"] >= 5.0 and cand["score"] > self.last_score + score_margin)
             if not accept:
                 return False
             self.bbox = list(cb)

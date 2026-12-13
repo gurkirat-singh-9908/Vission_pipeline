@@ -110,7 +110,10 @@ class VisionPipeline:
     def _trigger_acp(self, frame: np.ndarray, stats: dict, reason: str) -> bool:
         if self.acp is None or not self.model.active:
             return False
-        x, y, w, h = [int(round(v)) for v in self.model.bbox]
+        bbox = self.model.bbox_snapshot()
+        if bbox is None:
+            return False
+        x, y, w, h = [int(round(v)) for v in bbox]
         H, W = frame.shape[:2]
         x1, y1 = max(0, x), max(0, y)
         x2, y2 = min(W, x + max(1, w)), min(H, y + max(1, h))
@@ -300,7 +303,9 @@ def main():
             elif pipe.state == "LOCKED" and res is not None:
                 x, y, w, h = res.bbox
                 cx, cy = int(round(res.center_px[0])), int(round(res.center_px[1]))
-                cv2.rectangle(frame, (int(round(x)), int(round(y))), (int(round(x + w)), int(round(y + h))), (0, 255, 0), 2)
+                # Coasting = prediction-only hold (miss>0): visible but never a fresh detection
+                box_col = (0, 140, 255) if res.coasting else (0, 255, 0)
+                cv2.rectangle(frame, (int(round(x)), int(round(y))), (int(round(x + w)), int(round(y + h))), box_col, 1 if res.coasting else 2)
                 if res.contour is not None and len(res.contour) >= 3:
                     cv2.polylines(frame, [res.contour], True, (255, 255, 0), 1)
                 cv2.circle(frame, (cx, cy), 4, (0, 0, 255), -1)
@@ -327,7 +332,7 @@ def main():
                 _draw_pill(frame, f"{res.label} ({res.shape_guess}/{res.rigidity}) psr={res.psr:.1f} pat={res.patch_score:.2f}", int(round(x)), lbl_y, (0, 255, 0))
                 sz = f" ~{res.approx_size_m[0]*100:.0f}cm" if res.approx_size_m else ""
                 mot = "STATIC" if res.is_stationary else "MOVING"
-                left = f"LOCKED [{res.acp_status}]{sz}"
+                left = f"{'COAST' if res.coasting else 'LOCKED'} [{res.acp_status}]{sz}"
                 sub = f"{mot} shp={res.shape_sim:.2f} | s=save d=drop v=debug"
                 col = (0, 255, 0)
             else:

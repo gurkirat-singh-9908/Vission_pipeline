@@ -77,6 +77,7 @@ class TestRecorder:
                     "shp": round(res.shape_sim, 3),
                     "guess": res.shape_guess,
                     "static": res.is_stationary,
+                    "coast": bool(getattr(res, "coasting", False)),
                 })
             self.log_f.write(json.dumps(rec) + "\n")
         self.frame_idx += 1

@@ -687,6 +687,141 @@ class TestV2SelfLearningVision(unittest.TestCase):
         self.assertGreaterEqual(len(sg.bank), 2)
         self.assertTrue(np.allclose(sg.bank[0], anchor0))
 
+    def test_tracked_box_never_collapses_to_sliver(self):
+        """Reproduces test_20261213_184812 f892+: 35x164 bottle box collapsed to a 12x57 sliver
+        (0.12x area) and still reported LOCKED at psr 3.0-3.7, pat 0.96."""
+        H, W = 480, 640
+        bg = np.full((H, W, 3), (222, 226, 228), dtype=np.uint8)
+        bottle = np.full((164, 36, 3), (150, 152, 155), dtype=np.uint8)
+        cv2.rectangle(bottle, (2, 4), (20, 40), (95, 97, 100), -1)
+        cv2.line(bottle, (16, 10), (16, 158), (245, 245, 248), 3)
+
+        m = CustomObjectModel()
+        f0 = bg.copy()
+        f0[150:314, 300:336] = bottle
+        m.learn_from_roi(f0, (298, 148, 40, 168), "bottle")
+        w0, h0 = m.wh0
+        g_prev = cv2.cvtColor(f0, cv2.COLOR_BGR2GRAY)
+
+        for i in range(1, 12):
+            fi = bg.copy()
+            nx, ny = 300 + i * 6, 150 + i * 3
+            # Hand progressively covers the lower half: only the bottle shoulder/neck is left
+            fi[ny : ny + 164, nx : nx + 36] = bottle
+            cv2.rectangle(fi, (nx - 20, ny + 60), (nx + 56, ny + 200), (135, 165, 225), -1)
+            gi = cv2.cvtColor(fi, cv2.COLOR_BGR2GRAY)
+            res = m.update(g_prev, gi, fi, dt=0.033)
+            g_prev = gi
+            if res is not None and not res.coasting:
+                bw, bh = res.bbox[2], res.bbox[3]
+                self.assertGreaterEqual(bw * bh, 0.30 * w0 * h0 - 1.0)
+                self.assertGreaterEqual(bw, 0.42 * w0)
+                self.assertGreaterEqual(bh, 0.42 * h0)
+
+    def test_tracked_box_never_balloons(self):
+        """Reproduces t1 f413 / t10 f776: box grew to 21x area (whole frame) at psr~5, pat~0.97."""
+        H, W = 480, 640
+        bg = np.full((H, W, 3), (225, 228, 230), dtype=np.uint8)
+        bg[60:240, 60:300] = (40, 45, 50)  # large dark textured background block
+        obj = np.full((90, 48, 3), (200, 205, 210), dtype=np.uint8)
+        cv2.rectangle(obj, (6, 6), (40, 84), (120, 125, 130), 2)
+
+        pipe = VisionPipeline(use_acp=False)
+        try:
+            f0 = bg.copy()
+            f0[300:390, 380:428] = obj
+            pipe.select_roi(f0, (378, 298, 52, 94))
+            w0, h0 = pipe.model.wh0
+            for i in range(1, 25):
+                fi = bg.copy()
+                nx, ny = 380 + int(2 * np.sin(i / 3.0) * 10), 300 + i
+                fi[ny : ny + 90, nx : nx + 48] = obj
+                res = pipe.process_frame(fi, dt=0.066)
+                if res is not None:
+                    bw, bh = res.bbox[2], res.bbox[3]
+                    self.assertLessEqual(bw * bh, 2.25 * 2.25 * w0 * h0)
+                    self.assertLessEqual(abs(np.log((bw / bh) / (w0 / h0))), np.log(1.75))
+        finally:
+            pipe.close()
+
+    def test_no_border_lock_after_target_leaves_frame(self):
+        """Reproduces test_20261213_184812 f893-897: box ran off the top/right frame edge
+        (mirrored border is a synthetic edge) and was reported at y=-36."""
+        H, W = 360, 480
+        bg = np.full((H, W, 3), (228, 230, 232), dtype=np.uint8)
+        obj = np.full((80, 60, 3), (60, 70, 160), dtype=np.uint8)
+        cv2.line(obj, (8, 30), (52, 30), (240, 240, 245), 4)
+
+        pipe = VisionPipeline(use_acp=False)
+        try:
+            f0 = bg.copy()
+            f0[200:280, 300:360] = obj
+            pipe.select_roi(f0, (298, 198, 64, 84))
+            # Slide the target off the right edge, then keep it absent
+            for i in range(1, 14):
+                fi = bg.copy()
+                nx = 300 + i * 14
+                if nx < W:
+                    fi[200:280, nx : min(W, nx + 60)] = obj[:, : max(1, min(60, W - nx))]
+                res = pipe.process_frame(fi, dt=0.033)
+                if res is not None:
+                    x, y, w, h = res.bbox
+                    self.assertGreaterEqual(x, -0.5)
+                    self.assertGreaterEqual(y, -0.5)
+                    self.assertLessEqual(x + w, W + 0.5)
+                    self.assertLessEqual(y + h, H + 0.5)
+            # Target now fully absent: the lock must drop instead of parking on the border strip
+            for _ in range(10):
+                res = pipe.process_frame(bg.copy(), dt=0.033)
+                if res is not None:
+                    x, y, w, h = res.bbox
+                    self.assertGreaterEqual(x, -0.5)
+                    self.assertLessEqual(x + w, W + 0.5)
+            self.assertEqual(pipe.state, "SEARCHING")
+            self.assertIsNone(pipe.process_frame(bg.copy(), dt=0.033))
+        finally:
+            pipe.close()
+
+    def test_patch_score_drops_when_most_patches_missing(self):
+        """Mean-of-matched-patches scoring let a 1/9-patch match look like 0.95."""
+        H, W = 240, 320
+        roi = _striped_cloth_patch(60, 60)
+        gray_roi = cv2.cvtColor(roi, cv2.COLOR_BGR2GRAY)
+        _, chroma_roi = degraded_color_bins(roi)
+        pg = DeformablePatchGrid()
+        pg.init(roi, gray_roi, chroma_roi, np.ones(gray_roi.shape, dtype=np.uint8))
+        self.assertGreaterEqual(len(pg.patches), 6)
+
+        # Background where only a small 20x20 fragment of the pattern exists
+        scene = np.full((H, W, 3), 195, dtype=np.uint8)
+        scene[100:120, 150:170] = roi[20:40, 20:40]
+        gray_s = cv2.cvtColor(scene, cv2.COLOR_BGR2GRAY)
+        _, chroma_s = degraded_color_bins(scene)
+        _, _, score, _ = pg.track(gray_s, chroma_s, 160.0, 110.0, 60.0, 60.0, (60.0, 60.0))
+        self.assertLess(score, 0.70)
+
+    def test_coasting_flag_on_occlusion(self):
+        """Coasting frames must be flagged so 6D-pose consumers never trust a held box."""
+        H, W = 300, 400
+        bg = np.full((H, W, 3), 205, dtype=np.uint8)
+        patch = _striped_cloth_patch(56, 56)
+        m = CustomObjectModel()
+        f0 = bg.copy()
+        f0[120:176, 150:206] = patch
+        m.learn_from_roi(f0, (148, 118, 60, 60), "obj")
+        g_prev = cv2.cvtColor(f0, cv2.COLOR_BGR2GRAY)
+        g_bg = cv2.cvtColor(bg, cv2.COLOR_BGR2GRAY)
+        for _ in range(3):
+            res = m.update(g_prev, g_bg, bg, dt=0.033)
+            g_prev = g_bg
+        self.assertIsNotNone(res)
+        self.assertTrue(res.coasting)
+        self.assertGreaterEqual(res.miss, 1)
+        res2 = m.update(g_bg, cv2.cvtColor(f0, cv2.COLOR_BGR2GRAY), f0, dt=0.033)
+        self.assertIsNotNone(res2)
+        self.assertFalse(res2.coasting)
+        self.assertEqual(res2.miss, 0)
+
 
 if __name__ == "__main__":
     unittest.main()

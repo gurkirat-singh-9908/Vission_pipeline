@@ -30,7 +30,8 @@
 | `physics_motion.py` | `PhysicsTracker` (Kalman), `BackgroundMotionFilter`, `DistractorBank`, `CausalMover` |
 | `master_acp.py` | Asynchronous `agy acp` JSON-RPC client for object identification & physical priors |
 | `recorder.py` | Sequential `t1`..`tn` 60 s `.mp4` + `.jsonl` telemetry recorder |
-| `test_camera.py` | 25 headless unit & regression tests |
+| `replay.py` | Offline replay + metrics over `recordings/` (lock %, jumps, off-frame, PSR, box drift) |
+| `test_camera.py` | 30 headless unit & regression tests |
 | `STATE.md` | Current engineering state, key decisions, and next actions |
 | `recordings/` | Recorded real-world test sessions (`t1`..`t13` `.mp4` + `.jsonl` telemetry) |
 | `archive/` | Archived earlier prototypes |
@@ -40,14 +41,18 @@
 ## Quick Start & Verification
 
 ```bash
-# Run syntax check + 25 unit/regression tests
+# Run syntax check + 30 unit/regression tests
 python3 -m py_compile *.py && python3 -m unittest -v test_camera.py
+
+# Replay every recorded session offline and print tracking metrics
+python3 replay.py            # or: python3 replay.py t8 test_20261213_190937
 
 # Run live camera pipeline (/dev/video1)
 python3 camera.py
 ```
 
 ### Latest Verified Baseline
-- **Unit tests:** 25/25 passing (`test_camera.py`)
+- **Unit tests:** 30/30 passing (`test_camera.py`)
 - **CPU speed (640x480):** ~54.7 FPS (`18.30 ms/frame`)
 - **Recorded sessions:** `t1`–`t13` in `recordings/` (`t1`–`t9` headless replay verified with `oob=0`; `t10`–`t13` newly recorded for further analysis and Stage 2 tuning).
+- **Offline replay:** all 15 sessions replayed frame-by-frame (`replay.py`) as the Stage 1 regression metric; `TrackResult.coasting` marks prediction-only hold frames.

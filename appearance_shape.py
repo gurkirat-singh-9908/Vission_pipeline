@@ -432,7 +432,12 @@ class DeformablePatchGrid:
 
         if not votes_x:
             return pred_cx, pred_cy, 0.0, []
-        return float(np.median(votes_x)), float(np.median(votes_y)), float(np.mean(scores)), pts_vis
+        # Coverage-aware score: averaging only the matched patches let a 12x57 sliver of a
+        # 35x164 bottle score 0.95 (most patches simply never voted). Unmatched patches now
+        # count as 0 similarity, but partially occluded objects keep a usable score.
+        cov = len(votes_x) / max(1, len(self.patches))
+        score = float(np.mean(scores)) * (0.55 + 0.45 * cov)
+        return float(np.median(votes_x)), float(np.median(votes_y)), score, pts_vis
 
     def adapt(self, gray: np.ndarray, chroma_full: np.ndarray, cx: float, cy: float, cur_w: float, cur_h: float, init_wh: tuple[float, float], lr: float = 0.05):
         if not self.patches:
