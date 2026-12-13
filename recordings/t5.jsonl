@@ -1,0 +1,760 @@
+{"f": 0, "t": 0.002, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 1, "t": 0.06, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 2, "t": 0.129, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 3, "t": 0.197, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 4, "t": 0.261, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 5, "t": 0.328, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 6, "t": 0.397, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 7, "t": 0.46, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 8, "t": 0.529, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 9, "t": 0.592, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 10, "t": 0.66, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 11, "t": 0.729, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 12, "t": 0.793, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 13, "t": 0.86, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 14, "t": 0.929, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 15, "t": 0.992, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 16, "t": 1.06, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 17, "t": 1.128, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 18, "t": 1.193, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 19, "t": 1.26, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 20, "t": 1.324, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 21, "t": 1.391, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 22, "t": 1.46, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 23, "t": 1.524, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 24, "t": 1.592, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 25, "t": 1.661, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 26, "t": 1.724, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 27, "t": 1.792, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 28, "t": 1.857, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 29, "t": 1.924, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 30, "t": 1.992, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 31, "t": 2.056, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 32, "t": 2.124, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 33, "t": 2.192, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 34, "t": 2.256, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 35, "t": 2.324, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 36, "t": 2.388, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 37, "t": 2.424, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 38, "t": 2.488, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 39, "t": 2.556, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 40, "t": 2.624, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 41, "t": 2.689, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 42, "t": 2.756, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 43, "t": 2.824, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 44, "t": 2.888, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 45, "t": 2.956, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 46, "t": 3.02, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 47, "t": 3.088, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 48, "t": 3.156, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 49, "t": 3.221, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 50, "t": 3.288, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 51, "t": 3.356, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 52, "t": 3.42, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 53, "t": 3.488, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 54, "t": 3.553, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 55, "t": 3.588, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 56, "t": 3.652, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 57, "t": 3.72, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 58, "t": 3.788, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 59, "t": 3.852, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 60, "t": 3.92, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 61, "t": 3.988, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 62, "t": 4.052, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 63, "t": 4.12, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 64, "t": 4.184, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 65, "t": 4.22, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 66, "t": 4.284, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 67, "t": 4.352, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 68, "t": 4.42, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 69, "t": 4.484, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 70, "t": 4.552, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 71, "t": 4.62, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 72, "t": 4.684, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 73, "t": 4.752, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 74, "t": 4.816, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 75, "t": 4.884, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 76, "t": 4.953, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 77, "t": 5.016, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 78, "t": 5.084, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 79, "t": 5.152, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 80, "t": 5.216, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 81, "t": 5.284, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 82, "t": 5.352, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 83, "t": 5.416, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 84, "t": 5.485, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 85, "t": 5.548, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 86, "t": 5.616, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 87, "t": 5.684, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 88, "t": 5.748, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 89, "t": 5.816, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 90, "t": 5.885, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 91, "t": 5.948, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 92, "t": 6.016, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 93, "t": 6.08, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 94, "t": 6.148, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 95, "t": 6.216, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 96, "t": 6.28, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 97, "t": 6.348, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 98, "t": 6.416, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 99, "t": 6.48, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 100, "t": 6.548, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 101, "t": 6.612, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 102, "t": 6.785, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [255.4, 288.8, 36.3, 70.6], "psr": 15.17, "col": 0.542, "pat": 1.0, "shp": 0.743, "guess": "rectangle", "static": true}
+{"f": 103, "t": 6.81, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [256.1, 290.1, 35.0, 68.1], "psr": 14.9, "col": 0.541, "pat": 0.984, "shp": 0.932, "guess": "rectangle", "static": true}
+{"f": 104, "t": 6.868, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [257.5, 292.8, 32.1, 62.5], "psr": 14.27, "col": 0.541, "pat": 0.978, "shp": 0.969, "guess": "rectangle", "static": true}
+{"f": 105, "t": 6.933, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [258.2, 294.1, 30.6, 59.5], "psr": 13.99, "col": 0.541, "pat": 0.981, "shp": 0.961, "guess": "rectangle", "static": true}
+{"f": 106, "t": 7.002, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [258.8, 295.5, 29.2, 56.8], "psr": 14.51, "col": 0.54, "pat": 0.974, "shp": 0.969, "guess": "rectangle", "static": true}
+{"f": 107, "t": 7.07, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [260.2, 296.5, 28.0, 54.5], "psr": 14.49, "col": 0.54, "pat": 0.979, "shp": 0.96, "guess": "rectangle", "static": true}
+{"f": 108, "t": 7.13, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [260.0, 298.1, 27.1, 52.7], "psr": 14.17, "col": 0.54, "pat": 0.968, "shp": 0.975, "guess": "rectangle", "static": true}
+{"f": 109, "t": 7.203, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [260.4, 298.6, 26.2, 51.0], "psr": 14.18, "col": 0.54, "pat": 0.967, "shp": 0.981, "guess": "rectangle", "static": true}
+{"f": 110, "t": 7.266, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [260.5, 299.2, 25.5, 49.7], "psr": 14.82, "col": 0.54, "pat": 0.98, "shp": 0.97, "guess": "rectangle", "static": true}
+{"f": 111, "t": 7.334, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [260.7, 300.4, 24.9, 48.5], "psr": 14.59, "col": 0.54, "pat": 0.979, "shp": 0.978, "guess": "rectangle", "static": true}
+{"f": 112, "t": 7.402, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [260.5, 300.6, 24.4, 47.5], "psr": 14.8, "col": 0.54, "pat": 0.965, "shp": 0.971, "guess": "rectangle", "static": true}
+{"f": 113, "t": 7.466, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [260.9, 301.1, 24.0, 46.7], "psr": 14.35, "col": 0.54, "pat": 0.972, "shp": 0.958, "guess": "rectangle", "static": true}
+{"f": 114, "t": 7.533, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [260.8, 301.4, 23.6, 46.0], "psr": 14.34, "col": 0.54, "pat": 0.97, "shp": 0.945, "guess": "rectangle", "static": true}
+{"f": 115, "t": 7.602, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.4, 301.6, 23.3, 45.3], "psr": 14.75, "col": 0.54, "pat": 0.976, "shp": 0.988, "guess": "rectangle", "static": true}
+{"f": 116, "t": 7.666, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.0, 302.8, 23.0, 44.8], "psr": 14.59, "col": 0.54, "pat": 0.974, "shp": 0.971, "guess": "rectangle", "static": true}
+{"f": 117, "t": 7.734, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [260.9, 301.6, 22.8, 44.4], "psr": 14.42, "col": 0.54, "pat": 0.971, "shp": 0.967, "guess": "rectangle", "static": true}
+{"f": 118, "t": 7.798, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.1, 302.0, 22.6, 44.0], "psr": 13.67, "col": 0.54, "pat": 0.967, "shp": 0.957, "guess": "rectangle", "static": true}
+{"f": 119, "t": 7.829, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.3, 302.2, 22.5, 43.9], "psr": 14.81, "col": 0.54, "pat": 0.974, "shp": 0.927, "guess": "rectangle", "static": true}
+{"f": 120, "t": 7.897, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.4, 303.0, 22.4, 43.6], "psr": 14.4, "col": 0.54, "pat": 0.972, "shp": 0.943, "guess": "rectangle", "static": true}
+{"f": 121, "t": 7.966, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.2, 302.3, 22.3, 43.4], "psr": 15.05, "col": 0.54, "pat": 0.97, "shp": 0.967, "guess": "rectangle", "static": true}
+{"f": 122, "t": 8.033, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.7, 302.6, 22.2, 43.2], "psr": 14.74, "col": 0.54, "pat": 0.964, "shp": 0.953, "guess": "rectangle", "static": true}
+{"f": 123, "t": 8.097, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [260.8, 303.1, 22.1, 43.0], "psr": 15.1, "col": 0.54, "pat": 0.977, "shp": 0.968, "guess": "rectangle", "static": true}
+{"f": 124, "t": 8.166, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.2, 302.5, 22.0, 42.9], "psr": 13.93, "col": 0.54, "pat": 0.965, "shp": 0.979, "guess": "rectangle", "static": true}
+{"f": 125, "t": 8.235, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.3, 302.8, 22.0, 42.7], "psr": 14.92, "col": 0.54, "pat": 0.973, "shp": 0.94, "guess": "rectangle", "static": true}
+{"f": 126, "t": 8.298, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 302.9, 21.9, 42.6], "psr": 14.75, "col": 0.54, "pat": 0.973, "shp": 0.936, "guess": "rectangle", "static": true}
+{"f": 127, "t": 8.366, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.3, 302.9, 21.9, 42.6], "psr": 14.72, "col": 0.54, "pat": 0.976, "shp": 0.923, "guess": "rectangle", "static": true}
+{"f": 128, "t": 8.43, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.4, 303.4, 21.8, 42.5], "psr": 14.8, "col": 0.54, "pat": 0.984, "shp": 0.953, "guess": "rectangle", "static": true}
+{"f": 129, "t": 8.46, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.5, 303.0, 21.8, 42.5], "psr": 14.95, "col": 0.54, "pat": 0.972, "shp": 0.959, "guess": "rectangle", "static": true}
+{"f": 130, "t": 8.53, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.5, 303.0, 21.8, 42.4], "psr": 14.61, "col": 0.54, "pat": 0.972, "shp": 0.929, "guess": "rectangle", "static": true}
+{"f": 131, "t": 8.598, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 302.7, 21.8, 42.4], "psr": 14.6, "col": 0.54, "pat": 0.972, "shp": 0.928, "guess": "rectangle", "static": true}
+{"f": 132, "t": 8.666, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.4, 303.0, 21.7, 42.3], "psr": 15.0, "col": 0.54, "pat": 0.976, "shp": 0.897, "guess": "rectangle", "static": true}
+{"f": 133, "t": 8.73, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.5, 303.2, 21.7, 42.3], "psr": 14.76, "col": 0.54, "pat": 0.981, "shp": 0.963, "guess": "rectangle", "static": true}
+{"f": 134, "t": 8.798, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.5, 302.8, 21.7, 42.3], "psr": 14.44, "col": 0.54, "pat": 0.984, "shp": 0.914, "guess": "rectangle", "static": true}
+{"f": 135, "t": 8.865, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.5, 303.0, 21.7, 42.2], "psr": 15.0, "col": 0.54, "pat": 0.972, "shp": 0.914, "guess": "rectangle", "static": true}
+{"f": 136, "t": 8.93, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 303.1, 21.7, 42.2], "psr": 14.39, "col": 0.54, "pat": 0.973, "shp": 0.975, "guess": "rectangle", "static": true}
+{"f": 137, "t": 8.999, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.9, 303.3, 21.7, 42.2], "psr": 14.7, "col": 0.54, "pat": 0.973, "shp": 0.935, "guess": "rectangle", "static": true}
+{"f": 138, "t": 9.061, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 303.4, 21.7, 42.2], "psr": 14.34, "col": 0.54, "pat": 0.972, "shp": 0.964, "guess": "rectangle", "static": true}
+{"f": 139, "t": 9.13, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 303.4, 21.7, 42.2], "psr": 14.48, "col": 0.54, "pat": 0.978, "shp": 0.919, "guess": "rectangle", "static": true}
+{"f": 140, "t": 9.197, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.9, 303.3, 21.7, 42.2], "psr": 14.93, "col": 0.54, "pat": 0.975, "shp": 0.973, "guess": "rectangle", "static": true}
+{"f": 141, "t": 9.261, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.9, 303.4, 21.7, 42.2], "psr": 14.92, "col": 0.54, "pat": 0.975, "shp": 0.963, "guess": "rectangle", "static": true}
+{"f": 142, "t": 9.33, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.8, 303.5, 21.7, 42.1], "psr": 14.42, "col": 0.54, "pat": 0.974, "shp": 0.976, "guess": "rectangle", "static": true}
+{"f": 143, "t": 9.399, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.9, 303.5, 21.7, 42.1], "psr": 14.63, "col": 0.54, "pat": 0.979, "shp": 0.916, "guess": "rectangle", "static": true}
+{"f": 144, "t": 9.463, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 303.5, 21.7, 42.1], "psr": 14.84, "col": 0.54, "pat": 0.982, "shp": 0.96, "guess": "rectangle", "static": true}
+{"f": 145, "t": 9.53, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 303.4, 21.7, 42.1], "psr": 14.72, "col": 0.54, "pat": 0.97, "shp": 0.954, "guess": "rectangle", "static": true}
+{"f": 146, "t": 9.593, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 303.4, 21.6, 42.1], "psr": 14.79, "col": 0.54, "pat": 0.978, "shp": 0.915, "guess": "rectangle", "static": true}
+{"f": 147, "t": 9.625, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 303.4, 21.6, 42.1], "psr": 14.79, "col": 0.54, "pat": 0.977, "shp": 0.904, "guess": "rectangle", "static": true}
+{"f": 148, "t": 9.693, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 303.4, 21.6, 42.1], "psr": 14.56, "col": 0.54, "pat": 0.981, "shp": 0.957, "guess": "rectangle", "static": true}
+{"f": 149, "t": 9.762, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 303.7, 21.6, 42.1], "psr": 14.58, "col": 0.54, "pat": 0.975, "shp": 0.952, "guess": "rectangle", "static": true}
+{"f": 150, "t": 9.829, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.1, 303.5, 21.6, 42.1], "psr": 14.82, "col": 0.54, "pat": 0.975, "shp": 0.971, "guess": "rectangle", "static": true}
+{"f": 151, "t": 9.893, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 303.6, 21.6, 42.1], "psr": 14.53, "col": 0.54, "pat": 0.981, "shp": 0.917, "guess": "rectangle", "static": true}
+{"f": 152, "t": 9.961, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.9, 303.5, 21.6, 42.1], "psr": 14.9, "col": 0.54, "pat": 0.976, "shp": 0.964, "guess": "rectangle", "static": true}
+{"f": 153, "t": 10.028, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 304.0, 21.6, 42.1], "psr": 14.5, "col": 0.54, "pat": 0.975, "shp": 0.972, "guess": "rectangle", "static": true}
+{"f": 154, "t": 10.093, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 303.7, 21.6, 42.1], "psr": 14.5, "col": 0.54, "pat": 0.981, "shp": 0.968, "guess": "rectangle", "static": true}
+{"f": 155, "t": 10.161, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 303.7, 21.6, 42.1], "psr": 14.82, "col": 0.54, "pat": 0.981, "shp": 0.958, "guess": "rectangle", "static": true}
+{"f": 156, "t": 10.226, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 303.7, 21.6, 42.1], "psr": 14.87, "col": 0.54, "pat": 0.972, "shp": 0.957, "guess": "rectangle", "static": true}
+{"f": 157, "t": 10.257, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 303.7, 21.6, 42.1], "psr": 14.43, "col": 0.54, "pat": 0.979, "shp": 0.905, "guess": "rectangle", "static": true}
+{"f": 158, "t": 10.325, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.1, 303.7, 21.6, 42.1], "psr": 14.97, "col": 0.54, "pat": 0.984, "shp": 0.956, "guess": "rectangle", "static": true}
+{"f": 159, "t": 10.393, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.1, 303.7, 21.6, 42.1], "psr": 14.85, "col": 0.54, "pat": 0.972, "shp": 0.968, "guess": "rectangle", "static": true}
+{"f": 160, "t": 10.461, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.1, 303.7, 21.6, 42.1], "psr": 14.4, "col": 0.54, "pat": 0.977, "shp": 0.961, "guess": "rectangle", "static": true}
+{"f": 161, "t": 10.526, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.0, 303.6, 21.6, 42.1], "psr": 14.87, "col": 0.54, "pat": 0.985, "shp": 0.975, "guess": "rectangle", "static": true}
+{"f": 162, "t": 10.593, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [261.9, 303.5, 21.6, 42.1], "psr": 14.83, "col": 0.54, "pat": 0.976, "shp": 0.975, "guess": "rectangle", "static": true}
+{"f": 163, "t": 10.662, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.2, 303.7, 21.6, 42.1], "psr": 14.95, "col": 0.54, "pat": 0.972, "shp": 0.955, "guess": "rectangle", "static": true}
+{"f": 164, "t": 10.725, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.3, 304.1, 21.6, 42.1], "psr": 14.78, "col": 0.54, "pat": 0.98, "shp": 0.91, "guess": "rectangle", "static": true}
+{"f": 165, "t": 10.798, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.1, 304.1, 21.6, 42.1], "psr": 14.24, "col": 0.54, "pat": 0.979, "shp": 0.898, "guess": "rectangle", "static": true}
+{"f": 166, "t": 10.863, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.4, 303.9, 21.6, 42.1], "psr": 14.79, "col": 0.54, "pat": 0.974, "shp": 0.967, "guess": "rectangle", "static": true}
+{"f": 167, "t": 10.924, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.6, 303.5, 21.6, 42.1], "psr": 14.91, "col": 0.54, "pat": 0.978, "shp": 0.977, "guess": "rectangle", "static": true}
+{"f": 168, "t": 10.993, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.7, 304.0, 21.6, 42.1], "psr": 14.65, "col": 0.54, "pat": 0.979, "shp": 0.938, "guess": "rectangle", "static": true}
+{"f": 169, "t": 11.057, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.9, 303.7, 21.6, 42.1], "psr": 14.84, "col": 0.54, "pat": 0.974, "shp": 0.952, "guess": "rectangle", "static": true}
+{"f": 170, "t": 11.125, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.8, 304.4, 21.6, 42.1], "psr": 14.29, "col": 0.54, "pat": 0.978, "shp": 0.978, "guess": "rectangle", "static": true}
+{"f": 171, "t": 11.194, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.8, 304.0, 21.6, 42.1], "psr": 14.54, "col": 0.54, "pat": 0.975, "shp": 0.974, "guess": "rectangle", "static": true}
+{"f": 172, "t": 11.257, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.9, 303.9, 21.6, 42.1], "psr": 14.89, "col": 0.54, "pat": 0.976, "shp": 0.969, "guess": "rectangle", "static": true}
+{"f": 173, "t": 11.325, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.9, 304.1, 21.6, 42.1], "psr": 14.6, "col": 0.54, "pat": 0.975, "shp": 0.978, "guess": "rectangle", "static": true}
+{"f": 174, "t": 11.393, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.9, 303.9, 21.6, 42.1], "psr": 14.66, "col": 0.54, "pat": 0.982, "shp": 0.968, "guess": "rectangle", "static": true}
+{"f": 175, "t": 11.454, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.9, 304.0, 21.6, 42.1], "psr": 15.21, "col": 0.54, "pat": 0.974, "shp": 0.965, "guess": "rectangle", "static": true}
+{"f": 176, "t": 11.525, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.9, 303.9, 21.6, 42.1], "psr": 14.71, "col": 0.54, "pat": 0.977, "shp": 0.969, "guess": "rectangle", "static": true}
+{"f": 177, "t": 11.586, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.3, 21.6, 42.1], "psr": 14.18, "col": 0.54, "pat": 0.977, "shp": 0.968, "guess": "rectangle", "static": true}
+{"f": 178, "t": 11.655, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.0, 21.6, 42.1], "psr": 14.94, "col": 0.54, "pat": 0.979, "shp": 0.955, "guess": "rectangle", "static": true}
+{"f": 179, "t": 11.725, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.9, 304.0, 21.6, 42.1], "psr": 15.0, "col": 0.54, "pat": 0.976, "shp": 0.976, "guess": "rectangle", "static": true}
+{"f": 180, "t": 11.789, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.9, 304.1, 21.6, 42.1], "psr": 15.18, "col": 0.54, "pat": 0.98, "shp": 0.945, "guess": "rectangle", "static": true}
+{"f": 181, "t": 11.855, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.9, 304.0, 21.6, 42.1], "psr": 14.92, "col": 0.54, "pat": 0.984, "shp": 0.94, "guess": "rectangle", "static": true}
+{"f": 182, "t": 11.922, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.1, 21.6, 42.1], "psr": 14.84, "col": 0.54, "pat": 0.976, "shp": 0.952, "guess": "rectangle", "static": true}
+{"f": 183, "t": 11.989, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.0, 21.6, 42.1], "psr": 14.84, "col": 0.54, "pat": 0.983, "shp": 0.934, "guess": "rectangle", "static": true}
+{"f": 184, "t": 12.057, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.0, 21.6, 42.1], "psr": 14.87, "col": 0.54, "pat": 0.979, "shp": 0.964, "guess": "rectangle", "static": true}
+{"f": 185, "t": 12.121, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.0, 21.6, 42.1], "psr": 15.0, "col": 0.54, "pat": 0.982, "shp": 0.959, "guess": "rectangle", "static": true}
+{"f": 186, "t": 12.19, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.1, 21.6, 42.1], "psr": 14.7, "col": 0.54, "pat": 0.977, "shp": 0.954, "guess": "rectangle", "static": true}
+{"f": 187, "t": 12.258, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.0, 21.6, 42.1], "psr": 14.97, "col": 0.54, "pat": 0.982, "shp": 0.962, "guess": "rectangle", "static": true}
+{"f": 188, "t": 12.321, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.1, 21.6, 42.1], "psr": 14.63, "col": 0.54, "pat": 0.979, "shp": 0.975, "guess": "rectangle", "static": true}
+{"f": 189, "t": 12.389, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.2, 21.6, 42.1], "psr": 15.15, "col": 0.54, "pat": 0.979, "shp": 0.955, "guess": "rectangle", "static": true}
+{"f": 190, "t": 12.457, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.0, 21.6, 42.1], "psr": 15.02, "col": 0.54, "pat": 0.978, "shp": 0.976, "guess": "rectangle", "static": true}
+{"f": 191, "t": 12.522, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.0, 21.6, 42.1], "psr": 15.02, "col": 0.54, "pat": 0.979, "shp": 0.968, "guess": "rectangle", "static": true}
+{"f": 192, "t": 12.585, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.1, 21.6, 42.1], "psr": 14.67, "col": 0.54, "pat": 0.981, "shp": 0.953, "guess": "rectangle", "static": true}
+{"f": 193, "t": 12.652, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.9, 304.9, 21.6, 42.1], "psr": 14.97, "col": 0.54, "pat": 0.976, "shp": 0.914, "guess": "rectangle", "static": true}
+{"f": 194, "t": 12.685, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.9, 304.4, 21.6, 42.1], "psr": 14.92, "col": 0.54, "pat": 0.98, "shp": 0.935, "guess": "rectangle", "static": true}
+{"f": 195, "t": 12.753, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.9, 304.1, 21.6, 42.1], "psr": 14.57, "col": 0.54, "pat": 0.983, "shp": 0.938, "guess": "rectangle", "static": true}
+{"f": 196, "t": 12.822, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.9, 304.1, 21.6, 42.1], "psr": 14.89, "col": 0.54, "pat": 0.98, "shp": 0.956, "guess": "rectangle", "static": true}
+{"f": 197, "t": 12.888, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.1, 21.6, 42.1], "psr": 14.84, "col": 0.54, "pat": 0.978, "shp": 0.961, "guess": "rectangle", "static": true}
+{"f": 198, "t": 12.961, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.2, 21.6, 42.1], "psr": 14.7, "col": 0.54, "pat": 0.977, "shp": 0.964, "guess": "rectangle", "static": true}
+{"f": 199, "t": 13.019, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.2, 21.6, 42.1], "psr": 14.76, "col": 0.54, "pat": 0.98, "shp": 0.975, "guess": "rectangle", "static": true}
+{"f": 200, "t": 13.089, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.3, 21.6, 42.1], "psr": 14.5, "col": 0.54, "pat": 0.981, "shp": 0.929, "guess": "rectangle", "static": true}
+{"f": 201, "t": 13.15, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.4, 21.6, 42.1], "psr": 14.73, "col": 0.54, "pat": 0.98, "shp": 0.918, "guess": "rectangle", "static": true}
+{"f": 202, "t": 13.219, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.2, 21.6, 42.1], "psr": 14.89, "col": 0.54, "pat": 0.982, "shp": 0.971, "guess": "rectangle", "static": true}
+{"f": 203, "t": 13.29, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.1, 21.6, 42.1], "psr": 14.76, "col": 0.54, "pat": 0.974, "shp": 0.976, "guess": "rectangle", "static": true}
+{"f": 204, "t": 13.353, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.2, 21.6, 42.1], "psr": 14.76, "col": 0.54, "pat": 0.981, "shp": 0.969, "guess": "rectangle", "static": true}
+{"f": 205, "t": 13.422, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.2, 21.6, 42.1], "psr": 14.92, "col": 0.54, "pat": 0.973, "shp": 0.961, "guess": "rectangle", "static": true}
+{"f": 206, "t": 13.481, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.0, 21.6, 42.1], "psr": 14.92, "col": 0.54, "pat": 0.981, "shp": 0.935, "guess": "rectangle", "static": true}
+{"f": 207, "t": 13.553, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.2, 21.6, 42.1], "psr": 14.58, "col": 0.54, "pat": 0.977, "shp": 0.956, "guess": "rectangle", "static": true}
+{"f": 208, "t": 13.623, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.1, 21.6, 42.1], "psr": 14.69, "col": 0.54, "pat": 0.972, "shp": 0.947, "guess": "rectangle", "static": true}
+{"f": 209, "t": 13.682, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.2, 21.6, 42.1], "psr": 14.99, "col": 0.54, "pat": 0.977, "shp": 0.968, "guess": "rectangle", "static": true}
+{"f": 210, "t": 13.754, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.3, 21.6, 42.1], "psr": 14.64, "col": 0.54, "pat": 0.987, "shp": 0.974, "guess": "rectangle", "static": true}
+{"f": 211, "t": 13.817, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.7, 304.1, 21.6, 42.1], "psr": 14.58, "col": 0.54, "pat": 0.981, "shp": 0.974, "guess": "rectangle", "static": true}
+{"f": 212, "t": 13.85, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.3, 304.1, 21.6, 42.1], "psr": 14.83, "col": 0.54, "pat": 0.975, "shp": 0.941, "guess": "rectangle", "static": true}
+{"f": 213, "t": 13.918, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.5, 21.6, 42.1], "psr": 14.78, "col": 0.54, "pat": 0.979, "shp": 0.976, "guess": "rectangle", "static": true}
+{"f": 214, "t": 13.986, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.3, 21.6, 42.1], "psr": 14.43, "col": 0.54, "pat": 0.972, "shp": 0.965, "guess": "rectangle", "static": true}
+{"f": 215, "t": 14.053, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.2, 21.6, 42.1], "psr": 14.62, "col": 0.54, "pat": 0.977, "shp": 0.94, "guess": "rectangle", "static": true}
+{"f": 216, "t": 14.117, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.0, 304.3, 21.6, 42.1], "psr": 15.16, "col": 0.54, "pat": 0.981, "shp": 0.97, "guess": "rectangle", "static": true}
+{"f": 217, "t": 14.184, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 303.8, 21.6, 42.1], "psr": 14.47, "col": 0.54, "pat": 0.981, "shp": 0.97, "guess": "rectangle", "static": true}
+{"f": 218, "t": 14.254, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.5, 21.6, 42.1], "psr": 14.35, "col": 0.54, "pat": 0.976, "shp": 0.968, "guess": "rectangle", "static": true}
+{"f": 219, "t": 14.317, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.4, 21.6, 42.1], "psr": 14.93, "col": 0.54, "pat": 0.977, "shp": 0.95, "guess": "rectangle", "static": true}
+{"f": 220, "t": 14.386, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.2, 21.6, 42.1], "psr": 14.35, "col": 0.54, "pat": 0.98, "shp": 0.914, "guess": "rectangle", "static": true}
+{"f": 221, "t": 14.45, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.2, 21.6, 42.1], "psr": 15.21, "col": 0.54, "pat": 0.98, "shp": 0.969, "guess": "rectangle", "static": true}
+{"f": 222, "t": 14.481, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.1, 21.6, 42.1], "psr": 15.46, "col": 0.54, "pat": 0.979, "shp": 0.919, "guess": "rectangle", "static": true}
+{"f": 223, "t": 14.549, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.2, 21.6, 42.1], "psr": 14.92, "col": 0.54, "pat": 0.978, "shp": 0.916, "guess": "rectangle", "static": true}
+{"f": 224, "t": 14.618, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.2, 21.6, 42.1], "psr": 15.15, "col": 0.54, "pat": 0.978, "shp": 0.966, "guess": "rectangle", "static": true}
+{"f": 225, "t": 14.686, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.2, 21.6, 42.1], "psr": 14.89, "col": 0.54, "pat": 0.982, "shp": 0.967, "guess": "rectangle", "static": true}
+{"f": 226, "t": 14.75, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.2, 21.6, 42.1], "psr": 14.81, "col": 0.54, "pat": 0.977, "shp": 0.97, "guess": "rectangle", "static": true}
+{"f": 227, "t": 14.817, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.3, 21.6, 42.1], "psr": 15.03, "col": 0.54, "pat": 0.974, "shp": 0.954, "guess": "rectangle", "static": true}
+{"f": 228, "t": 14.886, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.6, 21.6, 42.1], "psr": 14.62, "col": 0.54, "pat": 0.979, "shp": 0.964, "guess": "rectangle", "static": true}
+{"f": 229, "t": 14.949, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.8, 21.6, 42.1], "psr": 14.97, "col": 0.54, "pat": 0.979, "shp": 0.976, "guess": "rectangle", "static": true}
+{"f": 230, "t": 15.017, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.3, 304.4, 21.6, 42.1], "psr": 14.48, "col": 0.54, "pat": 0.983, "shp": 0.94, "guess": "rectangle", "static": true}
+{"f": 231, "t": 15.081, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.3, 21.6, 42.1], "psr": 14.65, "col": 0.54, "pat": 0.975, "shp": 0.965, "guess": "rectangle", "static": true}
+{"f": 232, "t": 15.15, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.4, 21.6, 42.1], "psr": 14.48, "col": 0.54, "pat": 0.978, "shp": 0.975, "guess": "rectangle", "static": true}
+{"f": 233, "t": 15.217, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.2, 21.6, 42.1], "psr": 14.93, "col": 0.54, "pat": 0.978, "shp": 0.956, "guess": "rectangle", "static": true}
+{"f": 234, "t": 15.281, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.3, 21.6, 42.1], "psr": 14.61, "col": 0.54, "pat": 0.982, "shp": 0.972, "guess": "rectangle", "static": true}
+{"f": 235, "t": 15.349, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.2, 21.6, 42.1], "psr": 14.79, "col": 0.54, "pat": 0.975, "shp": 0.973, "guess": "rectangle", "static": true}
+{"f": 236, "t": 15.418, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.3, 21.6, 42.1], "psr": 14.58, "col": 0.54, "pat": 0.979, "shp": 0.974, "guess": "rectangle", "static": true}
+{"f": 237, "t": 15.481, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.3, 21.6, 42.1], "psr": 14.63, "col": 0.54, "pat": 0.973, "shp": 0.964, "guess": "rectangle", "static": true}
+{"f": 238, "t": 15.548, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.3, 21.6, 42.1], "psr": 14.52, "col": 0.54, "pat": 0.979, "shp": 0.961, "guess": "rectangle", "static": true}
+{"f": 239, "t": 15.618, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.5, 21.6, 42.1], "psr": 14.47, "col": 0.54, "pat": 0.978, "shp": 0.965, "guess": "rectangle", "static": true}
+{"f": 240, "t": 15.678, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.2, 21.6, 42.1], "psr": 14.97, "col": 0.54, "pat": 0.978, "shp": 0.973, "guess": "rectangle", "static": true}
+{"f": 241, "t": 15.746, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.4, 304.3, 21.6, 42.1], "psr": 14.91, "col": 0.54, "pat": 0.977, "shp": 0.94, "guess": "rectangle", "static": true}
+{"f": 242, "t": 15.814, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.9, 304.6, 21.6, 42.1], "psr": 14.67, "col": 0.54, "pat": 0.972, "shp": 0.968, "guess": "rectangle", "static": true}
+{"f": 243, "t": 15.881, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.4, 21.6, 42.1], "psr": 14.54, "col": 0.54, "pat": 0.972, "shp": 0.976, "guess": "rectangle", "static": true}
+{"f": 244, "t": 15.949, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.9, 21.6, 42.1], "psr": 14.73, "col": 0.54, "pat": 0.977, "shp": 0.949, "guess": "rectangle", "static": true}
+{"f": 245, "t": 16.013, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.5, 21.6, 42.1], "psr": 14.68, "col": 0.54, "pat": 0.976, "shp": 0.971, "guess": "rectangle", "static": true}
+{"f": 246, "t": 16.082, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.5, 21.6, 42.1], "psr": 14.93, "col": 0.54, "pat": 0.976, "shp": 0.977, "guess": "rectangle", "static": true}
+{"f": 247, "t": 16.149, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.5, 21.6, 42.1], "psr": 14.46, "col": 0.54, "pat": 0.978, "shp": 0.951, "guess": "rectangle", "static": true}
+{"f": 248, "t": 16.214, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.5, 21.6, 42.1], "psr": 14.74, "col": 0.54, "pat": 0.979, "shp": 0.971, "guess": "rectangle", "static": true}
+{"f": 249, "t": 16.281, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.4, 21.6, 42.1], "psr": 14.87, "col": 0.54, "pat": 0.981, "shp": 0.975, "guess": "rectangle", "static": true}
+{"f": 250, "t": 16.346, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.4, 21.6, 42.1], "psr": 14.75, "col": 0.54, "pat": 0.981, "shp": 0.954, "guess": "rectangle", "static": true}
+{"f": 251, "t": 16.414, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.4, 21.6, 42.1], "psr": 14.84, "col": 0.54, "pat": 0.985, "shp": 0.956, "guess": "rectangle", "static": true}
+{"f": 252, "t": 16.476, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.4, 21.6, 42.1], "psr": 14.9, "col": 0.54, "pat": 0.976, "shp": 0.91, "guess": "rectangle", "static": true}
+{"f": 253, "t": 16.546, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.4, 21.6, 42.1], "psr": 14.87, "col": 0.54, "pat": 0.975, "shp": 0.965, "guess": "rectangle", "static": true}
+{"f": 254, "t": 16.614, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.5, 21.6, 42.1], "psr": 14.77, "col": 0.54, "pat": 0.978, "shp": 0.968, "guess": "rectangle", "static": true}
+{"f": 255, "t": 16.681, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.5, 21.6, 42.1], "psr": 14.8, "col": 0.54, "pat": 0.975, "shp": 0.967, "guess": "rectangle", "static": true}
+{"f": 256, "t": 16.745, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.4, 21.6, 42.1], "psr": 14.69, "col": 0.54, "pat": 0.976, "shp": 0.959, "guess": "rectangle", "static": true}
+{"f": 257, "t": 16.813, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.1, 304.6, 21.6, 42.1], "psr": 14.51, "col": 0.54, "pat": 0.976, "shp": 0.924, "guess": "rectangle", "static": true}
+{"f": 258, "t": 16.877, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.6, 304.5, 21.6, 42.1], "psr": 14.96, "col": 0.54, "pat": 0.977, "shp": 0.952, "guess": "rectangle", "static": true}
+{"f": 259, "t": 16.909, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.4, 304.5, 21.6, 42.1], "psr": 14.69, "col": 0.54, "pat": 0.975, "shp": 0.958, "guess": "rectangle", "static": true}
+{"f": 260, "t": 16.977, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.3, 304.4, 21.6, 42.1], "psr": 14.75, "col": 0.54, "pat": 0.977, "shp": 0.979, "guess": "rectangle", "static": true}
+{"f": 261, "t": 17.045, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.4, 21.6, 42.1], "psr": 14.65, "col": 0.54, "pat": 0.973, "shp": 0.971, "guess": "rectangle", "static": true}
+{"f": 262, "t": 17.113, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.3, 304.5, 21.6, 42.1], "psr": 14.76, "col": 0.54, "pat": 0.978, "shp": 0.971, "guess": "rectangle", "static": true}
+{"f": 263, "t": 17.177, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.3, 304.5, 21.6, 42.1], "psr": 14.29, "col": 0.54, "pat": 0.977, "shp": 0.971, "guess": "rectangle", "static": true}
+{"f": 264, "t": 17.245, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.3, 304.4, 21.6, 42.1], "psr": 14.75, "col": 0.54, "pat": 0.981, "shp": 0.96, "guess": "rectangle", "static": true}
+{"f": 265, "t": 17.313, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [263.2, 304.4, 21.6, 42.1], "psr": 15.04, "col": 0.54, "pat": 0.976, "shp": 0.959, "guess": "rectangle", "static": true}
+{"f": 266, "t": 17.376, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.3, 304.5, 21.6, 42.1], "psr": 14.77, "col": 0.54, "pat": 0.978, "shp": 0.969, "guess": "rectangle", "static": true}
+{"f": 267, "t": 17.445, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.3, 304.5, 21.6, 42.1], "psr": 14.53, "col": 0.541, "pat": 0.976, "shp": 0.964, "guess": "rectangle", "static": true}
+{"f": 268, "t": 17.508, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.2, 304.5, 21.6, 42.1], "psr": 14.73, "col": 0.541, "pat": 0.97, "shp": 0.95, "guess": "rectangle", "static": true}
+{"f": 269, "t": 17.577, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.2, 304.5, 21.6, 42.1], "psr": 15.06, "col": 0.541, "pat": 0.974, "shp": 0.955, "guess": "rectangle", "static": true}
+{"f": 270, "t": 17.645, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.2, 304.5, 21.6, 42.1], "psr": 14.57, "col": 0.541, "pat": 0.983, "shp": 0.965, "guess": "rectangle", "static": true}
+{"f": 271, "t": 17.71, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.2, 304.5, 21.6, 42.1], "psr": 14.64, "col": 0.541, "pat": 0.982, "shp": 0.934, "guess": "rectangle", "static": true}
+{"f": 272, "t": 17.778, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.3, 304.4, 21.6, 42.1], "psr": 15.02, "col": 0.541, "pat": 0.98, "shp": 0.976, "guess": "rectangle", "static": true}
+{"f": 273, "t": 17.846, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.3, 304.5, 21.6, 42.1], "psr": 14.66, "col": 0.541, "pat": 0.975, "shp": 0.973, "guess": "rectangle", "static": true}
+{"f": 274, "t": 17.909, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.4, 304.5, 21.6, 42.1], "psr": 15.04, "col": 0.541, "pat": 0.978, "shp": 0.933, "guess": "rectangle", "static": true}
+{"f": 275, "t": 17.978, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.4, 304.4, 21.6, 42.1], "psr": 14.71, "col": 0.541, "pat": 0.979, "shp": 0.972, "guess": "rectangle", "static": true}
+{"f": 276, "t": 18.041, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.3, 304.5, 21.6, 42.1], "psr": 14.62, "col": 0.541, "pat": 0.981, "shp": 0.956, "guess": "rectangle", "static": true}
+{"f": 277, "t": 18.073, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.3, 303.7, 21.6, 42.1], "psr": 15.04, "col": 0.541, "pat": 0.979, "shp": 0.973, "guess": "rectangle", "static": true}
+{"f": 278, "t": 18.141, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.3, 304.1, 21.6, 42.1], "psr": 13.93, "col": 0.541, "pat": 0.976, "shp": 0.932, "guess": "rectangle", "static": true}
+{"f": 279, "t": 18.21, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.2, 304.3, 21.6, 42.1], "psr": 15.31, "col": 0.541, "pat": 0.976, "shp": 0.958, "guess": "rectangle", "static": true}
+{"f": 280, "t": 18.275, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.2, 304.4, 21.6, 42.1], "psr": 14.84, "col": 0.541, "pat": 0.978, "shp": 0.975, "guess": "rectangle", "static": true}
+{"f": 281, "t": 18.342, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.3, 304.5, 21.6, 42.1], "psr": 14.92, "col": 0.541, "pat": 0.974, "shp": 0.967, "guess": "rectangle", "static": true}
+{"f": 282, "t": 18.404, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.3, 304.5, 21.6, 42.1], "psr": 14.85, "col": 0.541, "pat": 0.98, "shp": 0.969, "guess": "rectangle", "static": true}
+{"f": 283, "t": 18.477, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.2, 304.6, 21.6, 42.1], "psr": 14.85, "col": 0.541, "pat": 0.978, "shp": 0.976, "guess": "rectangle", "static": true}
+{"f": 284, "t": 18.541, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.8, 304.4, 21.6, 42.1], "psr": 14.69, "col": 0.541, "pat": 0.98, "shp": 0.977, "guess": "rectangle", "static": true}
+{"f": 285, "t": 18.609, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.1, 304.5, 21.6, 42.1], "psr": 14.36, "col": 0.541, "pat": 0.982, "shp": 0.959, "guess": "rectangle", "static": true}
+{"f": 286, "t": 18.673, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.2, 304.8, 21.6, 42.1], "psr": 14.79, "col": 0.541, "pat": 0.978, "shp": 0.969, "guess": "rectangle", "static": true}
+{"f": 287, "t": 18.705, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.2, 304.5, 21.6, 42.1], "psr": 15.05, "col": 0.541, "pat": 0.977, "shp": 0.962, "guess": "rectangle", "static": true}
+{"f": 288, "t": 18.773, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.5, 304.5, 21.6, 42.1], "psr": 15.02, "col": 0.541, "pat": 0.973, "shp": 0.976, "guess": "rectangle", "static": true}
+{"f": 289, "t": 18.842, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.5, 304.1, 21.6, 42.1], "psr": 14.82, "col": 0.541, "pat": 0.973, "shp": 0.911, "guess": "rectangle", "static": true}
+{"f": 290, "t": 18.91, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.0, 304.4, 21.6, 42.1], "psr": 14.54, "col": 0.541, "pat": 0.979, "shp": 0.965, "guess": "rectangle", "static": true}
+{"f": 291, "t": 18.975, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.9, 304.5, 21.6, 42.1], "psr": 14.68, "col": 0.541, "pat": 0.978, "shp": 0.957, "guess": "rectangle", "static": true}
+{"f": 292, "t": 19.042, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.3, 304.4, 21.6, 42.1], "psr": 13.98, "col": 0.541, "pat": 0.978, "shp": 0.942, "guess": "rectangle", "static": true}
+{"f": 293, "t": 19.111, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.4, 304.5, 21.6, 42.1], "psr": 14.38, "col": 0.541, "pat": 0.979, "shp": 0.974, "guess": "rectangle", "static": true}
+{"f": 294, "t": 19.173, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.4, 304.6, 21.6, 42.1], "psr": 14.82, "col": 0.541, "pat": 0.977, "shp": 0.949, "guess": "rectangle", "static": true}
+{"f": 295, "t": 19.241, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.4, 304.7, 21.6, 42.1], "psr": 14.7, "col": 0.541, "pat": 0.979, "shp": 0.982, "guess": "rectangle", "static": true}
+{"f": 296, "t": 19.304, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.3, 304.5, 21.6, 42.1], "psr": 15.07, "col": 0.541, "pat": 0.974, "shp": 0.973, "guess": "rectangle", "static": true}
+{"f": 297, "t": 19.374, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.1, 304.7, 21.6, 42.1], "psr": 14.66, "col": 0.541, "pat": 0.98, "shp": 0.964, "guess": "rectangle", "static": true}
+{"f": 298, "t": 19.441, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.0, 304.7, 21.6, 42.1], "psr": 14.66, "col": 0.541, "pat": 0.977, "shp": 0.973, "guess": "rectangle", "static": true}
+{"f": 299, "t": 19.506, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.9, 304.6, 21.6, 42.1], "psr": 14.68, "col": 0.541, "pat": 0.979, "shp": 0.946, "guess": "rectangle", "static": true}
+{"f": 300, "t": 19.575, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.8, 304.4, 21.6, 42.1], "psr": 14.96, "col": 0.541, "pat": 0.981, "shp": 0.947, "guess": "rectangle", "static": true}
+{"f": 301, "t": 19.641, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.7, 304.5, 21.6, 42.1], "psr": 14.71, "col": 0.541, "pat": 0.983, "shp": 0.961, "guess": "rectangle", "static": true}
+{"f": 302, "t": 19.705, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.7, 304.5, 21.6, 42.1], "psr": 14.52, "col": 0.541, "pat": 0.978, "shp": 0.963, "guess": "rectangle", "static": true}
+{"f": 303, "t": 19.774, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.1, 304.4, 21.6, 42.1], "psr": 15.09, "col": 0.541, "pat": 0.977, "shp": 0.913, "guess": "rectangle", "static": true}
+{"f": 304, "t": 19.841, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.3, 304.4, 21.6, 42.1], "psr": 14.41, "col": 0.541, "pat": 0.98, "shp": 0.971, "guess": "rectangle", "static": true}
+{"f": 305, "t": 19.906, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.4, 304.4, 21.6, 42.1], "psr": 14.88, "col": 0.541, "pat": 0.979, "shp": 0.924, "guess": "rectangle", "static": true}
+{"f": 306, "t": 19.974, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.5, 304.4, 21.6, 42.1], "psr": 14.86, "col": 0.541, "pat": 0.98, "shp": 0.974, "guess": "rectangle", "static": true}
+{"f": 307, "t": 20.038, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.1, 304.5, 21.6, 42.1], "psr": 14.88, "col": 0.541, "pat": 0.979, "shp": 0.958, "guess": "rectangle", "static": true}
+{"f": 308, "t": 20.105, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.3, 304.7, 21.6, 42.1], "psr": 14.72, "col": 0.541, "pat": 0.978, "shp": 0.951, "guess": "rectangle", "static": true}
+{"f": 309, "t": 20.174, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.4, 304.4, 21.6, 42.1], "psr": 14.64, "col": 0.541, "pat": 0.98, "shp": 0.915, "guess": "rectangle", "static": true}
+{"f": 310, "t": 20.237, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.5, 304.4, 21.6, 42.1], "psr": 14.68, "col": 0.541, "pat": 0.976, "shp": 0.959, "guess": "rectangle", "static": true}
+{"f": 311, "t": 20.306, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.4, 304.3, 21.6, 42.1], "psr": 15.28, "col": 0.541, "pat": 0.978, "shp": 0.954, "guess": "rectangle", "static": true}
+{"f": 312, "t": 20.374, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.7, 304.2, 21.6, 42.1], "psr": 14.94, "col": 0.541, "pat": 0.976, "shp": 0.95, "guess": "rectangle", "static": true}
+{"f": 313, "t": 20.438, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.9, 304.1, 21.6, 42.1], "psr": 9.21, "col": 0.541, "pat": 0.972, "shp": 0.96, "guess": "rectangle", "static": true}
+{"f": 314, "t": 20.505, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.2, 303.9, 21.6, 42.1], "psr": 8.28, "col": 0.541, "pat": 0.979, "shp": 0.939, "guess": "rectangle", "static": true}
+{"f": 315, "t": 20.57, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.3, 304.0, 21.6, 42.1], "psr": 7.55, "col": 0.541, "pat": 0.975, "shp": 0.952, "guess": "rectangle", "static": true}
+{"f": 316, "t": 20.638, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.8, 303.9, 21.6, 42.1], "psr": 8.29, "col": 0.541, "pat": 0.977, "shp": 0.962, "guess": "rectangle", "static": true}
+{"f": 317, "t": 20.705, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.8, 303.7, 21.6, 42.1], "psr": 8.99, "col": 0.541, "pat": 0.972, "shp": 0.937, "guess": "rectangle", "static": true}
+{"f": 318, "t": 20.77, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.9, 303.7, 21.6, 42.1], "psr": 9.71, "col": 0.541, "pat": 0.971, "shp": 0.952, "guess": "rectangle", "static": true}
+{"f": 319, "t": 20.839, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.0, 303.8, 21.6, 42.1], "psr": 9.93, "col": 0.541, "pat": 0.974, "shp": 0.958, "guess": "rectangle", "static": true}
+{"f": 320, "t": 20.905, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [262.8, 303.9, 21.6, 42.1], "psr": 11.08, "col": 0.541, "pat": 0.975, "shp": 0.966, "guess": "rectangle", "static": true}
+{"f": 321, "t": 20.97, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [263.7, 303.8, 21.6, 42.1], "psr": 11.23, "col": 0.541, "pat": 0.98, "shp": 0.967, "guess": "rectangle", "static": true}
+{"f": 322, "t": 21.038, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [264.9, 303.2, 21.6, 42.1], "psr": 10.58, "col": 0.541, "pat": 0.97, "shp": 0.946, "guess": "rectangle", "static": true}
+{"f": 323, "t": 21.098, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [266.1, 303.5, 21.6, 42.1], "psr": 10.54, "col": 0.541, "pat": 0.969, "shp": 0.976, "guess": "rectangle", "static": false}
+{"f": 324, "t": 21.134, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [266.8, 303.1, 21.6, 42.1], "psr": 10.53, "col": 0.541, "pat": 0.967, "shp": 0.956, "guess": "rectangle", "static": false}
+{"f": 325, "t": 21.202, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [267.2, 303.9, 21.6, 42.1], "psr": 10.43, "col": 0.541, "pat": 0.975, "shp": 0.964, "guess": "rectangle", "static": true}
+{"f": 326, "t": 21.27, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [269.1, 303.3, 21.6, 42.1], "psr": 9.65, "col": 0.541, "pat": 0.978, "shp": 0.964, "guess": "rectangle", "static": false}
+{"f": 327, "t": 21.337, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [270.8, 303.1, 21.6, 42.1], "psr": 9.17, "col": 0.541, "pat": 0.975, "shp": 0.971, "guess": "rectangle", "static": false}
+{"f": 328, "t": 21.399, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [272.6, 301.1, 21.6, 42.1], "psr": 7.54, "col": 0.541, "pat": 0.974, "shp": 0.978, "guess": "rectangle", "static": false}
+{"f": 329, "t": 21.47, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [274.8, 299.2, 21.6, 42.1], "psr": 7.4, "col": 0.541, "pat": 0.97, "shp": 0.983, "guess": "rectangle", "static": false}
+{"f": 330, "t": 21.538, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [273.1, 295.9, 21.6, 42.1], "psr": 6.81, "col": 0.541, "pat": 0.959, "shp": 0.962, "guess": "rectangle", "static": false}
+{"f": 331, "t": 21.602, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [269.6, 291.4, 21.6, 42.1], "psr": 7.88, "col": 0.541, "pat": 0.967, "shp": 0.97, "guess": "rectangle", "static": false}
+{"f": 332, "t": 21.669, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [268.7, 286.9, 21.6, 42.1], "psr": 9.19, "col": 0.541, "pat": 0.958, "shp": 0.968, "guess": "rectangle", "static": false}
+{"f": 333, "t": 21.733, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [270.8, 279.2, 21.6, 42.1], "psr": 8.08, "col": 0.541, "pat": 0.957, "shp": 0.949, "guess": "rectangle", "static": false}
+{"f": 334, "t": 21.797, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [271.4, 268.3, 21.6, 42.1], "psr": 8.04, "col": 0.541, "pat": 0.959, "shp": 0.979, "guess": "rectangle", "static": false}
+{"f": 335, "t": 21.869, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [271.4, 255.7, 21.6, 42.1], "psr": 8.98, "col": 0.541, "pat": 0.96, "shp": 0.976, "guess": "rectangle", "static": false}
+{"f": 336, "t": 21.933, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [270.6, 243.4, 21.6, 42.1], "psr": 9.16, "col": 0.541, "pat": 0.952, "shp": 0.967, "guess": "rectangle", "static": false}
+{"f": 337, "t": 22.001, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [268.1, 229.2, 21.6, 42.1], "psr": 9.02, "col": 0.541, "pat": 0.963, "shp": 0.968, "guess": "rectangle", "static": false}
+{"f": 338, "t": 22.069, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [268.0, 216.3, 21.6, 42.1], "psr": 9.24, "col": 0.541, "pat": 0.955, "shp": 0.972, "guess": "rectangle", "static": false}
+{"f": 339, "t": 22.133, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [267.7, 205.2, 21.6, 42.1], "psr": 9.22, "col": 0.541, "pat": 0.962, "shp": 0.982, "guess": "rectangle", "static": false}
+{"f": 340, "t": 22.202, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [268.2, 195.6, 21.6, 42.1], "psr": 9.44, "col": 0.541, "pat": 0.969, "shp": 0.982, "guess": "rectangle", "static": false}
+{"f": 341, "t": 22.265, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [268.4, 186.0, 21.6, 42.1], "psr": 10.28, "col": 0.541, "pat": 0.965, "shp": 0.957, "guess": "rectangle", "static": false}
+{"f": 342, "t": 22.296, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [268.4, 181.6, 21.6, 42.1], "psr": 9.56, "col": 0.541, "pat": 0.965, "shp": 0.973, "guess": "rectangle", "static": false}
+{"f": 343, "t": 22.366, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [269.7, 168.8, 21.6, 42.1], "psr": 6.72, "col": 0.541, "pat": 0.964, "shp": 0.974, "guess": "rectangle", "static": false}
+{"f": 344, "t": 22.433, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 1, "bbox": [269.7, 168.8, 21.6, 42.1], "psr": 6.72, "col": 0.541, "pat": 0.964, "shp": 0.974, "guess": "rectangle", "static": false}
+{"f": 345, "t": 22.502, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [285.8, 150.6, 21.6, 42.1], "psr": 4.55, "col": 0.505, "pat": 0.951, "shp": 0.873, "guess": "polygon", "static": false}
+{"f": 346, "t": 22.567, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [291.6, 151.3, 21.6, 42.1], "psr": 7.58, "col": 0.507, "pat": 0.912, "shp": 0.86, "guess": "polygon", "static": false}
+{"f": 347, "t": 22.632, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [293.0, 151.1, 21.6, 42.1], "psr": 6.15, "col": 0.508, "pat": 0.935, "shp": 0.825, "guess": "polygon", "static": false}
+{"f": 348, "t": 22.702, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [290.9, 152.4, 21.6, 42.1], "psr": 5.67, "col": 0.497, "pat": 0.918, "shp": 0.767, "guess": "polygon", "static": false}
+{"f": 349, "t": 22.765, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [287.9, 153.2, 21.6, 42.1], "psr": 5.61, "col": 0.487, "pat": 0.911, "shp": 0.832, "guess": "irregular", "static": false}
+{"f": 350, "t": 22.834, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [283.0, 153.2, 21.6, 42.1], "psr": 5.62, "col": 0.446, "pat": 0.903, "shp": 0.717, "guess": "rectangle", "static": false}
+{"f": 351, "t": 22.898, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [277.1, 152.8, 21.6, 42.1], "psr": 5.98, "col": 0.435, "pat": 0.906, "shp": 0.868, "guess": "polygon", "static": false}
+{"f": 352, "t": 22.928, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [272.6, 152.8, 21.6, 42.1], "psr": 5.77, "col": 0.445, "pat": 0.919, "shp": 0.912, "guess": "rectangle", "static": false}
+{"f": 353, "t": 22.997, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [266.3, 153.0, 21.6, 42.1], "psr": 5.12, "col": 0.494, "pat": 0.946, "shp": 0.812, "guess": "polygon", "static": false}
+{"f": 354, "t": 23.065, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [254.8, 153.0, 21.6, 42.1], "psr": 5.06, "col": 0.525, "pat": 0.963, "shp": 0.847, "guess": "polygon", "static": false}
+{"f": 355, "t": 23.133, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [242.9, 152.3, 21.6, 42.1], "psr": 5.06, "col": 0.514, "pat": 0.933, "shp": 0.806, "guess": "irregular", "static": false}
+{"f": 356, "t": 23.197, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [231.7, 151.8, 21.6, 42.1], "psr": 4.33, "col": 0.497, "pat": 0.902, "shp": 0.785, "guess": "irregular", "static": false}
+{"f": 357, "t": 23.265, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 1, "bbox": [231.7, 151.8, 21.6, 42.1], "psr": 4.33, "col": 0.497, "pat": 0.902, "shp": 0.785, "guess": "polygon", "static": false}
+{"f": 358, "t": 23.332, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 2, "bbox": [231.7, 151.8, 21.6, 42.1], "psr": 4.33, "col": 0.497, "pat": 0.902, "shp": 0.785, "guess": "rectangle", "static": false}
+{"f": 359, "t": 23.396, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 3, "bbox": [231.7, 151.8, 21.6, 42.1], "psr": 4.33, "col": 0.497, "pat": 0.902, "shp": 0.785, "guess": "deformable", "static": false}
+{"f": 360, "t": 23.464, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 4, "bbox": [231.7, 151.8, 21.6, 42.1], "psr": 4.33, "col": 0.497, "pat": 0.902, "shp": 0.785, "guess": "deformable", "static": false}
+{"f": 361, "t": 23.529, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [189.3, 165.8, 21.6, 42.1], "psr": 4.28, "col": 0.341, "pat": 0.909, "shp": 0.866, "guess": "deformable", "static": false}
+{"f": 362, "t": 23.597, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [181.6, 179.2, 21.6, 42.1], "psr": 5.64, "col": 0.362, "pat": 0.858, "shp": 0.784, "guess": "irregular", "static": false}
+{"f": 363, "t": 23.665, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [167.9, 192.1, 21.6, 42.1], "psr": 5.03, "col": 0.367, "pat": 0.898, "shp": 0.771, "guess": "deformable", "static": false}
+{"f": 364, "t": 23.729, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [152.8, 206.5, 21.6, 42.1], "psr": 4.94, "col": 0.374, "pat": 0.914, "shp": 0.826, "guess": "deformable", "static": false}
+{"f": 365, "t": 23.793, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [131.5, 222.9, 21.6, 42.1], "psr": 4.5, "col": 0.379, "pat": 0.912, "shp": 0.762, "guess": "deformable", "static": false}
+{"f": 366, "t": 23.865, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [101.0, 245.3, 21.6, 42.1], "psr": 4.67, "col": 0.37, "pat": 0.904, "shp": 0.812, "guess": "polygon", "static": false}
+{"f": 367, "t": 23.929, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [69.3, 263.2, 21.6, 42.1], "psr": 4.73, "col": 0.38, "pat": 0.921, "shp": 0.736, "guess": "deformable", "static": false}
+{"f": 368, "t": 23.997, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 0, "bbox": [30.3, 283.3, 21.6, 42.1], "psr": 4.7, "col": 0.371, "pat": 0.921, "shp": 0.768, "guess": "deformable", "static": false}
+{"f": 369, "t": 24.056, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 1, "bbox": [30.3, 283.3, 21.6, 42.1], "psr": 4.7, "col": 0.371, "pat": 0.921, "shp": 0.768, "guess": "deformable", "static": false}
+{"f": 370, "t": 24.119, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 2, "bbox": [30.3, 283.3, 21.6, 42.1], "psr": 4.7, "col": 0.371, "pat": 0.921, "shp": 0.768, "guess": "deformable", "static": false}
+{"f": 371, "t": 24.186, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 3, "bbox": [30.3, 283.3, 21.6, 42.1], "psr": 4.7, "col": 0.371, "pat": 0.921, "shp": 0.768, "guess": "deformable", "static": false}
+{"f": 372, "t": 24.252, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 4, "bbox": [30.3, 283.3, 21.6, 42.1], "psr": 4.7, "col": 0.371, "pat": 0.921, "shp": 0.768, "guess": "deformable", "static": false}
+{"f": 373, "t": 24.325, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 5, "bbox": [30.3, 283.3, 21.6, 42.1], "psr": 4.7, "col": 0.371, "pat": 0.921, "shp": 0.768, "guess": "irregular", "static": false}
+{"f": 374, "t": 24.394, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 6, "bbox": [30.3, 283.3, 21.6, 42.1], "psr": 4.7, "col": 0.371, "pat": 0.921, "shp": 0.768, "guess": "polygon", "static": false}
+{"f": 375, "t": 24.457, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 7, "bbox": [30.3, 283.3, 21.6, 42.1], "psr": 4.7, "col": 0.371, "pat": 0.921, "shp": 0.768, "guess": "polygon", "static": false}
+{"f": 376, "t": 24.52, "state": "LOCKED", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 8, "bbox": [30.3, 283.3, 21.6, 42.1], "psr": 4.7, "col": 0.371, "pat": 0.921, "shp": 0.768, "guess": "polygon", "static": false}
+{"f": 377, "t": 24.587, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 9}
+{"f": 378, "t": 24.663, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 10}
+{"f": 379, "t": 24.729, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 11}
+{"f": 380, "t": 24.804, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 12}
+{"f": 381, "t": 24.845, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 13}
+{"f": 382, "t": 24.913, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 14}
+{"f": 383, "t": 24.978, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 15}
+{"f": 384, "t": 25.046, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 16}
+{"f": 385, "t": 25.114, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 17}
+{"f": 386, "t": 25.178, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 18}
+{"f": 387, "t": 25.247, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 19}
+{"f": 388, "t": 25.31, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 20}
+{"f": 389, "t": 25.377, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 21}
+{"f": 390, "t": 25.446, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 22}
+{"f": 391, "t": 25.51, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 23}
+{"f": 392, "t": 25.578, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 24}
+{"f": 393, "t": 25.647, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 25}
+{"f": 394, "t": 25.71, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 26}
+{"f": 395, "t": 25.776, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 27}
+{"f": 396, "t": 25.858, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 28}
+{"f": 397, "t": 25.91, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 29}
+{"f": 398, "t": 25.977, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 30}
+{"f": 399, "t": 26.042, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 31}
+{"f": 400, "t": 26.122, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 32}
+{"f": 401, "t": 26.178, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 33}
+{"f": 402, "t": 26.242, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 34}
+{"f": 403, "t": 26.31, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 35}
+{"f": 404, "t": 26.378, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 36}
+{"f": 405, "t": 26.441, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 37}
+{"f": 406, "t": 26.509, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 38}
+{"f": 407, "t": 26.573, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 39}
+{"f": 408, "t": 26.642, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 40}
+{"f": 409, "t": 26.71, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 41}
+{"f": 410, "t": 26.773, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 42}
+{"f": 411, "t": 26.842, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 43}
+{"f": 412, "t": 26.91, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 44}
+{"f": 413, "t": 26.973, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 45}
+{"f": 414, "t": 27.042, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 46}
+{"f": 415, "t": 27.106, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 47}
+{"f": 416, "t": 27.141, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 48}
+{"f": 417, "t": 27.206, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 49}
+{"f": 418, "t": 27.274, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 50}
+{"f": 419, "t": 27.341, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 51}
+{"f": 420, "t": 27.407, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 52}
+{"f": 421, "t": 27.473, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 53}
+{"f": 422, "t": 27.542, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 54}
+{"f": 423, "t": 27.605, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 55}
+{"f": 424, "t": 27.674, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 56}
+{"f": 425, "t": 27.738, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 57}
+{"f": 426, "t": 27.806, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 58}
+{"f": 427, "t": 27.874, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 59}
+{"f": 428, "t": 27.938, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 60}
+{"f": 429, "t": 28.018, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 61}
+{"f": 430, "t": 28.074, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 62}
+{"f": 431, "t": 28.138, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 63}
+{"f": 432, "t": 28.207, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 64}
+{"f": 433, "t": 28.27, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 65}
+{"f": 434, "t": 28.307, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 66}
+{"f": 435, "t": 28.371, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 67}
+{"f": 436, "t": 28.44, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 68}
+{"f": 437, "t": 28.505, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 69}
+{"f": 438, "t": 28.57, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 70}
+{"f": 439, "t": 28.638, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 71}
+{"f": 440, "t": 28.706, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 72}
+{"f": 441, "t": 28.77, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 73}
+{"f": 442, "t": 28.838, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 74}
+{"f": 443, "t": 28.901, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 75}
+{"f": 444, "t": 28.937, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 76}
+{"f": 445, "t": 29.001, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 77}
+{"f": 446, "t": 29.07, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 78}
+{"f": 447, "t": 29.137, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 79}
+{"f": 448, "t": 29.202, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 80}
+{"f": 449, "t": 29.269, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 81}
+{"f": 450, "t": 29.338, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 82}
+{"f": 451, "t": 29.402, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 83}
+{"f": 452, "t": 29.469, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 84}
+{"f": 453, "t": 29.534, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 85}
+{"f": 454, "t": 29.602, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 86}
+{"f": 455, "t": 29.669, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 87}
+{"f": 456, "t": 29.733, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 88}
+{"f": 457, "t": 29.802, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 89}
+{"f": 458, "t": 29.869, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 90}
+{"f": 459, "t": 29.933, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 91}
+{"f": 460, "t": 30.002, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 92}
+{"f": 461, "t": 30.07, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 93}
+{"f": 462, "t": 30.134, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 94}
+{"f": 463, "t": 30.202, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 95}
+{"f": 464, "t": 30.266, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 96}
+{"f": 465, "t": 30.334, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 97}
+{"f": 466, "t": 30.401, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 98}
+{"f": 467, "t": 30.465, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 99}
+{"f": 468, "t": 30.534, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 100}
+{"f": 469, "t": 30.602, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 101}
+{"f": 470, "t": 30.665, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 102}
+{"f": 471, "t": 30.734, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 103}
+{"f": 472, "t": 30.798, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 104}
+{"f": 473, "t": 30.866, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 105}
+{"f": 474, "t": 30.934, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 106}
+{"f": 475, "t": 30.998, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 107}
+{"f": 476, "t": 31.065, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 108}
+{"f": 477, "t": 31.133, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 109}
+{"f": 478, "t": 31.197, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 110}
+{"f": 479, "t": 31.265, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 111}
+{"f": 480, "t": 31.33, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 112}
+{"f": 481, "t": 31.365, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 113}
+{"f": 482, "t": 31.43, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 114}
+{"f": 483, "t": 31.498, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 115}
+{"f": 484, "t": 31.565, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 116}
+{"f": 485, "t": 31.629, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 117}
+{"f": 486, "t": 31.697, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 118}
+{"f": 487, "t": 31.765, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 119}
+{"f": 488, "t": 31.838, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 120}
+{"f": 489, "t": 31.897, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 121}
+{"f": 490, "t": 31.963, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 122}
+{"f": 491, "t": 32.029, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 123}
+{"f": 492, "t": 32.099, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 124}
+{"f": 493, "t": 32.163, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 125}
+{"f": 494, "t": 32.23, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 126}
+{"f": 495, "t": 32.296, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 127}
+{"f": 496, "t": 32.361, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 128}
+{"f": 497, "t": 32.43, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 129}
+{"f": 498, "t": 32.493, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 130}
+{"f": 499, "t": 32.529, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 131}
+{"f": 500, "t": 32.593, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 132}
+{"f": 501, "t": 32.661, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 133}
+{"f": 502, "t": 32.729, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 134}
+{"f": 503, "t": 32.806, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 135}
+{"f": 504, "t": 32.862, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 136}
+{"f": 505, "t": 32.929, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 137}
+{"f": 506, "t": 32.994, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 138}
+{"f": 507, "t": 33.062, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 139}
+{"f": 508, "t": 33.138, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 140}
+{"f": 509, "t": 33.16, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 141}
+{"f": 510, "t": 33.226, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 142}
+{"f": 511, "t": 33.293, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 143}
+{"f": 512, "t": 33.361, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 144}
+{"f": 513, "t": 33.426, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 145}
+{"f": 514, "t": 33.495, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 146}
+{"f": 515, "t": 33.562, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 147}
+{"f": 516, "t": 33.626, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 148}
+{"f": 517, "t": 33.694, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 149}
+{"f": 518, "t": 33.757, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 150}
+{"f": 519, "t": 33.825, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 151}
+{"f": 520, "t": 33.894, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 152}
+{"f": 521, "t": 33.958, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 153}
+{"f": 522, "t": 34.026, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 154}
+{"f": 523, "t": 34.094, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 155}
+{"f": 524, "t": 34.157, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 156}
+{"f": 525, "t": 34.226, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 157}
+{"f": 526, "t": 34.294, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 158}
+{"f": 527, "t": 34.358, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 159}
+{"f": 528, "t": 34.426, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 160}
+{"f": 529, "t": 34.503, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 161}
+{"f": 530, "t": 34.557, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 162}
+{"f": 531, "t": 34.639, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 163}
+{"f": 532, "t": 34.689, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 164}
+{"f": 533, "t": 34.758, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 165}
+{"f": 534, "t": 34.826, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 166}
+{"f": 535, "t": 34.889, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 167}
+{"f": 536, "t": 34.957, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 168}
+{"f": 537, "t": 35.022, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 169}
+{"f": 538, "t": 35.089, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 170}
+{"f": 539, "t": 35.159, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 171}
+{"f": 540, "t": 35.221, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 172}
+{"f": 541, "t": 35.289, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 173}
+{"f": 542, "t": 35.358, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 174}
+{"f": 543, "t": 35.422, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 175}
+{"f": 544, "t": 35.49, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 176}
+{"f": 545, "t": 35.554, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 177}
+{"f": 546, "t": 35.589, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 178}
+{"f": 547, "t": 35.654, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 179}
+{"f": 548, "t": 35.721, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 180}
+{"f": 549, "t": 35.789, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 181}
+{"f": 550, "t": 35.853, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 182}
+{"f": 551, "t": 35.922, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 183}
+{"f": 552, "t": 35.988, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 184}
+{"f": 553, "t": 36.054, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 185}
+{"f": 554, "t": 36.122, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 186}
+{"f": 555, "t": 36.186, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 187}
+{"f": 556, "t": 36.254, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 188}
+{"f": 557, "t": 36.321, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 189}
+{"f": 558, "t": 36.385, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 190}
+{"f": 559, "t": 36.453, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 191}
+{"f": 560, "t": 36.521, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 192}
+{"f": 561, "t": 36.586, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 193}
+{"f": 562, "t": 36.654, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 194}
+{"f": 563, "t": 36.718, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 195}
+{"f": 564, "t": 36.753, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 196}
+{"f": 565, "t": 36.817, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 197}
+{"f": 566, "t": 36.886, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 198}
+{"f": 567, "t": 36.966, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 199}
+{"f": 568, "t": 37.018, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 200}
+{"f": 569, "t": 37.085, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 201}
+{"f": 570, "t": 37.154, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 202}
+{"f": 571, "t": 37.218, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 203}
+{"f": 572, "t": 37.285, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 204}
+{"f": 573, "t": 37.349, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 205}
+{"f": 574, "t": 37.386, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 206}
+{"f": 575, "t": 37.449, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 207}
+{"f": 576, "t": 37.517, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 208}
+{"f": 577, "t": 37.586, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 209}
+{"f": 578, "t": 37.65, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 210}
+{"f": 579, "t": 37.718, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 211}
+{"f": 580, "t": 37.785, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 212}
+{"f": 581, "t": 37.849, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 213}
+{"f": 582, "t": 37.918, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 214}
+{"f": 583, "t": 37.982, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 215}
+{"f": 584, "t": 38.049, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 216}
+{"f": 585, "t": 38.118, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 217}
+{"f": 586, "t": 38.181, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 218}
+{"f": 587, "t": 38.25, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 219}
+{"f": 588, "t": 38.318, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 220}
+{"f": 589, "t": 38.395, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 221}
+{"f": 590, "t": 38.449, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 222}
+{"f": 591, "t": 38.517, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 223}
+{"f": 592, "t": 38.581, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 224}
+{"f": 593, "t": 38.65, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 225}
+{"f": 594, "t": 38.714, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 226}
+{"f": 595, "t": 38.782, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 227}
+{"f": 596, "t": 38.849, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 228}
+{"f": 597, "t": 38.914, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 229}
+{"f": 598, "t": 38.981, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 230}
+{"f": 599, "t": 39.049, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 231}
+{"f": 600, "t": 39.113, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 232}
+{"f": 601, "t": 39.182, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 233}
+{"f": 602, "t": 39.245, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 234}
+{"f": 603, "t": 39.314, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 235}
+{"f": 604, "t": 39.382, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 236}
+{"f": 605, "t": 39.446, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 237}
+{"f": 606, "t": 39.513, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 238}
+{"f": 607, "t": 39.581, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 239}
+{"f": 608, "t": 39.646, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 240}
+{"f": 609, "t": 39.726, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 241}
+{"f": 610, "t": 39.775, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 242}
+{"f": 611, "t": 39.813, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 243}
+{"f": 612, "t": 39.878, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 244}
+{"f": 613, "t": 39.945, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 245}
+{"f": 614, "t": 40.013, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 246}
+{"f": 615, "t": 40.077, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 247}
+{"f": 616, "t": 40.145, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 248}
+{"f": 617, "t": 40.216, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 249}
+{"f": 618, "t": 40.275, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 250}
+{"f": 619, "t": 40.346, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 251}
+{"f": 620, "t": 40.41, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 252}
+{"f": 621, "t": 40.478, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 253}
+{"f": 622, "t": 40.546, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 254}
+{"f": 623, "t": 40.61, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 255}
+{"f": 624, "t": 40.677, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 256}
+{"f": 625, "t": 40.746, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 257}
+{"f": 626, "t": 40.809, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 258}
+{"f": 627, "t": 40.878, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 259}
+{"f": 628, "t": 40.942, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 260}
+{"f": 629, "t": 40.977, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 261}
+{"f": 630, "t": 41.041, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 262}
+{"f": 631, "t": 41.11, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 263}
+{"f": 632, "t": 41.177, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 264}
+{"f": 633, "t": 41.242, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 265}
+{"f": 634, "t": 41.309, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 266}
+{"f": 635, "t": 41.377, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 267}
+{"f": 636, "t": 41.442, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 268}
+{"f": 637, "t": 41.522, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 269}
+{"f": 638, "t": 41.572, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 270}
+{"f": 639, "t": 41.608, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 271}
+{"f": 640, "t": 41.672, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 272}
+{"f": 641, "t": 41.742, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 273}
+{"f": 642, "t": 41.809, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 274}
+{"f": 643, "t": 41.873, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 275}
+{"f": 644, "t": 41.942, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 276}
+{"f": 645, "t": 42.009, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 277}
+{"f": 646, "t": 42.074, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 278}
+{"f": 647, "t": 42.14, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 279}
+{"f": 648, "t": 42.205, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 280}
+{"f": 649, "t": 42.273, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 281}
+{"f": 650, "t": 42.341, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 282}
+{"f": 651, "t": 42.406, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 283}
+{"f": 652, "t": 42.474, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 284}
+{"f": 653, "t": 42.557, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 285}
+{"f": 654, "t": 42.605, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 286}
+{"f": 655, "t": 42.671, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 287}
+{"f": 656, "t": 42.737, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 288}
+{"f": 657, "t": 42.772, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 289}
+{"f": 658, "t": 42.836, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 290}
+{"f": 659, "t": 42.906, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 291}
+{"f": 660, "t": 42.974, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 292}
+{"f": 661, "t": 43.052, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 293}
+{"f": 662, "t": 43.106, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 294}
+{"f": 663, "t": 43.174, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 295}
+{"f": 664, "t": 43.238, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 296}
+{"f": 665, "t": 43.306, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 297}
+{"f": 666, "t": 43.369, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 298}
+{"f": 667, "t": 43.405, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 299}
+{"f": 668, "t": 43.469, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 300}
+{"f": 669, "t": 43.551, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 301}
+{"f": 670, "t": 43.605, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 302}
+{"f": 671, "t": 43.67, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 303}
+{"f": 672, "t": 43.751, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 304}
+{"f": 673, "t": 43.804, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 305}
+{"f": 674, "t": 43.871, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 306}
+{"f": 675, "t": 43.938, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 307}
+{"f": 676, "t": 44.002, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 308}
+{"f": 677, "t": 44.069, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 309}
+{"f": 678, "t": 44.139, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 310}
+{"f": 679, "t": 44.202, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 311}
+{"f": 680, "t": 44.27, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 312}
+{"f": 681, "t": 44.337, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 313}
+{"f": 682, "t": 44.401, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 314}
+{"f": 683, "t": 44.47, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 315}
+{"f": 684, "t": 44.538, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 316}
+{"f": 685, "t": 44.601, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 317}
+{"f": 686, "t": 44.669, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 318}
+{"f": 687, "t": 44.734, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 319}
+{"f": 688, "t": 44.801, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 320}
+{"f": 689, "t": 44.869, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 321}
+{"f": 690, "t": 44.933, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 322}
+{"f": 691, "t": 45.014, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 323}
+{"f": 692, "t": 45.069, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 324}
+{"f": 693, "t": 45.133, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 325}
+{"f": 694, "t": 45.201, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 326}
+{"f": 695, "t": 45.265, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 327}
+{"f": 696, "t": 45.333, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 328}
+{"f": 697, "t": 45.401, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 329}
+{"f": 698, "t": 45.466, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 330}
+{"f": 699, "t": 45.534, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 331}
+{"f": 700, "t": 45.601, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 332}
+{"f": 701, "t": 45.666, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 333}
+{"f": 702, "t": 45.734, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 334}
+{"f": 703, "t": 45.798, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 335}
+{"f": 704, "t": 45.833, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 336}
+{"f": 705, "t": 45.897, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 337}
+{"f": 706, "t": 45.966, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 338}
+{"f": 707, "t": 46.033, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 339}
+{"f": 708, "t": 46.098, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 340}
+{"f": 709, "t": 46.178, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 341}
+{"f": 710, "t": 46.234, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 342}
+{"f": 711, "t": 46.298, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 343}
+{"f": 712, "t": 46.366, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 344}
+{"f": 713, "t": 46.431, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 345}
+{"f": 714, "t": 46.498, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 346}
+{"f": 715, "t": 46.567, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 347}
+{"f": 716, "t": 46.629, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 348}
+{"f": 717, "t": 46.698, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 349}
+{"f": 718, "t": 46.767, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 350}
+{"f": 719, "t": 46.83, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 351}
+{"f": 720, "t": 46.897, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 352}
+{"f": 721, "t": 46.962, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 353}
+{"f": 722, "t": 46.997, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 354}
+{"f": 723, "t": 47.061, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 355}
+{"f": 724, "t": 47.131, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 356}
+{"f": 725, "t": 47.199, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 357}
+{"f": 726, "t": 47.275, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 358}
+{"f": 727, "t": 47.329, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 359}
+{"f": 728, "t": 47.397, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 360}
+{"f": 729, "t": 47.461, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 361}
+{"f": 730, "t": 47.53, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 362}
+{"f": 731, "t": 47.595, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 363}
+{"f": 732, "t": 47.629, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 364}
+{"f": 733, "t": 47.694, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 365}
+{"f": 734, "t": 47.761, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 366}
+{"f": 735, "t": 47.829, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 367}
+{"f": 736, "t": 47.894, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 368}
+{"f": 737, "t": 47.961, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 369}
+{"f": 738, "t": 48.029, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 370}
+{"f": 739, "t": 48.093, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 371}
+{"f": 740, "t": 48.162, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 372}
+{"f": 741, "t": 48.226, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 373}
+{"f": 742, "t": 48.295, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 374}
+{"f": 743, "t": 48.362, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 375}
+{"f": 744, "t": 48.427, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 376}
+{"f": 745, "t": 48.494, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 377}
+{"f": 746, "t": 48.562, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 378}
+{"f": 747, "t": 48.626, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 379}
+{"f": 748, "t": 48.694, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 380}
+{"f": 749, "t": 48.762, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 381}
+{"f": 750, "t": 48.827, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 382}
+{"f": 751, "t": 48.893, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 383}
+{"f": 752, "t": 48.958, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 384}
+{"f": 753, "t": 49.026, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 385}
+{"f": 754, "t": 49.094, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 386}
+{"f": 755, "t": 49.158, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 387}
+{"f": 756, "t": 49.226, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 388}
+{"f": 757, "t": 49.293, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 389}
+{"f": 758, "t": 49.358, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 390}
+{"f": 759, "t": 49.425, "state": "SEARCHING", "label": "air conditioner remote control", "acp": "ready:air conditioner remote control", "miss": 391}

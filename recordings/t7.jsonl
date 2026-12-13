@@ -1,0 +1,922 @@
+{"f": 0, "t": 0.002, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 1, "t": 0.061, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 2, "t": 0.13, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 3, "t": 0.197, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 4, "t": 0.261, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 5, "t": 0.329, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 6, "t": 0.397, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 7, "t": 0.461, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 8, "t": 0.529, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 9, "t": 0.592, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 10, "t": 0.661, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 11, "t": 0.729, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 12, "t": 0.793, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 13, "t": 0.861, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 14, "t": 0.929, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 15, "t": 0.993, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 16, "t": 1.061, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 17, "t": 1.124, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 18, "t": 1.161, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 19, "t": 1.225, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 20, "t": 1.293, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 21, "t": 1.361, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 22, "t": 1.425, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 23, "t": 1.493, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 24, "t": 1.561, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 25, "t": 1.625, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 26, "t": 1.693, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 27, "t": 1.757, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 28, "t": 1.793, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 29, "t": 1.857, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 30, "t": 1.925, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 31, "t": 1.993, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 32, "t": 2.057, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 33, "t": 2.125, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 34, "t": 2.192, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 35, "t": 2.257, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 36, "t": 2.325, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 37, "t": 2.389, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 38, "t": 2.457, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 39, "t": 2.525, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 40, "t": 2.589, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 41, "t": 2.657, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 42, "t": 2.725, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 43, "t": 2.789, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 44, "t": 2.857, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 45, "t": 2.925, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 46, "t": 2.989, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 47, "t": 3.057, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 48, "t": 3.121, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 49, "t": 3.189, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 50, "t": 3.257, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 51, "t": 3.321, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 52, "t": 3.389, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 53, "t": 3.457, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 54, "t": 3.521, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 55, "t": 3.589, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 56, "t": 3.653, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 57, "t": 3.721, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 58, "t": 3.789, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 59, "t": 3.853, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 60, "t": 3.921, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 61, "t": 3.989, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 62, "t": 4.053, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 63, "t": 4.12, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 64, "t": 4.185, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 65, "t": 4.221, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 66, "t": 4.285, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 67, "t": 4.353, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 68, "t": 4.421, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 69, "t": 4.485, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 70, "t": 4.553, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 71, "t": 4.621, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 72, "t": 4.685, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 73, "t": 4.753, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 74, "t": 4.817, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 75, "t": 4.885, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 76, "t": 4.953, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 77, "t": 5.017, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 78, "t": 5.085, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 79, "t": 5.153, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 80, "t": 5.217, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 81, "t": 5.285, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 82, "t": 5.349, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 83, "t": 5.385, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 84, "t": 5.449, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 85, "t": 5.517, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 86, "t": 5.585, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 87, "t": 5.649, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 88, "t": 5.717, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 89, "t": 5.785, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 90, "t": 5.849, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 91, "t": 5.917, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 92, "t": 5.981, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 93, "t": 6.017, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 94, "t": 6.081, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 95, "t": 6.149, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 96, "t": 6.217, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 97, "t": 6.281, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 98, "t": 6.349, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 99, "t": 6.416, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 100, "t": 6.481, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 101, "t": 6.549, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 102, "t": 6.613, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 103, "t": 6.681, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 104, "t": 6.749, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 105, "t": 6.813, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 106, "t": 6.881, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 107, "t": 6.951, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 108, "t": 7.013, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 109, "t": 7.084, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 110, "t": 7.149, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 111, "t": 7.213, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 112, "t": 7.281, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 113, "t": 7.345, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 114, "t": 7.413, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 115, "t": 7.481, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 116, "t": 7.545, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 117, "t": 7.613, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 118, "t": 7.681, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 119, "t": 7.745, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 120, "t": 7.813, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 121, "t": 7.877, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 122, "t": 7.945, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 123, "t": 8.013, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 124, "t": 8.077, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 125, "t": 8.145, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 126, "t": 8.343, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [243.0, 327.8, 48.0, 46.0], "psr": 14.43, "col": 0.545, "pat": 1.0, "shp": 0.744, "guess": "polygon", "static": true}
+{"f": 127, "t": 8.368, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [243.0, 327.2, 48.0, 46.0], "psr": 14.26, "col": 0.546, "pat": 0.973, "shp": 0.829, "guess": "polygon", "static": true}
+{"f": 128, "t": 8.431, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [243.0, 327.3, 48.0, 46.0], "psr": 14.58, "col": 0.543, "pat": 0.969, "shp": 0.873, "guess": "irregular", "static": true}
+{"f": 129, "t": 8.498, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [243.0, 327.4, 48.0, 46.0], "psr": 14.38, "col": 0.541, "pat": 0.976, "shp": 0.907, "guess": "irregular", "static": true}
+{"f": 130, "t": 8.567, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [243.0, 326.3, 48.0, 46.0], "psr": 14.33, "col": 0.541, "pat": 0.978, "shp": 0.884, "guess": "irregular", "static": true}
+{"f": 131, "t": 8.631, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [243.0, 327.2, 48.0, 46.0], "psr": 14.29, "col": 0.542, "pat": 0.978, "shp": 0.876, "guess": "irregular", "static": true}
+{"f": 132, "t": 8.701, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [243.0, 328.3, 48.0, 46.0], "psr": 14.42, "col": 0.541, "pat": 0.976, "shp": 0.916, "guess": "irregular", "static": true}
+{"f": 133, "t": 8.768, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.9, 329.2, 48.0, 46.0], "psr": 14.47, "col": 0.545, "pat": 0.976, "shp": 0.883, "guess": "polygon", "static": true}
+{"f": 134, "t": 8.832, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.9, 330.4, 48.0, 46.0], "psr": 14.61, "col": 0.543, "pat": 0.979, "shp": 0.928, "guess": "polygon", "static": true}
+{"f": 135, "t": 8.901, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.8, 331.1, 48.0, 46.0], "psr": 14.75, "col": 0.547, "pat": 0.985, "shp": 0.86, "guess": "polygon", "static": true}
+{"f": 136, "t": 8.97, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 331.7, 48.0, 46.0], "psr": 14.55, "col": 0.552, "pat": 0.978, "shp": 0.892, "guess": "polygon", "static": true}
+{"f": 137, "t": 9.034, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 332.9, 48.0, 46.0], "psr": 14.67, "col": 0.547, "pat": 0.977, "shp": 0.918, "guess": "polygon", "static": true}
+{"f": 138, "t": 9.097, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 334.3, 48.0, 46.0], "psr": 14.61, "col": 0.544, "pat": 0.976, "shp": 0.839, "guess": "irregular", "static": false}
+{"f": 139, "t": 9.165, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 334.5, 48.0, 46.0], "psr": 14.53, "col": 0.546, "pat": 0.981, "shp": 0.926, "guess": "polygon", "static": true}
+{"f": 140, "t": 9.233, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 333.6, 48.0, 46.0], "psr": 14.31, "col": 0.551, "pat": 0.979, "shp": 0.845, "guess": "polygon", "static": true}
+{"f": 141, "t": 9.303, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 333.1, 48.0, 46.0], "psr": 14.59, "col": 0.545, "pat": 0.978, "shp": 0.901, "guess": "polygon", "static": true}
+{"f": 142, "t": 9.365, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 333.2, 48.0, 46.0], "psr": 14.48, "col": 0.544, "pat": 0.981, "shp": 0.886, "guess": "polygon", "static": true}
+{"f": 143, "t": 9.433, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 334.6, 48.0, 46.0], "psr": 14.3, "col": 0.55, "pat": 0.977, "shp": 0.892, "guess": "polygon", "static": true}
+{"f": 144, "t": 9.501, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 336.3, 48.0, 46.0], "psr": 14.45, "col": 0.548, "pat": 0.977, "shp": 0.907, "guess": "polygon", "static": false}
+{"f": 145, "t": 9.566, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 336.5, 48.0, 46.0], "psr": 14.55, "col": 0.543, "pat": 0.981, "shp": 0.867, "guess": "irregular", "static": true}
+{"f": 146, "t": 9.633, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 336.2, 48.0, 46.0], "psr": 14.62, "col": 0.549, "pat": 0.979, "shp": 0.875, "guess": "polygon", "static": true}
+{"f": 147, "t": 9.698, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 337.1, 48.0, 46.0], "psr": 14.67, "col": 0.545, "pat": 0.982, "shp": 0.912, "guess": "polygon", "static": true}
+{"f": 148, "t": 9.766, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 337.7, 48.0, 46.0], "psr": 14.75, "col": 0.549, "pat": 0.979, "shp": 0.929, "guess": "polygon", "static": true}
+{"f": 149, "t": 9.833, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 337.6, 48.0, 46.0], "psr": 14.8, "col": 0.546, "pat": 0.979, "shp": 0.882, "guess": "irregular", "static": true}
+{"f": 150, "t": 9.897, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 337.7, 48.0, 46.0], "psr": 14.71, "col": 0.547, "pat": 0.98, "shp": 0.91, "guess": "polygon", "static": true}
+{"f": 151, "t": 9.965, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 337.6, 48.0, 46.0], "psr": 14.76, "col": 0.548, "pat": 0.983, "shp": 0.857, "guess": "polygon", "static": true}
+{"f": 152, "t": 10.033, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 337.5, 48.0, 46.0], "psr": 14.59, "col": 0.548, "pat": 0.98, "shp": 0.853, "guess": "polygon", "static": true}
+{"f": 153, "t": 10.097, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 337.9, 48.0, 46.0], "psr": 14.78, "col": 0.546, "pat": 0.977, "shp": 0.841, "guess": "irregular", "static": true}
+{"f": 154, "t": 10.165, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 338.0, 48.0, 46.0], "psr": 14.53, "col": 0.55, "pat": 0.982, "shp": 0.916, "guess": "polygon", "static": true}
+{"f": 155, "t": 10.229, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.8, 338.3, 48.0, 46.0], "psr": 14.73, "col": 0.546, "pat": 0.984, "shp": 0.835, "guess": "irregular", "static": true}
+{"f": 156, "t": 10.26, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.9, 338.4, 48.0, 46.0], "psr": 14.83, "col": 0.546, "pat": 0.981, "shp": 0.87, "guess": "polygon", "static": true}
+{"f": 157, "t": 10.328, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.8, 338.4, 48.0, 46.0], "psr": 14.73, "col": 0.548, "pat": 0.978, "shp": 0.891, "guess": "irregular", "static": true}
+{"f": 158, "t": 10.398, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 338.1, 48.0, 46.0], "psr": 14.72, "col": 0.549, "pat": 0.98, "shp": 0.868, "guess": "polygon", "static": true}
+{"f": 159, "t": 10.466, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 338.5, 48.0, 46.0], "psr": 14.68, "col": 0.545, "pat": 0.976, "shp": 0.884, "guess": "irregular", "static": true}
+{"f": 160, "t": 10.53, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 338.5, 48.0, 46.0], "psr": 14.72, "col": 0.552, "pat": 0.981, "shp": 0.899, "guess": "polygon", "static": true}
+{"f": 161, "t": 10.598, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.3, 48.0, 46.0], "psr": 14.62, "col": 0.55, "pat": 0.979, "shp": 0.857, "guess": "polygon", "static": true}
+{"f": 162, "t": 10.666, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.3, 48.0, 46.0], "psr": 14.83, "col": 0.545, "pat": 0.98, "shp": 0.883, "guess": "polygon", "static": true}
+{"f": 163, "t": 10.73, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.5, 48.0, 46.0], "psr": 14.7, "col": 0.542, "pat": 0.979, "shp": 0.909, "guess": "irregular", "static": true}
+{"f": 164, "t": 10.797, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.68, "col": 0.547, "pat": 0.982, "shp": 0.854, "guess": "polygon", "static": true}
+{"f": 165, "t": 10.861, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.3, 48.0, 46.0], "psr": 14.73, "col": 0.544, "pat": 0.981, "shp": 0.879, "guess": "polygon", "static": true}
+{"f": 166, "t": 10.93, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.2, 48.0, 46.0], "psr": 14.72, "col": 0.545, "pat": 0.983, "shp": 0.9, "guess": "polygon", "static": true}
+{"f": 167, "t": 10.997, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.7, 48.0, 46.0], "psr": 14.59, "col": 0.55, "pat": 0.98, "shp": 0.857, "guess": "polygon", "static": true}
+{"f": 168, "t": 11.061, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.8, 48.0, 46.0], "psr": 14.83, "col": 0.555, "pat": 0.984, "shp": 0.912, "guess": "polygon", "static": true}
+{"f": 169, "t": 11.129, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.68, "col": 0.548, "pat": 0.976, "shp": 0.903, "guess": "polygon", "static": true}
+{"f": 170, "t": 11.196, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.0, 48.0, 46.0], "psr": 14.8, "col": 0.549, "pat": 0.989, "shp": 0.87, "guess": "polygon", "static": true}
+{"f": 171, "t": 11.26, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 337.7, 48.0, 46.0], "psr": 14.88, "col": 0.551, "pat": 0.985, "shp": 0.853, "guess": "polygon", "static": true}
+{"f": 172, "t": 11.329, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.0, 48.0, 46.0], "psr": 14.68, "col": 0.55, "pat": 0.982, "shp": 0.9, "guess": "polygon", "static": true}
+{"f": 173, "t": 11.392, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.2, 338.1, 48.0, 46.0], "psr": 14.59, "col": 0.551, "pat": 0.988, "shp": 0.902, "guess": "polygon", "static": true}
+{"f": 174, "t": 11.425, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.2, 337.9, 48.0, 46.0], "psr": 14.56, "col": 0.55, "pat": 0.985, "shp": 0.907, "guess": "polygon", "static": true}
+{"f": 175, "t": 11.493, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.1, 337.4, 48.0, 46.0], "psr": 14.59, "col": 0.548, "pat": 0.979, "shp": 0.874, "guess": "polygon", "static": true}
+{"f": 176, "t": 11.561, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 337.8, 48.0, 46.0], "psr": 14.64, "col": 0.551, "pat": 0.982, "shp": 0.92, "guess": "polygon", "static": true}
+{"f": 177, "t": 11.63, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.81, "col": 0.546, "pat": 0.981, "shp": 0.906, "guess": "polygon", "static": true}
+{"f": 178, "t": 11.694, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 337.8, 48.0, 46.0], "psr": 14.63, "col": 0.554, "pat": 0.981, "shp": 0.871, "guess": "polygon", "static": true}
+{"f": 179, "t": 11.761, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 337.4, 48.0, 46.0], "psr": 14.53, "col": 0.551, "pat": 0.98, "shp": 0.889, "guess": "polygon", "static": true}
+{"f": 180, "t": 11.83, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 337.9, 48.0, 46.0], "psr": 14.52, "col": 0.55, "pat": 0.981, "shp": 0.89, "guess": "polygon", "static": true}
+{"f": 181, "t": 11.89, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.1, 48.0, 46.0], "psr": 14.66, "col": 0.552, "pat": 0.987, "shp": 0.845, "guess": "polygon", "static": true}
+{"f": 182, "t": 11.963, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 337.6, 48.0, 46.0], "psr": 14.67, "col": 0.553, "pat": 0.983, "shp": 0.833, "guess": "polygon", "static": true}
+{"f": 183, "t": 12.026, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 337.7, 48.0, 46.0], "psr": 14.97, "col": 0.553, "pat": 0.982, "shp": 0.885, "guess": "irregular", "static": true}
+{"f": 184, "t": 12.058, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 337.9, 48.0, 46.0], "psr": 14.8, "col": 0.552, "pat": 0.988, "shp": 0.856, "guess": "irregular", "static": true}
+{"f": 185, "t": 12.132, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 337.9, 48.0, 46.0], "psr": 14.66, "col": 0.551, "pat": 0.984, "shp": 0.868, "guess": "polygon", "static": true}
+{"f": 186, "t": 12.192, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 337.6, 48.0, 46.0], "psr": 14.71, "col": 0.554, "pat": 0.984, "shp": 0.828, "guess": "polygon", "static": true}
+{"f": 187, "t": 12.261, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.2, 337.9, 48.0, 46.0], "psr": 14.68, "col": 0.55, "pat": 0.986, "shp": 0.859, "guess": "polygon", "static": true}
+{"f": 188, "t": 12.324, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 337.9, 48.0, 46.0], "psr": 14.57, "col": 0.552, "pat": 0.981, "shp": 0.882, "guess": "polygon", "static": true}
+{"f": 189, "t": 12.393, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 337.8, 48.0, 46.0], "psr": 14.78, "col": 0.555, "pat": 0.986, "shp": 0.835, "guess": "polygon", "static": true}
+{"f": 190, "t": 12.463, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 337.9, 48.0, 46.0], "psr": 14.81, "col": 0.551, "pat": 0.991, "shp": 0.877, "guess": "polygon", "static": true}
+{"f": 191, "t": 12.526, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.1, 48.0, 46.0], "psr": 14.65, "col": 0.553, "pat": 0.988, "shp": 0.864, "guess": "polygon", "static": true}
+{"f": 192, "t": 12.592, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 337.9, 48.0, 46.0], "psr": 14.68, "col": 0.55, "pat": 0.982, "shp": 0.905, "guess": "polygon", "static": true}
+{"f": 193, "t": 12.657, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 337.9, 48.0, 46.0], "psr": 14.68, "col": 0.554, "pat": 0.988, "shp": 0.83, "guess": "polygon", "static": true}
+{"f": 194, "t": 12.726, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.0, 48.0, 46.0], "psr": 14.7, "col": 0.554, "pat": 0.984, "shp": 0.872, "guess": "polygon", "static": true}
+{"f": 195, "t": 12.793, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.0, 48.0, 46.0], "psr": 14.82, "col": 0.551, "pat": 0.986, "shp": 0.89, "guess": "polygon", "static": true}
+{"f": 196, "t": 12.857, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.0, 48.0, 46.0], "psr": 14.66, "col": 0.557, "pat": 0.988, "shp": 0.844, "guess": "polygon", "static": true}
+{"f": 197, "t": 12.925, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.1, 48.0, 46.0], "psr": 14.63, "col": 0.553, "pat": 0.985, "shp": 0.842, "guess": "polygon", "static": true}
+{"f": 198, "t": 12.993, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.1, 48.0, 46.0], "psr": 14.7, "col": 0.551, "pat": 0.988, "shp": 0.903, "guess": "polygon", "static": true}
+{"f": 199, "t": 13.057, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.0, 48.0, 46.0], "psr": 14.68, "col": 0.552, "pat": 0.984, "shp": 0.855, "guess": "polygon", "static": true}
+{"f": 200, "t": 13.124, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.1, 48.0, 46.0], "psr": 14.9, "col": 0.552, "pat": 0.981, "shp": 0.806, "guess": "polygon", "static": true}
+{"f": 201, "t": 13.193, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.1, 48.0, 46.0], "psr": 14.31, "col": 0.555, "pat": 0.984, "shp": 0.832, "guess": "polygon", "static": true}
+{"f": 202, "t": 13.257, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.0, 48.0, 46.0], "psr": 14.73, "col": 0.548, "pat": 0.988, "shp": 0.826, "guess": "irregular", "static": true}
+{"f": 203, "t": 13.326, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.1, 48.0, 46.0], "psr": 14.72, "col": 0.555, "pat": 0.987, "shp": 0.889, "guess": "polygon", "static": true}
+{"f": 204, "t": 13.393, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.0, 48.0, 46.0], "psr": 14.65, "col": 0.551, "pat": 0.991, "shp": 0.902, "guess": "polygon", "static": true}
+{"f": 205, "t": 13.464, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.0, 48.0, 46.0], "psr": 14.67, "col": 0.551, "pat": 0.982, "shp": 0.868, "guess": "polygon", "static": true}
+{"f": 206, "t": 13.523, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.0, 48.0, 46.0], "psr": 14.64, "col": 0.552, "pat": 0.987, "shp": 0.898, "guess": "polygon", "static": true}
+{"f": 207, "t": 13.585, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.0, 48.0, 46.0], "psr": 14.84, "col": 0.551, "pat": 0.986, "shp": 0.914, "guess": "polygon", "static": true}
+{"f": 208, "t": 13.657, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.0, 48.0, 46.0], "psr": 14.66, "col": 0.553, "pat": 0.987, "shp": 0.864, "guess": "polygon", "static": true}
+{"f": 209, "t": 13.725, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.0, 48.0, 46.0], "psr": 14.86, "col": 0.548, "pat": 0.988, "shp": 0.857, "guess": "polygon", "static": true}
+{"f": 210, "t": 13.79, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.0, 48.0, 46.0], "psr": 14.79, "col": 0.548, "pat": 0.986, "shp": 0.893, "guess": "polygon", "static": true}
+{"f": 211, "t": 13.857, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.0, 48.0, 46.0], "psr": 14.63, "col": 0.55, "pat": 0.985, "shp": 0.865, "guess": "polygon", "static": true}
+{"f": 212, "t": 13.92, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.1, 48.0, 46.0], "psr": 14.6, "col": 0.55, "pat": 0.984, "shp": 0.915, "guess": "polygon", "static": true}
+{"f": 213, "t": 13.988, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.1, 48.0, 46.0], "psr": 14.73, "col": 0.552, "pat": 0.991, "shp": 0.917, "guess": "polygon", "static": true}
+{"f": 214, "t": 14.057, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.1, 48.0, 46.0], "psr": 14.9, "col": 0.551, "pat": 0.987, "shp": 0.884, "guess": "polygon", "static": true}
+{"f": 215, "t": 14.121, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.2, 48.0, 46.0], "psr": 14.86, "col": 0.551, "pat": 0.984, "shp": 0.847, "guess": "polygon", "static": true}
+{"f": 216, "t": 14.188, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.1, 48.0, 46.0], "psr": 14.67, "col": 0.55, "pat": 0.991, "shp": 0.897, "guess": "polygon", "static": true}
+{"f": 217, "t": 14.258, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.1, 48.0, 46.0], "psr": 14.6, "col": 0.555, "pat": 0.988, "shp": 0.831, "guess": "polygon", "static": true}
+{"f": 218, "t": 14.321, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.2, 48.0, 46.0], "psr": 14.81, "col": 0.552, "pat": 0.983, "shp": 0.867, "guess": "polygon", "static": true}
+{"f": 219, "t": 14.389, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.1, 48.0, 46.0], "psr": 14.9, "col": 0.549, "pat": 0.986, "shp": 0.886, "guess": "polygon", "static": true}
+{"f": 220, "t": 14.453, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.1, 48.0, 46.0], "psr": 14.88, "col": 0.55, "pat": 0.986, "shp": 0.907, "guess": "polygon", "static": true}
+{"f": 221, "t": 14.484, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.2, 48.0, 46.0], "psr": 14.7, "col": 0.552, "pat": 0.985, "shp": 0.933, "guess": "polygon", "static": true}
+{"f": 222, "t": 14.554, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.2, 48.0, 46.0], "psr": 14.83, "col": 0.553, "pat": 0.983, "shp": 0.898, "guess": "polygon", "static": true}
+{"f": 223, "t": 14.623, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.2, 48.0, 46.0], "psr": 14.86, "col": 0.55, "pat": 0.984, "shp": 0.881, "guess": "polygon", "static": true}
+{"f": 224, "t": 14.688, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.2, 48.0, 46.0], "psr": 14.63, "col": 0.557, "pat": 0.987, "shp": 0.88, "guess": "polygon", "static": true}
+{"f": 225, "t": 14.753, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.2, 48.0, 46.0], "psr": 14.91, "col": 0.547, "pat": 0.982, "shp": 0.9, "guess": "polygon", "static": true}
+{"f": 226, "t": 14.822, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.2, 48.0, 46.0], "psr": 14.86, "col": 0.552, "pat": 0.986, "shp": 0.852, "guess": "polygon", "static": true}
+{"f": 227, "t": 14.889, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.2, 48.0, 46.0], "psr": 14.73, "col": 0.553, "pat": 0.987, "shp": 0.889, "guess": "polygon", "static": true}
+{"f": 228, "t": 14.953, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.2, 48.0, 46.0], "psr": 14.8, "col": 0.549, "pat": 0.989, "shp": 0.9, "guess": "polygon", "static": true}
+{"f": 229, "t": 15.022, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.2, 48.0, 46.0], "psr": 14.78, "col": 0.552, "pat": 0.988, "shp": 0.87, "guess": "polygon", "static": true}
+{"f": 230, "t": 15.085, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.84, "col": 0.55, "pat": 0.987, "shp": 0.894, "guess": "polygon", "static": true}
+{"f": 231, "t": 15.153, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.7, "col": 0.548, "pat": 0.988, "shp": 0.875, "guess": "irregular", "static": true}
+{"f": 232, "t": 15.221, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.2, 48.0, 46.0], "psr": 14.72, "col": 0.552, "pat": 0.986, "shp": 0.844, "guess": "polygon", "static": true}
+{"f": 233, "t": 15.285, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.1, 48.0, 46.0], "psr": 14.87, "col": 0.55, "pat": 0.986, "shp": 0.842, "guess": "polygon", "static": true}
+{"f": 234, "t": 15.353, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.2, 48.0, 46.0], "psr": 14.87, "col": 0.552, "pat": 0.985, "shp": 0.923, "guess": "polygon", "static": true}
+{"f": 235, "t": 15.422, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.2, 48.0, 46.0], "psr": 14.86, "col": 0.549, "pat": 0.985, "shp": 0.893, "guess": "polygon", "static": true}
+{"f": 236, "t": 15.485, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.2, 48.0, 46.0], "psr": 14.66, "col": 0.55, "pat": 0.985, "shp": 0.815, "guess": "irregular", "static": true}
+{"f": 237, "t": 15.554, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.2, 48.0, 46.0], "psr": 14.81, "col": 0.554, "pat": 0.984, "shp": 0.856, "guess": "polygon", "static": true}
+{"f": 238, "t": 15.618, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.77, "col": 0.55, "pat": 0.986, "shp": 0.907, "guess": "polygon", "static": true}
+{"f": 239, "t": 15.649, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.2, 48.0, 46.0], "psr": 14.73, "col": 0.553, "pat": 0.985, "shp": 0.853, "guess": "polygon", "static": true}
+{"f": 240, "t": 15.717, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.69, "col": 0.553, "pat": 0.986, "shp": 0.872, "guess": "polygon", "static": true}
+{"f": 241, "t": 15.786, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.66, "col": 0.553, "pat": 0.989, "shp": 0.84, "guess": "polygon", "static": true}
+{"f": 242, "t": 15.854, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.81, "col": 0.548, "pat": 0.988, "shp": 0.874, "guess": "polygon", "static": true}
+{"f": 243, "t": 15.917, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.3, 48.0, 46.0], "psr": 14.89, "col": 0.553, "pat": 0.989, "shp": 0.844, "guess": "polygon", "static": true}
+{"f": 244, "t": 15.985, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.8, "col": 0.549, "pat": 0.985, "shp": 0.858, "guess": "polygon", "static": true}
+{"f": 245, "t": 16.053, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.8, "col": 0.549, "pat": 0.987, "shp": 0.915, "guess": "polygon", "static": true}
+{"f": 246, "t": 16.117, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.82, "col": 0.551, "pat": 0.986, "shp": 0.84, "guess": "polygon", "static": true}
+{"f": 247, "t": 16.185, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.66, "col": 0.547, "pat": 0.983, "shp": 0.864, "guess": "polygon", "static": true}
+{"f": 248, "t": 16.246, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.93, "col": 0.551, "pat": 0.985, "shp": 0.869, "guess": "polygon", "static": true}
+{"f": 249, "t": 16.281, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.93, "col": 0.548, "pat": 0.982, "shp": 0.866, "guess": "polygon", "static": true}
+{"f": 250, "t": 16.349, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.3, 48.0, 46.0], "psr": 14.97, "col": 0.549, "pat": 0.986, "shp": 0.86, "guess": "polygon", "static": true}
+{"f": 251, "t": 16.418, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.3, 48.0, 46.0], "psr": 14.77, "col": 0.549, "pat": 0.987, "shp": 0.932, "guess": "polygon", "static": true}
+{"f": 252, "t": 16.485, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.68, "col": 0.55, "pat": 0.988, "shp": 0.833, "guess": "polygon", "static": true}
+{"f": 253, "t": 16.549, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.74, "col": 0.55, "pat": 0.985, "shp": 0.909, "guess": "polygon", "static": true}
+{"f": 254, "t": 16.617, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.75, "col": 0.549, "pat": 0.985, "shp": 0.845, "guess": "polygon", "static": true}
+{"f": 255, "t": 16.685, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.3, 48.0, 46.0], "psr": 14.59, "col": 0.551, "pat": 0.988, "shp": 0.857, "guess": "polygon", "static": true}
+{"f": 256, "t": 16.747, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.83, "col": 0.551, "pat": 0.991, "shp": 0.873, "guess": "polygon", "static": true}
+{"f": 257, "t": 16.817, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.8, "col": 0.545, "pat": 0.986, "shp": 0.871, "guess": "polygon", "static": true}
+{"f": 258, "t": 16.881, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.81, "col": 0.548, "pat": 0.985, "shp": 0.864, "guess": "polygon", "static": true}
+{"f": 259, "t": 16.95, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.3, 48.0, 46.0], "psr": 14.68, "col": 0.548, "pat": 0.987, "shp": 0.883, "guess": "polygon", "static": true}
+{"f": 260, "t": 17.018, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.4, 48.0, 46.0], "psr": 14.71, "col": 0.553, "pat": 0.988, "shp": 0.884, "guess": "polygon", "static": true}
+{"f": 261, "t": 17.081, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.4, 48.0, 46.0], "psr": 14.88, "col": 0.551, "pat": 0.987, "shp": 0.864, "guess": "polygon", "static": true}
+{"f": 262, "t": 17.149, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.59, "col": 0.55, "pat": 0.985, "shp": 0.849, "guess": "polygon", "static": true}
+{"f": 263, "t": 17.217, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.4, 48.0, 46.0], "psr": 14.71, "col": 0.543, "pat": 0.983, "shp": 0.868, "guess": "irregular", "static": true}
+{"f": 264, "t": 17.281, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.69, "col": 0.553, "pat": 0.986, "shp": 0.888, "guess": "polygon", "static": true}
+{"f": 265, "t": 17.349, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.62, "col": 0.551, "pat": 0.986, "shp": 0.91, "guess": "polygon", "static": true}
+{"f": 266, "t": 17.417, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.3, 48.0, 46.0], "psr": 14.69, "col": 0.551, "pat": 0.987, "shp": 0.839, "guess": "polygon", "static": true}
+{"f": 267, "t": 17.482, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.3, 48.0, 46.0], "psr": 14.74, "col": 0.55, "pat": 0.988, "shp": 0.841, "guess": "polygon", "static": true}
+{"f": 268, "t": 17.551, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.79, "col": 0.548, "pat": 0.984, "shp": 0.891, "guess": "polygon", "static": true}
+{"f": 269, "t": 17.61, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.3, 48.0, 46.0], "psr": 14.96, "col": 0.544, "pat": 0.985, "shp": 0.878, "guess": "irregular", "static": true}
+{"f": 270, "t": 17.682, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.9, "col": 0.55, "pat": 0.987, "shp": 0.924, "guess": "polygon", "static": true}
+{"f": 271, "t": 17.745, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.87, "col": 0.549, "pat": 0.989, "shp": 0.852, "guess": "polygon", "static": true}
+{"f": 272, "t": 17.812, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.73, "col": 0.55, "pat": 0.987, "shp": 0.863, "guess": "polygon", "static": true}
+{"f": 273, "t": 17.881, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.98, "col": 0.546, "pat": 0.982, "shp": 0.843, "guess": "polygon", "static": true}
+{"f": 274, "t": 17.949, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.91, "col": 0.549, "pat": 0.986, "shp": 0.853, "guess": "polygon", "static": true}
+{"f": 275, "t": 18.013, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.78, "col": 0.552, "pat": 0.988, "shp": 0.869, "guess": "polygon", "static": true}
+{"f": 276, "t": 18.081, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.54, "col": 0.552, "pat": 0.986, "shp": 0.838, "guess": "polygon", "static": true}
+{"f": 277, "t": 18.145, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.82, "col": 0.548, "pat": 0.985, "shp": 0.867, "guess": "polygon", "static": true}
+{"f": 278, "t": 18.209, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.93, "col": 0.549, "pat": 0.98, "shp": 0.844, "guess": "polygon", "static": true}
+{"f": 279, "t": 18.281, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.87, "col": 0.55, "pat": 0.982, "shp": 0.858, "guess": "irregular", "static": true}
+{"f": 280, "t": 18.346, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.68, "col": 0.549, "pat": 0.984, "shp": 0.886, "guess": "polygon", "static": true}
+{"f": 281, "t": 18.414, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.5, "col": 0.551, "pat": 0.989, "shp": 0.872, "guess": "polygon", "static": true}
+{"f": 282, "t": 18.481, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.4, 48.0, 46.0], "psr": 14.73, "col": 0.55, "pat": 0.986, "shp": 0.86, "guess": "polygon", "static": true}
+{"f": 283, "t": 18.545, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.48, "col": 0.551, "pat": 0.985, "shp": 0.848, "guess": "polygon", "static": true}
+{"f": 284, "t": 18.614, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.55, "col": 0.553, "pat": 0.982, "shp": 0.878, "guess": "polygon", "static": true}
+{"f": 285, "t": 18.677, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.83, "col": 0.548, "pat": 0.988, "shp": 0.876, "guess": "polygon", "static": true}
+{"f": 286, "t": 18.711, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.71, "col": 0.554, "pat": 0.986, "shp": 0.842, "guess": "polygon", "static": true}
+{"f": 287, "t": 18.777, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.4, 48.0, 46.0], "psr": 14.72, "col": 0.55, "pat": 0.987, "shp": 0.859, "guess": "polygon", "static": true}
+{"f": 288, "t": 18.845, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.4, 48.0, 46.0], "psr": 14.73, "col": 0.549, "pat": 0.984, "shp": 0.862, "guess": "polygon", "static": true}
+{"f": 289, "t": 18.912, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.8, "col": 0.546, "pat": 0.987, "shp": 0.837, "guess": "irregular", "static": true}
+{"f": 290, "t": 18.978, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.93, "col": 0.552, "pat": 0.983, "shp": 0.891, "guess": "polygon", "static": true}
+{"f": 291, "t": 19.045, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.4, 48.0, 46.0], "psr": 15.0, "col": 0.548, "pat": 0.99, "shp": 0.892, "guess": "polygon", "static": true}
+{"f": 292, "t": 19.114, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.4, 48.0, 46.0], "psr": 14.64, "col": 0.548, "pat": 0.987, "shp": 0.862, "guess": "polygon", "static": true}
+{"f": 293, "t": 19.177, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.86, "col": 0.552, "pat": 0.978, "shp": 0.902, "guess": "polygon", "static": true}
+{"f": 294, "t": 19.245, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.91, "col": 0.548, "pat": 0.984, "shp": 0.855, "guess": "polygon", "static": true}
+{"f": 295, "t": 19.309, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.98, "col": 0.546, "pat": 0.987, "shp": 0.908, "guess": "polygon", "static": true}
+{"f": 296, "t": 19.378, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.4, 48.0, 46.0], "psr": 14.79, "col": 0.545, "pat": 0.98, "shp": 0.864, "guess": "irregular", "static": true}
+{"f": 297, "t": 19.445, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.75, "col": 0.551, "pat": 0.989, "shp": 0.89, "guess": "polygon", "static": true}
+{"f": 298, "t": 19.509, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.88, "col": 0.546, "pat": 0.977, "shp": 0.849, "guess": "polygon", "static": true}
+{"f": 299, "t": 19.574, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.94, "col": 0.548, "pat": 0.988, "shp": 0.891, "guess": "polygon", "static": true}
+{"f": 300, "t": 19.645, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.4, 48.0, 46.0], "psr": 14.61, "col": 0.548, "pat": 0.989, "shp": 0.908, "guess": "polygon", "static": true}
+{"f": 301, "t": 19.711, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.67, "col": 0.554, "pat": 0.979, "shp": 0.852, "guess": "polygon", "static": true}
+{"f": 302, "t": 19.777, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.5, 48.0, 46.0], "psr": 14.72, "col": 0.551, "pat": 0.982, "shp": 0.871, "guess": "polygon", "static": true}
+{"f": 303, "t": 19.841, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.5, 48.0, 46.0], "psr": 14.99, "col": 0.545, "pat": 0.971, "shp": 0.853, "guess": "irregular", "static": true}
+{"f": 304, "t": 19.872, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.8, "col": 0.547, "pat": 0.99, "shp": 0.859, "guess": "polygon", "static": true}
+{"f": 305, "t": 19.941, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.59, "col": 0.552, "pat": 0.98, "shp": 0.914, "guess": "polygon", "static": true}
+{"f": 306, "t": 20.009, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.5, 48.0, 46.0], "psr": 14.79, "col": 0.549, "pat": 0.981, "shp": 0.916, "guess": "polygon", "static": true}
+{"f": 307, "t": 20.077, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.6, 48.0, 46.0], "psr": 14.89, "col": 0.551, "pat": 0.984, "shp": 0.872, "guess": "polygon", "static": true}
+{"f": 308, "t": 20.143, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 15.02, "col": 0.554, "pat": 0.982, "shp": 0.873, "guess": "polygon", "static": true}
+{"f": 309, "t": 20.21, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.5, 48.0, 46.0], "psr": 14.62, "col": 0.553, "pat": 0.985, "shp": 0.919, "guess": "polygon", "static": true}
+{"f": 310, "t": 20.277, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.4, 48.0, 46.0], "psr": 14.77, "col": 0.551, "pat": 0.986, "shp": 0.857, "guess": "polygon", "static": true}
+{"f": 311, "t": 20.342, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.4, 48.0, 46.0], "psr": 14.58, "col": 0.55, "pat": 0.988, "shp": 0.87, "guess": "polygon", "static": true}
+{"f": 312, "t": 20.41, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.5, 48.0, 46.0], "psr": 14.83, "col": 0.549, "pat": 0.979, "shp": 0.854, "guess": "irregular", "static": true}
+{"f": 313, "t": 20.473, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.6, 48.0, 46.0], "psr": 14.86, "col": 0.555, "pat": 0.984, "shp": 0.863, "guess": "polygon", "static": true}
+{"f": 314, "t": 20.505, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.6, 48.0, 46.0], "psr": 14.87, "col": 0.549, "pat": 0.984, "shp": 0.876, "guess": "polygon", "static": true}
+{"f": 315, "t": 20.573, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.6, 48.0, 46.0], "psr": 14.79, "col": 0.552, "pat": 0.982, "shp": 0.897, "guess": "polygon", "static": true}
+{"f": 316, "t": 20.642, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.69, "col": 0.552, "pat": 0.985, "shp": 0.857, "guess": "polygon", "static": true}
+{"f": 317, "t": 20.709, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.7, "col": 0.554, "pat": 0.985, "shp": 0.858, "guess": "polygon", "static": true}
+{"f": 318, "t": 20.774, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 15.05, "col": 0.551, "pat": 0.985, "shp": 0.903, "guess": "polygon", "static": true}
+{"f": 319, "t": 20.841, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.5, 48.0, 46.0], "psr": 14.52, "col": 0.548, "pat": 0.985, "shp": 0.821, "guess": "irregular", "static": true}
+{"f": 320, "t": 20.909, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.5, 48.0, 46.0], "psr": 14.93, "col": 0.548, "pat": 0.978, "shp": 0.89, "guess": "polygon", "static": true}
+{"f": 321, "t": 20.974, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.5, 48.0, 46.0], "psr": 14.92, "col": 0.549, "pat": 0.979, "shp": 0.903, "guess": "polygon", "static": true}
+{"f": 322, "t": 21.042, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.66, "col": 0.551, "pat": 0.976, "shp": 0.886, "guess": "polygon", "static": true}
+{"f": 323, "t": 21.105, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.6, 48.0, 46.0], "psr": 14.87, "col": 0.554, "pat": 0.979, "shp": 0.918, "guess": "polygon", "static": true}
+{"f": 324, "t": 21.172, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.77, "col": 0.55, "pat": 0.985, "shp": 0.878, "guess": "polygon", "static": true}
+{"f": 325, "t": 21.242, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.5, 48.0, 46.0], "psr": 14.8, "col": 0.548, "pat": 0.976, "shp": 0.876, "guess": "polygon", "static": true}
+{"f": 326, "t": 21.305, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.77, "col": 0.554, "pat": 0.986, "shp": 0.873, "guess": "polygon", "static": true}
+{"f": 327, "t": 21.373, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.7, 48.0, 46.0], "psr": 14.68, "col": 0.549, "pat": 0.984, "shp": 0.902, "guess": "polygon", "static": true}
+{"f": 328, "t": 21.441, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.5, 48.0, 46.0], "psr": 14.58, "col": 0.548, "pat": 0.986, "shp": 0.911, "guess": "polygon", "static": true}
+{"f": 329, "t": 21.505, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.84, "col": 0.548, "pat": 0.986, "shp": 0.866, "guess": "polygon", "static": true}
+{"f": 330, "t": 21.571, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.7, 48.0, 46.0], "psr": 14.97, "col": 0.552, "pat": 0.988, "shp": 0.898, "guess": "polygon", "static": true}
+{"f": 331, "t": 21.642, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.6, 48.0, 46.0], "psr": 14.87, "col": 0.549, "pat": 0.984, "shp": 0.846, "guess": "polygon", "static": true}
+{"f": 332, "t": 21.706, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.93, "col": 0.549, "pat": 0.986, "shp": 0.87, "guess": "polygon", "static": true}
+{"f": 333, "t": 21.773, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.72, "col": 0.551, "pat": 0.985, "shp": 0.855, "guess": "polygon", "static": true}
+{"f": 334, "t": 21.837, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.5, 48.0, 46.0], "psr": 14.78, "col": 0.55, "pat": 0.976, "shp": 0.852, "guess": "polygon", "static": true}
+{"f": 335, "t": 21.906, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.4, 48.0, 46.0], "psr": 14.88, "col": 0.545, "pat": 0.982, "shp": 0.925, "guess": "irregular", "static": true}
+{"f": 336, "t": 21.973, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.82, "col": 0.552, "pat": 0.98, "shp": 0.898, "guess": "polygon", "static": true}
+{"f": 337, "t": 22.038, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.6, "col": 0.556, "pat": 0.98, "shp": 0.862, "guess": "polygon", "static": true}
+{"f": 338, "t": 22.105, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.5, 48.0, 46.0], "psr": 14.88, "col": 0.552, "pat": 0.98, "shp": 0.853, "guess": "polygon", "static": true}
+{"f": 339, "t": 22.173, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.85, "col": 0.553, "pat": 0.977, "shp": 0.887, "guess": "polygon", "static": true}
+{"f": 340, "t": 22.238, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.83, "col": 0.555, "pat": 0.979, "shp": 0.882, "guess": "polygon", "static": true}
+{"f": 341, "t": 22.305, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.6, 48.0, 46.0], "psr": 14.9, "col": 0.553, "pat": 0.981, "shp": 0.897, "guess": "polygon", "static": true}
+{"f": 342, "t": 22.369, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.6, 48.0, 46.0], "psr": 14.78, "col": 0.549, "pat": 0.985, "shp": 0.858, "guess": "polygon", "static": true}
+{"f": 343, "t": 22.438, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.73, "col": 0.55, "pat": 0.986, "shp": 0.854, "guess": "polygon", "static": true}
+{"f": 344, "t": 22.505, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.5, 48.0, 46.0], "psr": 14.8, "col": 0.553, "pat": 0.985, "shp": 0.913, "guess": "polygon", "static": true}
+{"f": 345, "t": 22.57, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 338.6, 48.0, 46.0], "psr": 14.89, "col": 0.552, "pat": 0.981, "shp": 0.854, "guess": "polygon", "static": true}
+{"f": 346, "t": 22.638, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 338.6, 48.0, 46.0], "psr": 14.54, "col": 0.552, "pat": 0.975, "shp": 0.849, "guess": "polygon", "static": true}
+{"f": 347, "t": 22.705, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.78, "col": 0.549, "pat": 0.98, "shp": 0.919, "guess": "polygon", "static": true}
+{"f": 348, "t": 22.77, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.5, 48.0, 46.0], "psr": 14.8, "col": 0.553, "pat": 0.988, "shp": 0.897, "guess": "polygon", "static": true}
+{"f": 349, "t": 22.834, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.93, "col": 0.555, "pat": 0.983, "shp": 0.878, "guess": "polygon", "static": true}
+{"f": 350, "t": 22.902, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.6, 48.0, 46.0], "psr": 14.9, "col": 0.551, "pat": 0.983, "shp": 0.88, "guess": "polygon", "static": true}
+{"f": 351, "t": 22.934, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.7, 48.0, 46.0], "psr": 14.61, "col": 0.548, "pat": 0.985, "shp": 0.857, "guess": "polygon", "static": true}
+{"f": 352, "t": 23.0, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.81, "col": 0.549, "pat": 0.987, "shp": 0.884, "guess": "polygon", "static": true}
+{"f": 353, "t": 23.069, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.8, "col": 0.555, "pat": 0.978, "shp": 0.827, "guess": "polygon", "static": true}
+{"f": 354, "t": 23.137, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.74, "col": 0.552, "pat": 0.986, "shp": 0.858, "guess": "polygon", "static": true}
+{"f": 355, "t": 23.201, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.6, 48.0, 46.0], "psr": 14.72, "col": 0.551, "pat": 0.983, "shp": 0.851, "guess": "polygon", "static": true}
+{"f": 356, "t": 23.269, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.5, 48.0, 46.0], "psr": 14.86, "col": 0.552, "pat": 0.978, "shp": 0.895, "guess": "polygon", "static": true}
+{"f": 357, "t": 23.338, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.68, "col": 0.554, "pat": 0.983, "shp": 0.844, "guess": "polygon", "static": true}
+{"f": 358, "t": 23.402, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.74, "col": 0.552, "pat": 0.975, "shp": 0.905, "guess": "polygon", "static": true}
+{"f": 359, "t": 23.465, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.5, 48.0, 46.0], "psr": 14.86, "col": 0.553, "pat": 0.981, "shp": 0.89, "guess": "polygon", "static": true}
+{"f": 360, "t": 23.533, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.73, "col": 0.551, "pat": 0.984, "shp": 0.855, "guess": "polygon", "static": true}
+{"f": 361, "t": 23.601, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.7, 48.0, 46.0], "psr": 14.74, "col": 0.55, "pat": 0.984, "shp": 0.9, "guess": "polygon", "static": true}
+{"f": 362, "t": 23.669, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.74, "col": 0.556, "pat": 0.983, "shp": 0.863, "guess": "polygon", "static": true}
+{"f": 363, "t": 23.734, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.7, 48.0, 46.0], "psr": 14.8, "col": 0.553, "pat": 0.988, "shp": 0.881, "guess": "polygon", "static": true}
+{"f": 364, "t": 23.8, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.87, "col": 0.551, "pat": 0.986, "shp": 0.857, "guess": "polygon", "static": true}
+{"f": 365, "t": 23.865, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.79, "col": 0.555, "pat": 0.978, "shp": 0.837, "guess": "polygon", "static": true}
+{"f": 366, "t": 23.932, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.83, "col": 0.551, "pat": 0.988, "shp": 0.838, "guess": "polygon", "static": true}
+{"f": 367, "t": 24.0, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 15.05, "col": 0.553, "pat": 0.981, "shp": 0.874, "guess": "polygon", "static": true}
+{"f": 368, "t": 24.062, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.7, 48.0, 46.0], "psr": 14.71, "col": 0.553, "pat": 0.981, "shp": 0.868, "guess": "polygon", "static": true}
+{"f": 369, "t": 24.1, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.6, 48.0, 46.0], "psr": 14.64, "col": 0.552, "pat": 0.983, "shp": 0.859, "guess": "polygon", "static": true}
+{"f": 370, "t": 24.171, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.81, "col": 0.554, "pat": 0.985, "shp": 0.883, "guess": "polygon", "static": true}
+{"f": 371, "t": 24.237, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.6, 48.0, 46.0], "psr": 14.75, "col": 0.553, "pat": 0.985, "shp": 0.888, "guess": "polygon", "static": true}
+{"f": 372, "t": 24.3, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.87, "col": 0.55, "pat": 0.99, "shp": 0.877, "guess": "polygon", "static": true}
+{"f": 373, "t": 24.365, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.63, "col": 0.551, "pat": 0.988, "shp": 0.895, "guess": "polygon", "static": true}
+{"f": 374, "t": 24.434, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.86, "col": 0.546, "pat": 0.985, "shp": 0.854, "guess": "polygon", "static": true}
+{"f": 375, "t": 24.498, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.74, "col": 0.548, "pat": 0.988, "shp": 0.872, "guess": "polygon", "static": true}
+{"f": 376, "t": 24.567, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.62, "col": 0.556, "pat": 0.986, "shp": 0.865, "guess": "polygon", "static": true}
+{"f": 377, "t": 24.629, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.96, "col": 0.548, "pat": 0.98, "shp": 0.928, "guess": "polygon", "static": true}
+{"f": 378, "t": 24.697, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.7, 48.0, 46.0], "psr": 14.91, "col": 0.548, "pat": 0.982, "shp": 0.868, "guess": "polygon", "static": true}
+{"f": 379, "t": 24.729, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.85, "col": 0.55, "pat": 0.985, "shp": 0.874, "guess": "polygon", "static": true}
+{"f": 380, "t": 24.798, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.74, "col": 0.553, "pat": 0.985, "shp": 0.877, "guess": "polygon", "static": true}
+{"f": 381, "t": 24.866, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.64, "col": 0.554, "pat": 0.982, "shp": 0.842, "guess": "polygon", "static": true}
+{"f": 382, "t": 24.934, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.84, "col": 0.55, "pat": 0.975, "shp": 0.884, "guess": "polygon", "static": true}
+{"f": 383, "t": 24.994, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.7, "col": 0.548, "pat": 0.984, "shp": 0.857, "guess": "polygon", "static": true}
+{"f": 384, "t": 25.066, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.77, "col": 0.551, "pat": 0.985, "shp": 0.846, "guess": "polygon", "static": true}
+{"f": 385, "t": 25.134, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.89, "col": 0.552, "pat": 0.985, "shp": 0.861, "guess": "polygon", "static": true}
+{"f": 386, "t": 25.195, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.8, 48.0, 46.0], "psr": 14.63, "col": 0.55, "pat": 0.983, "shp": 0.86, "guess": "polygon", "static": true}
+{"f": 387, "t": 25.266, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.67, "col": 0.552, "pat": 0.984, "shp": 0.861, "guess": "polygon", "static": true}
+{"f": 388, "t": 25.329, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.7, 48.0, 46.0], "psr": 14.82, "col": 0.552, "pat": 0.989, "shp": 0.852, "guess": "polygon", "static": true}
+{"f": 389, "t": 25.397, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.76, "col": 0.55, "pat": 0.984, "shp": 0.851, "guess": "polygon", "static": true}
+{"f": 390, "t": 25.467, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.7, 48.0, 46.0], "psr": 14.9, "col": 0.548, "pat": 0.989, "shp": 0.874, "guess": "polygon", "static": true}
+{"f": 391, "t": 25.528, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.6, 48.0, 46.0], "psr": 14.76, "col": 0.551, "pat": 0.984, "shp": 0.9, "guess": "polygon", "static": true}
+{"f": 392, "t": 25.597, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 338.7, 48.0, 46.0], "psr": 14.56, "col": 0.552, "pat": 0.987, "shp": 0.865, "guess": "polygon", "static": true}
+{"f": 393, "t": 25.663, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.75, "col": 0.549, "pat": 0.99, "shp": 0.89, "guess": "polygon", "static": true}
+{"f": 394, "t": 25.729, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.8, 48.0, 46.0], "psr": 14.84, "col": 0.551, "pat": 0.985, "shp": 0.85, "guess": "polygon", "static": true}
+{"f": 395, "t": 25.798, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.93, "col": 0.547, "pat": 0.978, "shp": 0.902, "guess": "polygon", "static": true}
+{"f": 396, "t": 25.861, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.6, "col": 0.548, "pat": 0.988, "shp": 0.899, "guess": "polygon", "static": true}
+{"f": 397, "t": 25.893, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.75, "col": 0.549, "pat": 0.986, "shp": 0.871, "guess": "polygon", "static": true}
+{"f": 398, "t": 25.961, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.81, "col": 0.555, "pat": 0.984, "shp": 0.845, "guess": "polygon", "static": true}
+{"f": 399, "t": 26.03, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.6, 48.0, 46.0], "psr": 14.73, "col": 0.549, "pat": 0.982, "shp": 0.865, "guess": "polygon", "static": true}
+{"f": 400, "t": 26.097, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.98, "col": 0.55, "pat": 0.973, "shp": 0.868, "guess": "polygon", "static": true}
+{"f": 401, "t": 26.162, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.75, "col": 0.552, "pat": 0.988, "shp": 0.897, "guess": "polygon", "static": true}
+{"f": 402, "t": 26.228, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.7, 48.0, 46.0], "psr": 14.76, "col": 0.552, "pat": 0.985, "shp": 0.799, "guess": "polygon", "static": true}
+{"f": 403, "t": 26.298, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.73, "col": 0.551, "pat": 0.988, "shp": 0.896, "guess": "polygon", "static": true}
+{"f": 404, "t": 26.362, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.74, "col": 0.552, "pat": 0.99, "shp": 0.891, "guess": "polygon", "static": true}
+{"f": 405, "t": 26.43, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.8, 48.0, 46.0], "psr": 14.65, "col": 0.551, "pat": 0.983, "shp": 0.87, "guess": "polygon", "static": true}
+{"f": 406, "t": 26.493, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.8, 48.0, 46.0], "psr": 14.81, "col": 0.549, "pat": 0.987, "shp": 0.868, "guess": "polygon", "static": true}
+{"f": 407, "t": 26.524, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.8, 48.0, 46.0], "psr": 14.79, "col": 0.552, "pat": 0.981, "shp": 0.883, "guess": "polygon", "static": true}
+{"f": 408, "t": 26.595, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.8, "col": 0.549, "pat": 0.988, "shp": 0.858, "guess": "polygon", "static": true}
+{"f": 409, "t": 26.661, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.7, "col": 0.554, "pat": 0.989, "shp": 0.924, "guess": "polygon", "static": true}
+{"f": 410, "t": 26.729, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.8, "col": 0.549, "pat": 0.977, "shp": 0.886, "guess": "polygon", "static": true}
+{"f": 411, "t": 26.794, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.7, 48.0, 46.0], "psr": 14.77, "col": 0.549, "pat": 0.987, "shp": 0.86, "guess": "polygon", "static": true}
+{"f": 412, "t": 26.862, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.7, 48.0, 46.0], "psr": 14.78, "col": 0.553, "pat": 0.987, "shp": 0.91, "guess": "polygon", "static": true}
+{"f": 413, "t": 26.929, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.74, "col": 0.55, "pat": 0.987, "shp": 0.85, "guess": "polygon", "static": true}
+{"f": 414, "t": 26.993, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.8, 48.0, 46.0], "psr": 14.92, "col": 0.551, "pat": 0.977, "shp": 0.862, "guess": "polygon", "static": true}
+{"f": 415, "t": 27.061, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.71, "col": 0.55, "pat": 0.988, "shp": 0.9, "guess": "polygon", "static": true}
+{"f": 416, "t": 27.125, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.86, "col": 0.549, "pat": 0.975, "shp": 0.861, "guess": "polygon", "static": true}
+{"f": 417, "t": 27.193, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.8, 48.0, 46.0], "psr": 14.69, "col": 0.549, "pat": 0.987, "shp": 0.853, "guess": "polygon", "static": true}
+{"f": 418, "t": 27.26, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.9, "col": 0.553, "pat": 0.979, "shp": 0.853, "guess": "polygon", "static": true}
+{"f": 419, "t": 27.324, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 338.7, 48.0, 46.0], "psr": 14.6, "col": 0.557, "pat": 0.981, "shp": 0.855, "guess": "polygon", "static": true}
+{"f": 420, "t": 27.393, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.92, "col": 0.55, "pat": 0.976, "shp": 0.855, "guess": "polygon", "static": true}
+{"f": 421, "t": 27.461, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.7, 48.0, 46.0], "psr": 14.85, "col": 0.553, "pat": 0.982, "shp": 0.862, "guess": "polygon", "static": true}
+{"f": 422, "t": 27.525, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.7, 48.0, 46.0], "psr": 14.94, "col": 0.551, "pat": 0.983, "shp": 0.906, "guess": "polygon", "static": true}
+{"f": 423, "t": 27.594, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.7, 48.0, 46.0], "psr": 14.78, "col": 0.55, "pat": 0.985, "shp": 0.869, "guess": "polygon", "static": true}
+{"f": 424, "t": 27.661, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.7, 48.0, 46.0], "psr": 14.92, "col": 0.555, "pat": 0.985, "shp": 0.865, "guess": "polygon", "static": true}
+{"f": 425, "t": 27.726, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 338.8, 48.0, 46.0], "psr": 14.75, "col": 0.553, "pat": 0.985, "shp": 0.841, "guess": "polygon", "static": true}
+{"f": 426, "t": 27.793, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.8, 48.0, 46.0], "psr": 14.87, "col": 0.554, "pat": 0.984, "shp": 0.877, "guess": "polygon", "static": true}
+{"f": 427, "t": 27.857, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.8, 48.0, 46.0], "psr": 14.93, "col": 0.55, "pat": 0.983, "shp": 0.894, "guess": "polygon", "static": true}
+{"f": 428, "t": 27.925, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 338.8, 48.0, 46.0], "psr": 14.6, "col": 0.555, "pat": 0.985, "shp": 0.865, "guess": "polygon", "static": true}
+{"f": 429, "t": 27.994, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 338.9, 48.0, 46.0], "psr": 14.72, "col": 0.552, "pat": 0.985, "shp": 0.882, "guess": "polygon", "static": true}
+{"f": 430, "t": 28.057, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.0, 48.0, 46.0], "psr": 14.68, "col": 0.557, "pat": 0.981, "shp": 0.883, "guess": "polygon", "static": true}
+{"f": 431, "t": 28.125, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.0, 48.0, 46.0], "psr": 14.81, "col": 0.553, "pat": 0.979, "shp": 0.881, "guess": "polygon", "static": true}
+{"f": 432, "t": 28.193, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 339.0, 48.0, 46.0], "psr": 14.81, "col": 0.542, "pat": 0.981, "shp": 0.857, "guess": "irregular", "static": true}
+{"f": 433, "t": 28.257, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.1, 48.0, 46.0], "psr": 14.7, "col": 0.552, "pat": 0.983, "shp": 0.898, "guess": "polygon", "static": true}
+{"f": 434, "t": 28.326, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.0, 48.0, 46.0], "psr": 14.75, "col": 0.55, "pat": 0.981, "shp": 0.91, "guess": "polygon", "static": true}
+{"f": 435, "t": 28.389, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.3, 339.1, 48.0, 46.0], "psr": 14.58, "col": 0.554, "pat": 0.982, "shp": 0.888, "guess": "polygon", "static": true}
+{"f": 436, "t": 28.458, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.4, 339.2, 48.0, 46.0], "psr": 14.85, "col": 0.553, "pat": 0.984, "shp": 0.868, "guess": "polygon", "static": true}
+{"f": 437, "t": 28.525, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.1, 48.0, 46.0], "psr": 14.52, "col": 0.554, "pat": 0.98, "shp": 0.89, "guess": "polygon", "static": true}
+{"f": 438, "t": 28.587, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.0, 48.0, 46.0], "psr": 14.64, "col": 0.552, "pat": 0.983, "shp": 0.863, "guess": "polygon", "static": true}
+{"f": 439, "t": 28.657, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.0, 48.0, 46.0], "psr": 14.8, "col": 0.552, "pat": 0.981, "shp": 0.846, "guess": "irregular", "static": true}
+{"f": 440, "t": 28.724, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.0, 48.0, 46.0], "psr": 14.9, "col": 0.553, "pat": 0.983, "shp": 0.868, "guess": "polygon", "static": true}
+{"f": 441, "t": 28.79, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.1, 48.0, 46.0], "psr": 14.7, "col": 0.55, "pat": 0.987, "shp": 0.907, "guess": "polygon", "static": true}
+{"f": 442, "t": 28.858, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.0, 48.0, 46.0], "psr": 14.94, "col": 0.549, "pat": 0.982, "shp": 0.877, "guess": "polygon", "static": true}
+{"f": 443, "t": 28.922, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.0, 48.0, 46.0], "psr": 14.75, "col": 0.549, "pat": 0.984, "shp": 0.871, "guess": "polygon", "static": true}
+{"f": 444, "t": 28.954, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.0, 48.0, 46.0], "psr": 14.76, "col": 0.549, "pat": 0.985, "shp": 0.929, "guess": "polygon", "static": true}
+{"f": 445, "t": 29.022, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.2, 48.0, 46.0], "psr": 14.53, "col": 0.552, "pat": 0.985, "shp": 0.889, "guess": "polygon", "static": true}
+{"f": 446, "t": 29.089, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.1, 48.0, 46.0], "psr": 14.61, "col": 0.55, "pat": 0.982, "shp": 0.852, "guess": "polygon", "static": true}
+{"f": 447, "t": 29.159, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.0, 48.0, 46.0], "psr": 14.79, "col": 0.551, "pat": 0.984, "shp": 0.903, "guess": "polygon", "static": true}
+{"f": 448, "t": 29.218, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.2, 48.0, 46.0], "psr": 14.76, "col": 0.551, "pat": 0.984, "shp": 0.876, "guess": "polygon", "static": true}
+{"f": 449, "t": 29.29, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.2, 48.0, 46.0], "psr": 14.8, "col": 0.547, "pat": 0.984, "shp": 0.871, "guess": "polygon", "static": true}
+{"f": 450, "t": 29.358, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.1, 48.0, 46.0], "psr": 14.91, "col": 0.55, "pat": 0.983, "shp": 0.878, "guess": "polygon", "static": true}
+{"f": 451, "t": 29.42, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.0, 48.0, 46.0], "psr": 14.85, "col": 0.552, "pat": 0.985, "shp": 0.875, "guess": "polygon", "static": true}
+{"f": 452, "t": 29.49, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.1, 48.0, 46.0], "psr": 14.54, "col": 0.555, "pat": 0.981, "shp": 0.884, "guess": "polygon", "static": true}
+{"f": 453, "t": 29.553, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.0, 48.0, 46.0], "psr": 14.76, "col": 0.547, "pat": 0.981, "shp": 0.899, "guess": "polygon", "static": true}
+{"f": 454, "t": 29.621, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.0, 48.0, 46.0], "psr": 14.66, "col": 0.548, "pat": 0.985, "shp": 0.848, "guess": "polygon", "static": true}
+{"f": 455, "t": 29.689, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.2, 48.0, 46.0], "psr": 14.73, "col": 0.55, "pat": 0.982, "shp": 0.875, "guess": "polygon", "static": true}
+{"f": 456, "t": 29.753, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.0, 48.0, 46.0], "psr": 14.76, "col": 0.55, "pat": 0.983, "shp": 0.86, "guess": "polygon", "static": true}
+{"f": 457, "t": 29.821, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 338.9, 48.0, 46.0], "psr": 14.8, "col": 0.554, "pat": 0.979, "shp": 0.875, "guess": "polygon", "static": true}
+{"f": 458, "t": 29.889, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.1, 48.0, 46.0], "psr": 14.8, "col": 0.549, "pat": 0.984, "shp": 0.865, "guess": "polygon", "static": true}
+{"f": 459, "t": 29.953, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.1, 48.0, 46.0], "psr": 14.87, "col": 0.552, "pat": 0.984, "shp": 0.884, "guess": "polygon", "static": true}
+{"f": 460, "t": 30.022, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.1, 48.0, 46.0], "psr": 14.81, "col": 0.551, "pat": 0.986, "shp": 0.865, "guess": "polygon", "static": true}
+{"f": 461, "t": 30.086, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.3, 48.0, 46.0], "psr": 14.71, "col": 0.552, "pat": 0.986, "shp": 0.869, "guess": "polygon", "static": true}
+{"f": 462, "t": 30.116, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.3, 48.0, 46.0], "psr": 14.83, "col": 0.548, "pat": 0.987, "shp": 0.883, "guess": "polygon", "static": true}
+{"f": 463, "t": 30.183, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 339.2, 48.0, 46.0], "psr": 14.63, "col": 0.55, "pat": 0.985, "shp": 0.885, "guess": "polygon", "static": true}
+{"f": 464, "t": 30.253, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.2, 48.0, 46.0], "psr": 14.66, "col": 0.552, "pat": 0.987, "shp": 0.859, "guess": "polygon", "static": true}
+{"f": 465, "t": 30.321, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.2, 48.0, 46.0], "psr": 14.74, "col": 0.551, "pat": 0.983, "shp": 0.883, "guess": "polygon", "static": true}
+{"f": 466, "t": 30.386, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.1, 48.0, 46.0], "psr": 14.9, "col": 0.549, "pat": 0.983, "shp": 0.864, "guess": "polygon", "static": true}
+{"f": 467, "t": 30.454, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.2, 48.0, 46.0], "psr": 14.61, "col": 0.553, "pat": 0.987, "shp": 0.876, "guess": "polygon", "static": true}
+{"f": 468, "t": 30.521, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.2, 48.0, 46.0], "psr": 14.65, "col": 0.554, "pat": 0.984, "shp": 0.87, "guess": "polygon", "static": true}
+{"f": 469, "t": 30.59, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.5, 339.2, 48.0, 46.0], "psr": 14.81, "col": 0.552, "pat": 0.983, "shp": 0.877, "guess": "polygon", "static": true}
+{"f": 470, "t": 30.654, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.2, 48.0, 46.0], "psr": 14.73, "col": 0.551, "pat": 0.99, "shp": 0.957, "guess": "polygon", "static": true}
+{"f": 471, "t": 30.717, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.2, 48.0, 46.0], "psr": 14.73, "col": 0.551, "pat": 0.983, "shp": 0.896, "guess": "polygon", "static": true}
+{"f": 472, "t": 30.749, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.2, 48.0, 46.0], "psr": 14.82, "col": 0.553, "pat": 0.987, "shp": 0.912, "guess": "polygon", "static": true}
+{"f": 473, "t": 30.816, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.1, 48.0, 46.0], "psr": 14.6, "col": 0.551, "pat": 0.985, "shp": 0.853, "guess": "polygon", "static": true}
+{"f": 474, "t": 30.886, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.2, 48.0, 46.0], "psr": 14.74, "col": 0.555, "pat": 0.986, "shp": 0.884, "guess": "polygon", "static": true}
+{"f": 475, "t": 30.954, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.2, 48.0, 46.0], "psr": 14.82, "col": 0.548, "pat": 0.983, "shp": 0.899, "guess": "polygon", "static": true}
+{"f": 476, "t": 31.018, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.2, 48.0, 46.0], "psr": 14.71, "col": 0.552, "pat": 0.983, "shp": 0.903, "guess": "polygon", "static": true}
+{"f": 477, "t": 31.086, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.3, 48.0, 46.0], "psr": 14.74, "col": 0.553, "pat": 0.986, "shp": 0.856, "guess": "polygon", "static": true}
+{"f": 478, "t": 31.154, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.3, 48.0, 46.0], "psr": 14.8, "col": 0.553, "pat": 0.986, "shp": 0.849, "guess": "polygon", "static": true}
+{"f": 479, "t": 31.219, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.2, 48.0, 46.0], "psr": 14.73, "col": 0.556, "pat": 0.989, "shp": 0.874, "guess": "polygon", "static": true}
+{"f": 480, "t": 31.285, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.3, 48.0, 46.0], "psr": 14.84, "col": 0.554, "pat": 0.986, "shp": 0.861, "guess": "polygon", "static": true}
+{"f": 481, "t": 31.35, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.2, 48.0, 46.0], "psr": 14.82, "col": 0.551, "pat": 0.986, "shp": 0.885, "guess": "polygon", "static": true}
+{"f": 482, "t": 31.417, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.2, 48.0, 46.0], "psr": 14.62, "col": 0.549, "pat": 0.983, "shp": 0.878, "guess": "polygon", "static": true}
+{"f": 483, "t": 31.485, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.3, 48.0, 46.0], "psr": 14.76, "col": 0.55, "pat": 0.988, "shp": 0.888, "guess": "polygon", "static": true}
+{"f": 484, "t": 31.548, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.3, 48.0, 46.0], "psr": 14.76, "col": 0.552, "pat": 0.989, "shp": 0.89, "guess": "polygon", "static": true}
+{"f": 485, "t": 31.618, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 339.2, 48.0, 46.0], "psr": 14.73, "col": 0.551, "pat": 0.986, "shp": 0.862, "guess": "polygon", "static": true}
+{"f": 486, "t": 31.685, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 339.4, 48.0, 46.0], "psr": 14.63, "col": 0.552, "pat": 0.984, "shp": 0.882, "guess": "polygon", "static": true}
+{"f": 487, "t": 31.749, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 339.4, 48.0, 46.0], "psr": 14.86, "col": 0.548, "pat": 0.985, "shp": 0.884, "guess": "polygon", "static": true}
+{"f": 488, "t": 31.817, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 339.4, 48.0, 46.0], "psr": 14.83, "col": 0.548, "pat": 0.988, "shp": 0.903, "guess": "polygon", "static": true}
+{"f": 489, "t": 31.885, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 339.4, 48.0, 46.0], "psr": 14.77, "col": 0.549, "pat": 0.985, "shp": 0.885, "guess": "polygon", "static": true}
+{"f": 490, "t": 31.949, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 339.4, 48.0, 46.0], "psr": 14.69, "col": 0.548, "pat": 0.983, "shp": 0.866, "guess": "polygon", "static": true}
+{"f": 491, "t": 32.017, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.4, 48.0, 46.0], "psr": 14.79, "col": 0.545, "pat": 0.985, "shp": 0.891, "guess": "polygon", "static": true}
+{"f": 492, "t": 32.079, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.6, 48.0, 46.0], "psr": 14.87, "col": 0.551, "pat": 0.984, "shp": 0.865, "guess": "polygon", "static": true}
+{"f": 493, "t": 32.145, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 339.6, 48.0, 46.0], "psr": 14.84, "col": 0.553, "pat": 0.986, "shp": 0.883, "guess": "polygon", "static": true}
+{"f": 494, "t": 32.217, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 339.6, 48.0, 46.0], "psr": 14.78, "col": 0.553, "pat": 0.981, "shp": 0.912, "guess": "polygon", "static": true}
+{"f": 495, "t": 32.282, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 339.7, 48.0, 46.0], "psr": 14.82, "col": 0.548, "pat": 0.982, "shp": 0.892, "guess": "polygon", "static": true}
+{"f": 496, "t": 32.35, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 339.6, 48.0, 46.0], "psr": 14.77, "col": 0.553, "pat": 0.981, "shp": 0.867, "guess": "polygon", "static": true}
+{"f": 497, "t": 32.417, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 339.7, 48.0, 46.0], "psr": 14.62, "col": 0.555, "pat": 0.985, "shp": 0.865, "guess": "polygon", "static": true}
+{"f": 498, "t": 32.482, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.7, 48.0, 46.0], "psr": 14.77, "col": 0.553, "pat": 0.985, "shp": 0.852, "guess": "polygon", "static": true}
+{"f": 499, "t": 32.55, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.7, 48.0, 46.0], "psr": 14.82, "col": 0.549, "pat": 0.985, "shp": 0.87, "guess": "polygon", "static": true}
+{"f": 500, "t": 32.614, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.7, 48.0, 46.0], "psr": 14.77, "col": 0.553, "pat": 0.983, "shp": 0.89, "guess": "polygon", "static": true}
+{"f": 501, "t": 32.682, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.6, 339.7, 48.0, 46.0], "psr": 14.83, "col": 0.55, "pat": 0.988, "shp": 0.904, "guess": "polygon", "static": true}
+{"f": 502, "t": 32.749, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.8, 339.8, 48.0, 46.0], "psr": 14.86, "col": 0.55, "pat": 0.987, "shp": 0.907, "guess": "polygon", "static": true}
+{"f": 503, "t": 32.813, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 339.9, 48.0, 46.0], "psr": 14.84, "col": 0.547, "pat": 0.988, "shp": 0.913, "guess": "polygon", "static": true}
+{"f": 504, "t": 32.881, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 340.0, 48.0, 46.0], "psr": 14.79, "col": 0.548, "pat": 0.985, "shp": 0.88, "guess": "polygon", "static": true}
+{"f": 505, "t": 32.949, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.8, 340.0, 48.0, 46.0], "psr": 14.85, "col": 0.551, "pat": 0.987, "shp": 0.906, "guess": "polygon", "static": true}
+{"f": 506, "t": 33.014, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 340.0, 48.0, 46.0], "psr": 14.58, "col": 0.554, "pat": 0.987, "shp": 0.862, "guess": "polygon", "static": true}
+{"f": 507, "t": 33.081, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.8, 340.2, 48.0, 46.0], "psr": 14.84, "col": 0.549, "pat": 0.985, "shp": 0.888, "guess": "polygon", "static": true}
+{"f": 508, "t": 33.145, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.8, 340.2, 48.0, 46.0], "psr": 14.85, "col": 0.556, "pat": 0.985, "shp": 0.825, "guess": "polygon", "static": true}
+{"f": 509, "t": 33.177, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.8, 340.2, 48.0, 46.0], "psr": 14.75, "col": 0.55, "pat": 0.984, "shp": 0.91, "guess": "polygon", "static": true}
+{"f": 510, "t": 33.246, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.8, 340.1, 48.0, 46.0], "psr": 14.75, "col": 0.546, "pat": 0.987, "shp": 0.895, "guess": "polygon", "static": true}
+{"f": 511, "t": 33.314, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.8, 340.5, 48.0, 46.0], "psr": 14.92, "col": 0.552, "pat": 0.985, "shp": 0.9, "guess": "irregular", "static": true}
+{"f": 512, "t": 33.381, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.8, 340.7, 48.0, 46.0], "psr": 14.86, "col": 0.556, "pat": 0.981, "shp": 0.901, "guess": "polygon", "static": true}
+{"f": 513, "t": 33.445, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.8, 340.7, 48.0, 46.0], "psr": 15.24, "col": 0.558, "pat": 0.978, "shp": 0.861, "guess": "polygon", "static": true}
+{"f": 514, "t": 33.514, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 340.8, 48.0, 46.0], "psr": 14.71, "col": 0.559, "pat": 0.979, "shp": 0.834, "guess": "polygon", "static": true}
+{"f": 515, "t": 33.578, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 340.9, 48.0, 46.0], "psr": 12.79, "col": 0.561, "pat": 0.978, "shp": 0.837, "guess": "polygon", "static": true}
+{"f": 516, "t": 33.645, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [242.7, 340.9, 48.0, 46.0], "psr": 10.3, "col": 0.551, "pat": 0.976, "shp": 0.831, "guess": "polygon", "static": true}
+{"f": 517, "t": 33.714, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [243.3, 340.7, 48.0, 46.0], "psr": 8.18, "col": 0.554, "pat": 0.956, "shp": 0.84, "guess": "polygon", "static": true}
+{"f": 518, "t": 33.777, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [244.8, 340.3, 48.0, 46.0], "psr": 6.81, "col": 0.55, "pat": 0.952, "shp": 0.821, "guess": "irregular", "static": false}
+{"f": 519, "t": 33.845, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [245.0, 339.8, 48.0, 46.0], "psr": 6.28, "col": 0.55, "pat": 0.941, "shp": 0.808, "guess": "polygon", "static": true}
+{"f": 520, "t": 33.913, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [245.8, 338.9, 48.0, 46.0], "psr": 5.69, "col": 0.549, "pat": 0.943, "shp": 0.819, "guess": "irregular", "static": true}
+{"f": 521, "t": 33.977, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [246.4, 336.6, 48.0, 46.0], "psr": 5.04, "col": 0.545, "pat": 0.957, "shp": 0.804, "guess": "polygon", "static": false}
+{"f": 522, "t": 34.045, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [246.4, 335.2, 48.0, 46.0], "psr": 4.52, "col": 0.53, "pat": 0.957, "shp": 0.815, "guess": "irregular", "static": false}
+{"f": 523, "t": 34.113, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [246.5, 335.0, 48.0, 46.0], "psr": 4.67, "col": 0.535, "pat": 0.96, "shp": 0.798, "guess": "polygon", "static": true}
+{"f": 524, "t": 34.177, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [246.1, 335.7, 48.0, 46.0], "psr": 4.95, "col": 0.535, "pat": 0.962, "shp": 0.803, "guess": "irregular", "static": true}
+{"f": 525, "t": 34.246, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [246.0, 336.2, 48.0, 46.0], "psr": 5.35, "col": 0.533, "pat": 0.955, "shp": 0.884, "guess": "polygon", "static": true}
+{"f": 526, "t": 34.309, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [245.7, 337.4, 48.0, 46.0], "psr": 5.84, "col": 0.532, "pat": 0.964, "shp": 0.831, "guess": "irregular", "static": true}
+{"f": 527, "t": 34.341, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [245.5, 338.1, 48.0, 46.0], "psr": 6.11, "col": 0.535, "pat": 0.965, "shp": 0.783, "guess": "polygon", "static": false}
+{"f": 528, "t": 34.41, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [246.0, 339.0, 48.0, 46.0], "psr": 7.14, "col": 0.535, "pat": 0.971, "shp": 0.859, "guess": "polygon", "static": true}
+{"f": 529, "t": 34.479, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [247.3, 339.3, 48.0, 46.0], "psr": 7.58, "col": 0.524, "pat": 0.957, "shp": 0.835, "guess": "irregular", "static": true}
+{"f": 530, "t": 34.545, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [248.9, 338.9, 48.0, 46.0], "psr": 7.68, "col": 0.527, "pat": 0.957, "shp": 0.838, "guess": "polygon", "static": false}
+{"f": 531, "t": 34.61, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [249.1, 338.0, 48.0, 46.0], "psr": 7.37, "col": 0.52, "pat": 0.961, "shp": 0.862, "guess": "polygon", "static": true}
+{"f": 532, "t": 34.678, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [250.4, 336.8, 48.0, 46.0], "psr": 6.82, "col": 0.52, "pat": 0.957, "shp": 0.847, "guess": "polygon", "static": false}
+{"f": 533, "t": 34.746, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [251.0, 335.9, 48.0, 46.0], "psr": 6.1, "col": 0.519, "pat": 0.957, "shp": 0.862, "guess": "irregular", "static": false}
+{"f": 534, "t": 34.809, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [252.1, 337.0, 48.0, 46.0], "psr": 5.7, "col": 0.517, "pat": 0.961, "shp": 0.83, "guess": "irregular", "static": true}
+{"f": 535, "t": 34.877, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [252.5, 336.8, 48.0, 46.0], "psr": 5.29, "col": 0.513, "pat": 0.959, "shp": 0.818, "guess": "irregular", "static": true}
+{"f": 536, "t": 34.94, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [250.3, 335.8, 48.0, 46.0], "psr": 5.2, "col": 0.512, "pat": 0.965, "shp": 0.825, "guess": "irregular", "static": false}
+{"f": 537, "t": 34.972, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [248.9, 333.6, 48.0, 46.0], "psr": 5.37, "col": 0.504, "pat": 0.966, "shp": 0.83, "guess": "irregular", "static": false}
+{"f": 538, "t": 35.041, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [247.5, 331.2, 48.0, 46.0], "psr": 5.48, "col": 0.497, "pat": 0.957, "shp": 0.81, "guess": "irregular", "static": false}
+{"f": 539, "t": 35.109, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [245.6, 329.2, 48.0, 46.0], "psr": 5.47, "col": 0.515, "pat": 0.952, "shp": 0.787, "guess": "irregular", "static": false}
+{"f": 540, "t": 35.177, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [243.1, 326.5, 48.0, 46.0], "psr": 5.23, "col": 0.503, "pat": 0.961, "shp": 0.848, "guess": "irregular", "static": false}
+{"f": 541, "t": 35.242, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [239.3, 321.7, 48.0, 46.0], "psr": 5.02, "col": 0.497, "pat": 0.95, "shp": 0.851, "guess": "irregular", "static": false}
+{"f": 542, "t": 35.309, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [235.6, 315.9, 48.0, 46.0], "psr": 5.31, "col": 0.49, "pat": 0.951, "shp": 0.806, "guess": "irregular", "static": false}
+{"f": 543, "t": 35.377, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [234.0, 309.9, 48.0, 46.0], "psr": 5.95, "col": 0.484, "pat": 0.945, "shp": 0.801, "guess": "irregular", "static": false}
+{"f": 544, "t": 35.441, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [235.0, 307.2, 48.0, 46.0], "psr": 5.84, "col": 0.492, "pat": 0.951, "shp": 0.797, "guess": "irregular", "static": false}
+{"f": 545, "t": 35.509, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [235.6, 302.6, 48.0, 46.0], "psr": 4.73, "col": 0.485, "pat": 0.936, "shp": 0.804, "guess": "irregular", "static": false}
+{"f": 546, "t": 35.569, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [239.3, 300.0, 48.0, 46.0], "psr": 4.91, "col": 0.473, "pat": 0.939, "shp": 0.785, "guess": "irregular", "static": false}
+{"f": 547, "t": 35.641, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [243.6, 297.7, 48.0, 46.0], "psr": 5.35, "col": 0.47, "pat": 0.945, "shp": 0.837, "guess": "irregular", "static": false}
+{"f": 548, "t": 35.709, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [249.2, 295.5, 48.0, 46.0], "psr": 5.55, "col": 0.473, "pat": 0.948, "shp": 0.789, "guess": "irregular", "static": false}
+{"f": 549, "t": 35.773, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [253.6, 292.6, 48.0, 46.0], "psr": 5.34, "col": 0.474, "pat": 0.946, "shp": 0.822, "guess": "irregular", "static": false}
+{"f": 550, "t": 35.84, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [262.2, 287.4, 48.0, 46.0], "psr": 5.24, "col": 0.47, "pat": 0.937, "shp": 0.833, "guess": "irregular", "static": false}
+{"f": 551, "t": 35.909, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [268.8, 283.2, 48.0, 46.0], "psr": 6.12, "col": 0.445, "pat": 0.949, "shp": 0.779, "guess": "irregular", "static": false}
+{"f": 552, "t": 35.973, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [273.5, 280.0, 48.0, 46.0], "psr": 5.11, "col": 0.458, "pat": 0.951, "shp": 0.812, "guess": "irregular", "static": false}
+{"f": 553, "t": 36.041, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [284.1, 275.4, 48.0, 46.0], "psr": 4.8, "col": 0.468, "pat": 0.946, "shp": 0.868, "guess": "irregular", "static": false}
+{"f": 554, "t": 36.109, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [295.1, 268.0, 48.0, 46.0], "psr": 6.41, "col": 0.464, "pat": 0.956, "shp": 0.845, "guess": "irregular", "static": false}
+{"f": 555, "t": 36.174, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [302.6, 261.9, 48.0, 46.0], "psr": 7.3, "col": 0.461, "pat": 0.955, "shp": 0.825, "guess": "deformable", "static": false}
+{"f": 556, "t": 36.241, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [309.0, 255.5, 48.0, 46.0], "psr": 7.12, "col": 0.446, "pat": 0.952, "shp": 0.772, "guess": "irregular", "static": false}
+{"f": 557, "t": 36.301, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [313.0, 250.0, 48.0, 46.0], "psr": 7.11, "col": 0.44, "pat": 0.954, "shp": 0.784, "guess": "deformable", "static": false}
+{"f": 558, "t": 36.368, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [318.2, 245.7, 48.0, 46.0], "psr": 6.85, "col": 0.44, "pat": 0.958, "shp": 0.868, "guess": "deformable", "static": false}
+{"f": 559, "t": 36.445, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [321.7, 240.6, 48.0, 46.0], "psr": 6.83, "col": 0.444, "pat": 0.959, "shp": 0.913, "guess": "deformable", "static": false}
+{"f": 560, "t": 36.504, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [324.8, 236.2, 48.0, 46.0], "psr": 6.95, "col": 0.434, "pat": 0.962, "shp": 0.822, "guess": "deformable", "static": false}
+{"f": 561, "t": 36.572, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [327.3, 232.6, 48.0, 46.0], "psr": 7.15, "col": 0.431, "pat": 0.966, "shp": 0.842, "guess": "deformable", "static": false}
+{"f": 562, "t": 36.641, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [329.0, 230.0, 48.0, 46.0], "psr": 7.19, "col": 0.425, "pat": 0.966, "shp": 0.826, "guess": "deformable", "static": false}
+{"f": 563, "t": 36.705, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [330.2, 227.5, 48.0, 46.0], "psr": 6.95, "col": 0.422, "pat": 0.956, "shp": 0.842, "guess": "irregular", "static": false}
+{"f": 564, "t": 36.773, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [330.6, 225.4, 48.0, 46.0], "psr": 6.99, "col": 0.415, "pat": 0.96, "shp": 0.81, "guess": "irregular", "static": false}
+{"f": 565, "t": 36.838, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [330.8, 223.5, 48.0, 46.0], "psr": 6.8, "col": 0.42, "pat": 0.962, "shp": 0.799, "guess": "irregular", "static": false}
+{"f": 566, "t": 36.901, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [331.8, 221.9, 48.0, 46.0], "psr": 6.63, "col": 0.413, "pat": 0.965, "shp": 0.821, "guess": "deformable", "static": false}
+{"f": 567, "t": 36.973, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [333.1, 221.8, 48.0, 46.0], "psr": 6.75, "col": 0.413, "pat": 0.956, "shp": 0.842, "guess": "irregular", "static": false}
+{"f": 568, "t": 37.037, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [333.6, 224.8, 48.0, 46.0], "psr": 6.91, "col": 0.416, "pat": 0.967, "shp": 0.786, "guess": "irregular", "static": false}
+{"f": 569, "t": 37.105, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [334.7, 227.6, 48.0, 46.0], "psr": 6.86, "col": 0.421, "pat": 0.968, "shp": 0.835, "guess": "irregular", "static": false}
+{"f": 570, "t": 37.173, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [334.9, 229.9, 48.0, 46.0], "psr": 6.84, "col": 0.422, "pat": 0.966, "shp": 0.802, "guess": "deformable", "static": false}
+{"f": 571, "t": 37.237, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [337.1, 232.8, 48.0, 46.0], "psr": 6.69, "col": 0.425, "pat": 0.977, "shp": 0.796, "guess": "deformable", "static": false}
+{"f": 572, "t": 37.305, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [341.5, 236.7, 48.0, 46.0], "psr": 6.72, "col": 0.429, "pat": 0.959, "shp": 0.863, "guess": "deformable", "static": false}
+{"f": 573, "t": 37.369, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [346.5, 241.5, 48.0, 46.0], "psr": 7.11, "col": 0.432, "pat": 0.956, "shp": 0.777, "guess": "deformable", "static": false}
+{"f": 574, "t": 37.4, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [349.5, 244.9, 48.0, 46.0], "psr": 7.28, "col": 0.441, "pat": 0.953, "shp": 0.862, "guess": "irregular", "static": false}
+{"f": 575, "t": 37.465, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [354.3, 249.7, 48.0, 46.0], "psr": 7.33, "col": 0.446, "pat": 0.951, "shp": 0.839, "guess": "irregular", "static": false}
+{"f": 576, "t": 37.537, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [361.9, 255.4, 48.0, 46.0], "psr": 7.2, "col": 0.44, "pat": 0.961, "shp": 0.845, "guess": "irregular", "static": false}
+{"f": 577, "t": 37.605, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [370.9, 261.5, 48.0, 46.0], "psr": 7.17, "col": 0.457, "pat": 0.946, "shp": 0.818, "guess": "irregular", "static": false}
+{"f": 578, "t": 37.67, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [380.7, 269.0, 48.0, 46.0], "psr": 7.59, "col": 0.459, "pat": 0.944, "shp": 0.798, "guess": "deformable", "static": false}
+{"f": 579, "t": 37.738, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [392.3, 276.5, 48.0, 46.0], "psr": 7.83, "col": 0.472, "pat": 0.943, "shp": 0.811, "guess": "irregular", "static": false}
+{"f": 580, "t": 37.806, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [404.6, 280.4, 48.0, 46.0], "psr": 8.18, "col": 0.479, "pat": 0.956, "shp": 0.784, "guess": "irregular", "static": false}
+{"f": 581, "t": 37.869, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [416.6, 282.3, 48.0, 46.0], "psr": 8.83, "col": 0.48, "pat": 0.957, "shp": 0.935, "guess": "irregular", "static": false}
+{"f": 582, "t": 37.938, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [428.7, 281.8, 48.0, 46.0], "psr": 9.18, "col": 0.478, "pat": 0.96, "shp": 0.893, "guess": "irregular", "static": false}
+{"f": 583, "t": 38.001, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [440.4, 281.3, 48.0, 46.0], "psr": 9.44, "col": 0.478, "pat": 0.962, "shp": 0.87, "guess": "irregular", "static": false}
+{"f": 584, "t": 38.07, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [452.5, 279.4, 48.0, 46.0], "psr": 9.62, "col": 0.479, "pat": 0.969, "shp": 0.795, "guess": "polygon", "static": false}
+{"f": 585, "t": 38.137, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [461.8, 275.5, 48.0, 46.0], "psr": 9.46, "col": 0.483, "pat": 0.959, "shp": 0.925, "guess": "polygon", "static": false}
+{"f": 586, "t": 38.199, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [469.2, 270.1, 48.0, 46.0], "psr": 9.46, "col": 0.482, "pat": 0.964, "shp": 0.846, "guess": "polygon", "static": false}
+{"f": 587, "t": 38.269, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [474.0, 263.7, 48.0, 46.0], "psr": 9.68, "col": 0.481, "pat": 0.974, "shp": 0.877, "guess": "irregular", "static": false}
+{"f": 588, "t": 38.337, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [478.7, 257.7, 48.0, 46.0], "psr": 10.23, "col": 0.477, "pat": 0.963, "shp": 0.825, "guess": "deformable", "static": false}
+{"f": 589, "t": 38.4, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [482.6, 252.7, 48.0, 46.0], "psr": 10.37, "col": 0.475, "pat": 0.963, "shp": 0.807, "guess": "irregular", "static": false}
+{"f": 590, "t": 38.469, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [483.8, 248.2, 48.0, 46.0], "psr": 10.32, "col": 0.47, "pat": 0.961, "shp": 0.876, "guess": "polygon", "static": false}
+{"f": 591, "t": 38.529, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [484.3, 243.2, 48.0, 46.0], "psr": 10.35, "col": 0.456, "pat": 0.964, "shp": 0.876, "guess": "polygon", "static": false}
+{"f": 592, "t": 38.565, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [484.8, 240.2, 48.0, 46.0], "psr": 10.24, "col": 0.458, "pat": 0.972, "shp": 0.881, "guess": "polygon", "static": false}
+{"f": 593, "t": 38.633, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [484.0, 229.5, 48.0, 46.0], "psr": 9.6, "col": 0.455, "pat": 0.967, "shp": 0.866, "guess": "polygon", "static": false}
+{"f": 594, "t": 38.702, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [482.3, 217.7, 48.0, 46.0], "psr": 9.78, "col": 0.45, "pat": 0.965, "shp": 0.754, "guess": "irregular", "static": false}
+{"f": 595, "t": 38.769, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [478.4, 204.0, 48.0, 46.0], "psr": 9.8, "col": 0.445, "pat": 0.964, "shp": 0.826, "guess": "irregular", "static": false}
+{"f": 596, "t": 38.833, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [475.7, 189.3, 48.0, 46.0], "psr": 9.56, "col": 0.422, "pat": 0.957, "shp": 0.862, "guess": "irregular", "static": false}
+{"f": 597, "t": 38.9, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [475.3, 174.8, 48.0, 46.0], "psr": 9.99, "col": 0.42, "pat": 0.961, "shp": 0.824, "guess": "irregular", "static": false}
+{"f": 598, "t": 38.97, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [473.0, 160.6, 48.0, 46.0], "psr": 9.95, "col": 0.42, "pat": 0.953, "shp": 0.829, "guess": "irregular", "static": false}
+{"f": 599, "t": 39.032, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [470.4, 147.7, 48.0, 46.0], "psr": 9.81, "col": 0.413, "pat": 0.951, "shp": 0.827, "guess": "irregular", "static": false}
+{"f": 600, "t": 39.101, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [471.3, 135.6, 48.0, 46.0], "psr": 9.67, "col": 0.419, "pat": 0.953, "shp": 0.832, "guess": "irregular", "static": false}
+{"f": 601, "t": 39.164, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [469.8, 123.4, 48.0, 46.0], "psr": 9.88, "col": 0.411, "pat": 0.949, "shp": 0.84, "guess": "irregular", "static": false}
+{"f": 602, "t": 39.196, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [470.2, 118.0, 48.0, 46.0], "psr": 9.62, "col": 0.408, "pat": 0.947, "shp": 0.815, "guess": "irregular", "static": false}
+{"f": 603, "t": 39.265, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [470.4, 108.9, 48.0, 46.0], "psr": 9.02, "col": 0.406, "pat": 0.945, "shp": 0.847, "guess": "irregular", "static": false}
+{"f": 604, "t": 39.333, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [471.9, 101.9, 48.0, 46.0], "psr": 8.93, "col": 0.407, "pat": 0.946, "shp": 0.818, "guess": "irregular", "static": false}
+{"f": 605, "t": 39.401, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [472.7, 97.6, 48.0, 46.0], "psr": 8.76, "col": 0.407, "pat": 0.951, "shp": 0.806, "guess": "irregular", "static": false}
+{"f": 606, "t": 39.465, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [473.6, 95.6, 48.0, 46.0], "psr": 8.44, "col": 0.405, "pat": 0.94, "shp": 0.833, "guess": "irregular", "static": false}
+{"f": 607, "t": 39.532, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [474.2, 97.4, 48.0, 46.0], "psr": 8.11, "col": 0.404, "pat": 0.951, "shp": 0.816, "guess": "irregular", "static": true}
+{"f": 608, "t": 39.601, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [473.9, 99.7, 48.0, 46.0], "psr": 8.84, "col": 0.402, "pat": 0.951, "shp": 0.806, "guess": "irregular", "static": false}
+{"f": 609, "t": 39.664, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [472.8, 106.5, 48.0, 46.0], "psr": 7.76, "col": 0.41, "pat": 0.96, "shp": 0.819, "guess": "irregular", "static": false}
+{"f": 610, "t": 39.732, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [472.5, 116.0, 48.0, 46.0], "psr": 8.22, "col": 0.412, "pat": 0.965, "shp": 0.82, "guess": "irregular", "static": false}
+{"f": 611, "t": 39.796, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [471.1, 129.5, 48.0, 46.0], "psr": 7.47, "col": 0.411, "pat": 0.967, "shp": 0.802, "guess": "irregular", "static": false}
+{"f": 612, "t": 39.865, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [468.4, 146.5, 48.0, 46.0], "psr": 7.67, "col": 0.418, "pat": 0.957, "shp": 0.815, "guess": "irregular", "static": false}
+{"f": 613, "t": 39.931, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [464.5, 165.5, 48.0, 46.0], "psr": 7.83, "col": 0.42, "pat": 0.958, "shp": 0.794, "guess": "irregular", "static": false}
+{"f": 614, "t": 39.997, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [459.0, 187.6, 48.0, 46.0], "psr": 7.69, "col": 0.424, "pat": 0.961, "shp": 0.889, "guess": "irregular", "static": false}
+{"f": 615, "t": 40.065, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [454.5, 212.5, 48.0, 46.0], "psr": 7.43, "col": 0.424, "pat": 0.948, "shp": 0.871, "guess": "irregular", "static": false}
+{"f": 616, "t": 40.134, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [450.1, 241.1, 48.0, 46.0], "psr": 7.6, "col": 0.437, "pat": 0.957, "shp": 0.86, "guess": "irregular", "static": false}
+{"f": 617, "t": 40.197, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [448.9, 268.8, 48.0, 46.0], "psr": 7.91, "col": 0.45, "pat": 0.962, "shp": 0.825, "guess": "irregular", "static": false}
+{"f": 618, "t": 40.265, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [446.2, 290.9, 48.0, 46.0], "psr": 7.96, "col": 0.46, "pat": 0.959, "shp": 0.825, "guess": "irregular", "static": false}
+{"f": 619, "t": 40.329, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [443.4, 303.6, 48.0, 46.0], "psr": 8.03, "col": 0.479, "pat": 0.926, "shp": 0.841, "guess": "irregular", "static": false}
+{"f": 620, "t": 40.361, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [440.2, 305.7, 48.0, 46.0], "psr": 9.39, "col": 0.473, "pat": 0.943, "shp": 0.838, "guess": "irregular", "static": false}
+{"f": 621, "t": 40.429, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [432.7, 306.4, 48.0, 46.0], "psr": 7.72, "col": 0.486, "pat": 0.929, "shp": 0.832, "guess": "irregular", "static": false}
+{"f": 622, "t": 40.497, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [420.9, 301.5, 48.0, 46.0], "psr": 8.16, "col": 0.473, "pat": 0.949, "shp": 0.837, "guess": "irregular", "static": false}
+{"f": 623, "t": 40.566, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [406.3, 294.9, 48.0, 46.0], "psr": 9.03, "col": 0.458, "pat": 0.944, "shp": 0.792, "guess": "irregular", "static": false}
+{"f": 624, "t": 40.628, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [391.8, 289.0, 48.0, 46.0], "psr": 9.05, "col": 0.46, "pat": 0.944, "shp": 0.821, "guess": "irregular", "static": false}
+{"f": 625, "t": 40.696, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [374.2, 280.9, 48.0, 46.0], "psr": 8.76, "col": 0.448, "pat": 0.951, "shp": 0.827, "guess": "irregular", "static": false}
+{"f": 626, "t": 40.765, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [357.3, 271.4, 48.0, 46.0], "psr": 7.86, "col": 0.426, "pat": 0.945, "shp": 0.801, "guess": "irregular", "static": false}
+{"f": 627, "t": 40.829, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [342.1, 260.0, 48.0, 46.0], "psr": 6.76, "col": 0.423, "pat": 0.951, "shp": 0.844, "guess": "irregular", "static": false}
+{"f": 628, "t": 40.897, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [330.0, 246.0, 48.0, 46.0], "psr": 5.57, "col": 0.441, "pat": 0.948, "shp": 0.798, "guess": "irregular", "static": false}
+{"f": 629, "t": 40.961, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [320.3, 232.0, 48.0, 46.0], "psr": 4.85, "col": 0.446, "pat": 0.947, "shp": 0.868, "guess": "irregular", "static": false}
+{"f": 630, "t": 40.992, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [317.0, 224.4, 48.0, 46.0], "psr": 5.74, "col": 0.421, "pat": 0.948, "shp": 0.795, "guess": "irregular", "static": false}
+{"f": 631, "t": 41.06, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [310.7, 208.8, 48.0, 46.0], "psr": 6.06, "col": 0.418, "pat": 0.956, "shp": 0.838, "guess": "irregular", "static": false}
+{"f": 632, "t": 41.13, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [308.4, 192.2, 48.0, 46.0], "psr": 4.3, "col": 0.443, "pat": 0.965, "shp": 0.776, "guess": "deformable", "static": false}
+{"f": 633, "t": 41.197, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [310.1, 172.6, 48.0, 46.0], "psr": 4.26, "col": 0.475, "pat": 0.931, "shp": 0.793, "guess": "irregular", "static": false}
+{"f": 634, "t": 41.257, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [313.9, 153.9, 48.0, 46.0], "psr": 4.48, "col": 0.501, "pat": 0.948, "shp": 0.803, "guess": "irregular", "static": false}
+{"f": 635, "t": 41.328, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 1, "bbox": [313.9, 153.9, 48.0, 46.0], "psr": 4.48, "col": 0.501, "pat": 0.948, "shp": 0.803, "guess": "irregular", "static": false}
+{"f": 636, "t": 41.397, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [318.2, 119.5, 48.0, 46.0], "psr": 4.37, "col": 0.503, "pat": 0.951, "shp": 0.832, "guess": "irregular", "static": false}
+{"f": 637, "t": 41.461, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [318.5, 106.7, 48.0, 46.0], "psr": 4.38, "col": 0.495, "pat": 0.945, "shp": 0.801, "guess": "irregular", "static": false}
+{"f": 638, "t": 41.528, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 1, "bbox": [318.5, 106.7, 48.0, 46.0], "psr": 4.38, "col": 0.495, "pat": 0.945, "shp": 0.801, "guess": "irregular", "static": false}
+{"f": 639, "t": 41.592, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 2, "bbox": [318.5, 106.7, 48.0, 46.0], "psr": 4.38, "col": 0.495, "pat": 0.945, "shp": 0.801, "guess": "irregular", "static": false}
+{"f": 640, "t": 41.661, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 3, "bbox": [318.5, 106.7, 48.0, 46.0], "psr": 4.38, "col": 0.495, "pat": 0.945, "shp": 0.801, "guess": "rectangle", "static": false}
+{"f": 641, "t": 41.727, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 4, "bbox": [318.5, 106.7, 48.0, 46.0], "psr": 4.38, "col": 0.495, "pat": 0.945, "shp": 0.801, "guess": "rectangle", "static": false}
+{"f": 642, "t": 41.792, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 5, "bbox": [318.5, 106.7, 48.0, 46.0], "psr": 4.38, "col": 0.495, "pat": 0.945, "shp": 0.801, "guess": "polygon", "static": false}
+{"f": 643, "t": 41.86, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 6, "bbox": [318.5, 106.7, 48.0, 46.0], "psr": 4.38, "col": 0.495, "pat": 0.945, "shp": 0.801, "guess": "polygon", "static": false}
+{"f": 644, "t": 41.928, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 7, "bbox": [318.5, 106.7, 48.0, 46.0], "psr": 4.38, "col": 0.495, "pat": 0.945, "shp": 0.801, "guess": "polygon", "static": false}
+{"f": 645, "t": 41.989, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 8, "bbox": [318.5, 106.7, 48.0, 46.0], "psr": 4.38, "col": 0.495, "pat": 0.945, "shp": 0.801, "guess": "polygon", "static": false}
+{"f": 646, "t": 42.057, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [331.5, 98.2, 48.0, 46.0], "psr": 4.83, "col": 0.559, "pat": 0.849, "shp": 0.832, "guess": "rectangle", "static": false}
+{"f": 647, "t": 42.128, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 1, "bbox": [331.5, 98.2, 48.0, 46.0], "psr": 4.83, "col": 0.559, "pat": 0.849, "shp": 0.832, "guess": "rectangle", "static": false}
+{"f": 648, "t": 42.192, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [333.1, 100.2, 48.0, 46.0], "psr": 4.67, "col": 0.554, "pat": 0.838, "shp": 0.821, "guess": "rectangle", "static": true}
+{"f": 649, "t": 42.26, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 1, "bbox": [333.1, 100.2, 48.0, 46.0], "psr": 4.67, "col": 0.554, "pat": 0.838, "shp": 0.821, "guess": "rectangle", "static": true}
+{"f": 650, "t": 42.324, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 2, "bbox": [333.1, 100.2, 48.0, 46.0], "psr": 4.67, "col": 0.554, "pat": 0.838, "shp": 0.821, "guess": "rectangle", "static": true}
+{"f": 651, "t": 42.392, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 3, "bbox": [333.1, 100.2, 48.0, 46.0], "psr": 4.67, "col": 0.554, "pat": 0.838, "shp": 0.821, "guess": "rectangle", "static": true}
+{"f": 652, "t": 42.459, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 4, "bbox": [333.1, 100.2, 48.0, 46.0], "psr": 4.67, "col": 0.554, "pat": 0.838, "shp": 0.821, "guess": "polygon", "static": true}
+{"f": 653, "t": 42.524, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 5, "bbox": [333.1, 100.2, 48.0, 46.0], "psr": 4.67, "col": 0.554, "pat": 0.838, "shp": 0.821, "guess": "rectangle", "static": true}
+{"f": 654, "t": 42.592, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 6, "bbox": [333.1, 100.2, 48.0, 46.0], "psr": 4.67, "col": 0.554, "pat": 0.838, "shp": 0.821, "guess": "rectangle", "static": true}
+{"f": 655, "t": 42.66, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 7, "bbox": [333.1, 100.2, 48.0, 46.0], "psr": 4.67, "col": 0.554, "pat": 0.838, "shp": 0.821, "guess": "rectangle", "static": true}
+{"f": 656, "t": 42.724, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 8, "bbox": [333.1, 100.2, 48.0, 46.0], "psr": 4.67, "col": 0.554, "pat": 0.838, "shp": 0.821, "guess": "rectangle", "static": true}
+{"f": 657, "t": 42.791, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 9}
+{"f": 658, "t": 42.862, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 10}
+{"f": 659, "t": 42.918, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 11}
+{"f": 660, "t": 42.999, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 12}
+{"f": 661, "t": 43.05, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 13}
+{"f": 662, "t": 43.118, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 14}
+{"f": 663, "t": 43.186, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 15}
+{"f": 664, "t": 43.242, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 16}
+{"f": 665, "t": 43.311, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 17}
+{"f": 666, "t": 43.373, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 18}
+{"f": 667, "t": 43.436, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 19}
+{"f": 668, "t": 43.488, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 20}
+{"f": 669, "t": 43.543, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 21}
+{"f": 670, "t": 43.636, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 22}
+{"f": 671, "t": 43.673, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 23}
+{"f": 672, "t": 43.738, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 24}
+{"f": 673, "t": 43.824, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 25}
+{"f": 674, "t": 43.873, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 26}
+{"f": 675, "t": 43.941, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 27}
+{"f": 676, "t": 44.003, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 28}
+{"f": 677, "t": 44.071, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 29}
+{"f": 678, "t": 44.139, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 30}
+{"f": 679, "t": 44.203, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 31}
+{"f": 680, "t": 44.271, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 32}
+{"f": 681, "t": 44.339, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 33}
+{"f": 682, "t": 44.404, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 34}
+{"f": 683, "t": 44.472, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 35}
+{"f": 684, "t": 44.565, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 36}
+{"f": 685, "t": 44.577, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 37}
+{"f": 686, "t": 44.635, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 38}
+{"f": 687, "t": 44.703, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 39}
+{"f": 688, "t": 44.771, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 40}
+{"f": 689, "t": 44.835, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 41}
+{"f": 690, "t": 44.918, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 42}
+{"f": 691, "t": 44.973, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 43}
+{"f": 692, "t": 45.053, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 44}
+{"f": 693, "t": 45.105, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 45}
+{"f": 694, "t": 45.168, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 46}
+{"f": 695, "t": 45.204, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 47}
+{"f": 696, "t": 45.268, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 48}
+{"f": 697, "t": 45.352, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 49}
+{"f": 698, "t": 45.42, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 50}
+{"f": 699, "t": 45.485, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 51}
+{"f": 700, "t": 45.553, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 52}
+{"f": 701, "t": 45.605, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 53}
+{"f": 702, "t": 45.686, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 54}
+{"f": 703, "t": 45.737, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 55}
+{"f": 704, "t": 45.839, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 56}
+{"f": 705, "t": 45.883, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 57}
+{"f": 706, "t": 45.937, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 58}
+{"f": 707, "t": 46.029, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 59}
+{"f": 708, "t": 46.093, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 60}
+{"f": 709, "t": 46.135, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 61}
+{"f": 710, "t": 46.229, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 62}
+{"f": 711, "t": 46.283, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 63}
+{"f": 712, "t": 46.363, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 64}
+{"f": 713, "t": 46.416, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 65}
+{"f": 714, "t": 46.484, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 66}
+{"f": 715, "t": 46.561, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 67}
+{"f": 716, "t": 46.616, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 68}
+{"f": 717, "t": 46.682, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 69}
+{"f": 718, "t": 46.749, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 70}
+{"f": 719, "t": 46.842, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 71}
+{"f": 720, "t": 46.907, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 72}
+{"f": 721, "t": 46.929, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 73}
+{"f": 722, "t": 47.015, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 74}
+{"f": 723, "t": 47.078, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 75}
+{"f": 724, "t": 47.16, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 76}
+{"f": 725, "t": 47.215, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 77}
+{"f": 726, "t": 47.264, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 78}
+{"f": 727, "t": 47.36, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 79}
+{"f": 728, "t": 47.415, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 80}
+{"f": 729, "t": 47.464, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 81}
+{"f": 730, "t": 47.547, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 82}
+{"f": 731, "t": 47.596, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 83}
+{"f": 732, "t": 47.63, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 84}
+{"f": 733, "t": 47.711, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 85}
+{"f": 734, "t": 47.765, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 86}
+{"f": 735, "t": 47.859, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 87}
+{"f": 736, "t": 47.91, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 88}
+{"f": 737, "t": 47.981, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 89}
+{"f": 738, "t": 48.047, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 90}
+{"f": 739, "t": 48.111, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 91}
+{"f": 740, "t": 48.164, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 92}
+{"f": 741, "t": 48.229, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 93}
+{"f": 742, "t": 48.311, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 94}
+{"f": 743, "t": 48.393, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 95}
+{"f": 744, "t": 48.443, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 96}
+{"f": 745, "t": 48.511, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 97}
+{"f": 746, "t": 48.574, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 98}
+{"f": 747, "t": 48.642, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 99}
+{"f": 748, "t": 48.695, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 100}
+{"f": 749, "t": 48.787, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 101}
+{"f": 750, "t": 48.825, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 102}
+{"f": 751, "t": 48.875, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 103}
+{"f": 752, "t": 48.942, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 104}
+{"f": 753, "t": 48.995, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 105}
+{"f": 754, "t": 49.087, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 106}
+{"f": 755, "t": 49.155, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 107}
+{"f": 756, "t": 49.21, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 108}
+{"f": 757, "t": 49.287, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 109}
+{"f": 758, "t": 49.342, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 110}
+{"f": 759, "t": 49.392, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 111}
+{"f": 760, "t": 49.454, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 112}
+{"f": 761, "t": 49.491, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 113}
+{"f": 762, "t": 49.559, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 114}
+{"f": 763, "t": 49.641, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 115}
+{"f": 764, "t": 49.692, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 116}
+{"f": 765, "t": 49.775, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 117}
+{"f": 766, "t": 49.843, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 118}
+{"f": 767, "t": 49.892, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 119}
+{"f": 768, "t": 49.975, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 120}
+{"f": 769, "t": 50.024, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 121}
+{"f": 770, "t": 50.092, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 122}
+{"f": 771, "t": 50.161, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 123}
+{"f": 772, "t": 50.238, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 124}
+{"f": 773, "t": 50.292, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 125}
+{"f": 774, "t": 50.374, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 126}
+{"f": 775, "t": 50.437, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 127}
+{"f": 776, "t": 50.506, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 128}
+{"f": 777, "t": 50.558, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 129}
+{"f": 778, "t": 50.638, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 130}
+{"f": 779, "t": 50.704, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 131}
+{"f": 780, "t": 50.756, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 132}
+{"f": 781, "t": 50.824, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 133}
+{"f": 782, "t": 50.892, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 134}
+{"f": 783, "t": 50.97, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 135}
+{"f": 784, "t": 51.024, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 136}
+{"f": 785, "t": 51.092, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 137}
+{"f": 786, "t": 51.156, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 138}
+{"f": 787, "t": 51.241, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 139}
+{"f": 788, "t": 51.287, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 140}
+{"f": 789, "t": 51.371, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 141}
+{"f": 790, "t": 51.451, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 142}
+{"f": 791, "t": 51.487, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 143}
+{"f": 792, "t": 51.556, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 144}
+{"f": 793, "t": 51.624, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 145}
+{"f": 794, "t": 51.687, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 146}
+{"f": 795, "t": 51.755, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 147}
+{"f": 796, "t": 51.834, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 148}
+{"f": 797, "t": 51.866, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 149}
+{"f": 798, "t": 51.934, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 150}
+{"f": 799, "t": 52.003, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 151}
+{"f": 800, "t": 52.055, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 152}
+{"f": 801, "t": 52.134, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 153}
+{"f": 802, "t": 52.215, "state": "SEARCHING", "label": "custom", "acp": "researching", "miss": 154}
+{"f": 803, "t": 52.281, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 155}
+{"f": 804, "t": 52.347, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 156}
+{"f": 805, "t": 52.415, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 157}
+{"f": 806, "t": 52.466, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 158}
+{"f": 807, "t": 52.547, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 159}
+{"f": 808, "t": 52.616, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 160}
+{"f": 809, "t": 52.663, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 161}
+{"f": 810, "t": 52.732, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 162}
+{"f": 811, "t": 52.802, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 163}
+{"f": 812, "t": 52.852, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 164}
+{"f": 813, "t": 52.92, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 165}
+{"f": 814, "t": 52.999, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 166}
+{"f": 815, "t": 53.017, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 167}
+{"f": 816, "t": 53.113, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 168}
+{"f": 817, "t": 53.164, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 169}
+{"f": 818, "t": 53.238, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 170}
+{"f": 819, "t": 53.31, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 171}
+{"f": 820, "t": 53.369, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 172}
+{"f": 821, "t": 53.435, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 173}
+{"f": 822, "t": 53.5, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 174}
+{"f": 823, "t": 53.575, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 175}
+{"f": 824, "t": 53.617, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 176}
+{"f": 825, "t": 53.668, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 177}
+{"f": 826, "t": 53.731, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 178}
+{"f": 827, "t": 53.799, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 179}
+{"f": 828, "t": 53.867, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 180}
+{"f": 829, "t": 53.929, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 181}
+{"f": 830, "t": 54.0, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 182}
+{"f": 831, "t": 54.065, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 183}
+{"f": 832, "t": 54.131, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 184}
+{"f": 833, "t": 54.199, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 185}
+{"f": 834, "t": 54.261, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 186}
+{"f": 835, "t": 54.332, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 187}
+{"f": 836, "t": 54.4, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 188}
+{"f": 837, "t": 54.461, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 189}
+{"f": 838, "t": 54.531, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 190}
+{"f": 839, "t": 54.609, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 191}
+{"f": 840, "t": 54.659, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 192}
+{"f": 841, "t": 54.729, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 193}
+{"f": 842, "t": 54.801, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 194}
+{"f": 843, "t": 54.849, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 195}
+{"f": 844, "t": 54.931, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 196}
+{"f": 845, "t": 54.996, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 197}
+{"f": 846, "t": 55.062, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 198}
+{"f": 847, "t": 55.131, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 199}
+{"f": 848, "t": 55.195, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 200}
+{"f": 849, "t": 55.262, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 201}
+{"f": 850, "t": 55.331, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 202}
+{"f": 851, "t": 55.395, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 203}
+{"f": 852, "t": 55.463, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 204}
+{"f": 853, "t": 55.527, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 205}
+{"f": 854, "t": 55.594, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 206}
+{"f": 855, "t": 55.663, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 207}
+{"f": 856, "t": 55.738, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 208}
+{"f": 857, "t": 55.807, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 209}
+{"f": 858, "t": 55.863, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 210}
+{"f": 859, "t": 55.926, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 211}
+{"f": 860, "t": 55.996, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 212}
+{"f": 861, "t": 56.058, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 213}
+{"f": 862, "t": 56.129, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 214}
+{"f": 863, "t": 56.206, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 215}
+{"f": 864, "t": 56.254, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 216}
+{"f": 865, "t": 56.312, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 217}
+{"f": 866, "t": 56.395, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 218}
+{"f": 867, "t": 56.46, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 219}
+{"f": 868, "t": 56.528, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 220}
+{"f": 869, "t": 56.596, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 221}
+{"f": 870, "t": 56.661, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 222}
+{"f": 871, "t": 56.729, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 223}
+{"f": 872, "t": 56.792, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 224}
+{"f": 873, "t": 56.859, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 225}
+{"f": 874, "t": 56.927, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 226}
+{"f": 875, "t": 56.992, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 227}
+{"f": 876, "t": 57.06, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 228}
+{"f": 877, "t": 57.127, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 229}
+{"f": 878, "t": 57.192, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 230}
+{"f": 879, "t": 57.259, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 231}
+{"f": 880, "t": 57.323, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 232}
+{"f": 881, "t": 57.39, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 233}
+{"f": 882, "t": 57.443, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 234}
+{"f": 883, "t": 57.507, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 235}
+{"f": 884, "t": 57.576, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 236}
+{"f": 885, "t": 57.671, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 237}
+{"f": 886, "t": 57.708, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 238}
+{"f": 887, "t": 57.776, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 239}
+{"f": 888, "t": 57.854, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 240}
+{"f": 889, "t": 57.886, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 241}
+{"f": 890, "t": 57.94, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 242}
+{"f": 891, "t": 58.008, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 243}
+{"f": 892, "t": 58.076, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 244}
+{"f": 893, "t": 58.139, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 245}
+{"f": 894, "t": 58.222, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 246}
+{"f": 895, "t": 58.291, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 247}
+{"f": 896, "t": 58.34, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 248}
+{"f": 897, "t": 58.423, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 249}
+{"f": 898, "t": 58.488, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 250}
+{"f": 899, "t": 58.555, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 251}
+{"f": 900, "t": 58.625, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 252}
+{"f": 901, "t": 58.687, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 253}
+{"f": 902, "t": 58.755, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 254}
+{"f": 903, "t": 58.826, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 255}
+{"f": 904, "t": 58.872, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 256}
+{"f": 905, "t": 58.939, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 257}
+{"f": 906, "t": 59.018, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 258}
+{"f": 907, "t": 59.037, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 259}
+{"f": 908, "t": 59.104, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 260}
+{"f": 909, "t": 59.172, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 261}
+{"f": 910, "t": 59.267, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 262}
+{"f": 911, "t": 59.319, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 263}
+{"f": 912, "t": 59.372, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 264}
+{"f": 913, "t": 59.455, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 265}
+{"f": 914, "t": 59.504, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 266}
+{"f": 915, "t": 59.583, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 267}
+{"f": 916, "t": 59.65, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 268}
+{"f": 917, "t": 59.669, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 269}
+{"f": 918, "t": 59.735, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 270}
+{"f": 919, "t": 59.819, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 271}
+{"f": 920, "t": 59.898, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 272}
+{"f": 921, "t": 59.951, "state": "SEARCHING", "label": "All-Out mosquito repellent", "acp": "ready:All-Out mosquito repellent", "miss": 273}

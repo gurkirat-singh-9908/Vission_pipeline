@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+recordings/_unit_test_rec/
+profiles/_tmp*
