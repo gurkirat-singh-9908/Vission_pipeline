@@ -2,6 +2,9 @@ import os
 os.environ.setdefault("QT_QPA_PLATFORM", "xcb")
 os.environ.setdefault("QT_QPA_FONTDIR", "/usr/share/fonts/truetype/dejavu")
 
+import argparse
+from collections import deque
+from dataclasses import dataclass
 import glob
 import threading
 import time
@@ -15,6 +18,56 @@ from recorder import TestRecorder
 PKG_DIR = os.path.dirname(os.path.abspath(__file__))
 PROFILES_DIR = os.path.join(PKG_DIR, "profiles")
 RECORDINGS_DIR = os.path.join(PKG_DIR, "recordings")
+
+
+@dataclass
+class VisionConfig:
+    cam: str = "2"
+    record: bool = False
+    rec_duration_s: float = 60.0
+    buffer_size: int = 8
+    fps: float = 30.0
+    bg_interval_s: float = 9.0
+    bf_verify: bool = True
+    bf_interval: int = 15
+    use_acp: bool = True
+    acp_interval_s: float = 12.0
+    debug: bool = True
+    filters: bool = True
+    headless: bool = False
+
+
+def parse_args(argv: list[str] | None = None) -> VisionConfig:
+    p = argparse.ArgumentParser(description="Self-learning first-principles object detection and tracking pipeline")
+    p.add_argument("--cam", default="2", help="Camera index (e.g. 2 for /dev/video2) or path to video file")
+    p.add_argument("--record", action=argparse.BooleanOptionalAction, default=False, help="Enable/disable automatic recording")
+    p.add_argument("--rec-duration", type=float, default=60.0, help="Recording segment duration in seconds")
+    p.add_argument("--buffer-size", type=int, default=8, help="Hardware/ring capture buffer size in frames")
+    p.add_argument("--fps", type=float, default=30.0, help="Requested camera capture FPS")
+    p.add_argument("--bg-interval", type=float, default=9.0, help="Unconditional global re-detection interval in seconds")
+    p.add_argument("--bf-verify", action=argparse.BooleanOptionalAction, default=True, help="Verify live lock against ACP screenshots via BFMatcher")
+    p.add_argument("--bf-interval", type=int, default=15, help="Frames between iterative BFMatcher checks")
+    p.add_argument("--acp", action=argparse.BooleanOptionalAction, default=True, help="Enable/disable async ACP web lookup")
+    p.add_argument("--acp-interval", type=float, default=12.0, help="Periodic ACP refresh interval in seconds")
+    p.add_argument("--debug", action=argparse.BooleanOptionalAction, default=True, help="Show/hide debug vectors and overlays")
+    p.add_argument("--filters", action=argparse.BooleanOptionalAction, default=True, help="Show 4-panel Filter Inspector (BFMatcher, Color/Chess, Edges, MOSSE)")
+    p.add_argument("--headless", action="store_true", default=False, help="Run without OpenCV GUI window")
+    a = p.parse_args(argv)
+    return VisionConfig(
+        cam=str(a.cam),
+        record=bool(a.record),
+        rec_duration_s=max(1.0, float(a.rec_duration)),
+        buffer_size=max(1, int(a.buffer_size)),
+        fps=max(5.0, float(a.fps)),
+        bg_interval_s=max(0.1, float(a.bg_interval)),
+        bf_verify=bool(a.bf_verify),
+        bf_interval=max(1, int(a.bf_interval)),
+        use_acp=bool(a.acp),
+        acp_interval_s=max(0.5, float(a.acp_interval)),
+        debug=bool(a.debug),
+        filters=bool(a.filters),
+        headless=bool(a.headless),
+    )
 
 
 def _fit_text(text: str, max_w: int, scale: float = 0.46) -> str:
@@ -60,10 +113,22 @@ class VisionPipeline:
         self,
         use_acp: bool = True,
         acp_client: ACPAnalyzer | None = None,
-        bg_redetect_interval_s: float = 7.5,
+        bg_redetect_interval_s: float = 9.0,
         acp_refresh_s: float = 12.0,
+        bf_verify: bool = True,
+        bf_interval: int = 15,
+        config: VisionConfig | None = None,
     ):
+        cfg = config
         self.model = CustomObjectModel()
+        if cfg is not None:
+            use_acp = cfg.use_acp
+            bg_redetect_interval_s = cfg.bg_interval_s
+            acp_refresh_s = cfg.acp_interval_s
+            bf_verify = cfg.bf_verify
+            bf_interval = cfg.bf_interval
+        self.model.bf_verify = bool(bf_verify)
+        self.model.bf_interval = max(1, int(bf_interval))
         self.acp = acp_client if acp_client is not None else (ACPAnalyzer(cwd=PKG_DIR) if use_acp else None)
         self.state = "IDLE"
         self.prev_gray: np.ndarray | None = None
@@ -119,6 +184,8 @@ class VisionPipeline:
         x2, y2 = min(W, x + max(1, w)), min(H, y + max(1, h))
         # Freeze captured snapshot immediately so ACP web lookup never depends on live frames
         crop = frame[y1:y2, x1:x2].copy()
+        if reason != "initial":
+            self.model.add_acp_screenshot(crop, tag=reason)
         annotated = frame.copy()
         cv2.rectangle(annotated, (x1, y1), (x2, y2), (0, 255, 0), 2)
         next_id = self.job_id + 1
@@ -204,7 +271,7 @@ class VisionPipeline:
                 self.state = "LOCKED"
         self.prev_gray = gray
 
-        # Schedule parallel 7.5s global re-detection without blocking main tracking loop
+        # Schedule parallel 9.0s global re-detection unconditionally even while LOCKED
         if self.model.active and self.state in ("LOCKED", "SEARCHING"):
             if now_m - self._last_bg_ts >= self.bg_redetect_interval_s:
                 with self._bg_cv:
@@ -240,29 +307,117 @@ class VisionPipeline:
             self.acp.close()
 
 
-def _open_camera(index: int = 1) -> cv2.VideoCapture:
-    cap = cv2.VideoCapture(index, cv2.CAP_V4L2)
-    if not cap.isOpened():
-        cap.release()
-        cap = cv2.VideoCapture(index)
+class BufferedCapture:
+    """Threaded camera/video grabber with larger hardware & ring buffers so capture stays ahead of processing."""
+
+    def __init__(self, cap: cv2.VideoCapture, buffer_size: int = 8):
+        self.cap = cap
+        self.buffer_size = max(1, int(buffer_size))
+        self._buf: deque[tuple[int, np.ndarray]] = deque(maxlen=self.buffer_size)
+        self._cv = threading.Condition()
+        self._seq = 0
+        self._read_seq = 0
+        self._stop = False
+        self._eof = False
+        self._thread = threading.Thread(target=self._reader, daemon=True, name="cam-buffer")
+        self._thread.start()
+
+    def _reader(self):
+        while True:
+            with self._cv:
+                if self._stop:
+                    return
+            ret, frame = self.cap.read()
+            with self._cv:
+                if self._stop:
+                    return
+                if not ret:
+                    self._eof = True
+                    self._cv.notify_all()
+                    return
+                self._seq += 1
+                self._buf.append((self._seq, frame))
+                self._cv.notify_all()
+
+    @property
+    def captured_frames(self) -> int:
+        with self._cv:
+            return self._seq
+
+    @property
+    def buffered_count(self) -> int:
+        with self._cv:
+            return len(self._buf)
+
+    def recent_frames(self, k: int | None = None) -> list[np.ndarray]:
+        with self._cv:
+            items = list(self._buf)[-k:] if k is not None else list(self._buf)
+            return [f.copy() for _, f in items]
+
+    def read(self, timeout: float = 1.0) -> tuple[bool, np.ndarray | None]:
+        with self._cv:
+            deadline = time.monotonic() + max(0.05, float(timeout))
+            while not self._stop and not self._eof and self._seq <= self._read_seq:
+                rem = deadline - time.monotonic()
+                if rem <= 0:
+                    break
+                self._cv.wait(timeout=rem)
+            if not self._buf or self._seq <= self._read_seq:
+                return False, None
+            seq, frame = self._buf[-1]
+            self._read_seq = seq
+            return True, frame.copy()
+
+    def isOpened(self) -> bool:
+        return self.cap.isOpened()
+
+    def get(self, prop_id: int) -> float:
+        return float(self.cap.get(prop_id))
+
+    def release(self):
+        with self._cv:
+            self._stop = True
+            self._cv.notify_all()
+        if self._thread.is_alive():
+            self._thread.join(timeout=1.5)
+        self.cap.release()
+
+
+def _open_camera(source: str | int = 1, buffer_size: int = 8, fps: float = 30.0) -> cv2.VideoCapture:
+    src = int(source) if str(source).isdigit() else str(source)
+    if isinstance(src, int):
+        cap = cv2.VideoCapture(src, cv2.CAP_V4L2)
+        if not cap.isOpened():
+            cap.release()
+            cap = cv2.VideoCapture(src)
+        if cap.isOpened():
+            cap.set(cv2.CAP_PROP_FOURCC, cv2.VideoWriter_fourcc(*"MJPG"))
+            cap.set(cv2.CAP_PROP_FPS, float(fps))
+    else:
+        cap = cv2.VideoCapture(src)
     if cap.isOpened():
-        cap.set(cv2.CAP_PROP_FOURCC, cv2.VideoWriter_fourcc(*"MJPG"))
-        cap.set(cv2.CAP_PROP_BUFFERSIZE, 1)
+        cap.set(cv2.CAP_PROP_BUFFERSIZE, max(1, int(buffer_size)))
     return cap
 
 
-def main():
-    cap = _open_camera(1)
-    if not cap.isOpened():
-        raise RuntimeError("Cannot open /dev/video1")
+def main(argv: list[str] | None = None):
+    cfg = parse_args(argv)
+    raw_cap = _open_camera(cfg.cam, buffer_size=cfg.buffer_size, fps=cfg.fps)
+    if not raw_cap.isOpened():
+        raise RuntimeError(f"Cannot open camera/source: {cfg.cam}")
 
-    pipe = VisionPipeline(use_acp=True)
-    recorder = TestRecorder(RECORDINGS_DIR, duration_s=60.0)
+    buf_cap = BufferedCapture(raw_cap, buffer_size=cfg.buffer_size)
+    pipe = VisionPipeline(config=cfg)
+    recorder = TestRecorder(RECORDINGS_DIR, duration_s=cfg.rec_duration_s)
     win = "Self-Learning Vision"
-    cv2.namedWindow(win)
+    f_win = "Filter Inspector (BFMatcher | Color | Edges | MOSSE)"
+    show_filters = bool(cfg.filters and not cfg.headless)
+    pipe.model.collect_filter_vis = show_filters
+    if not cfg.headless:
+        cv2.namedWindow(win)
     ui = {"drag_start": None, "drag_cur": None, "pick": None, "drop": False}
-    show_debug = True
-    cam_fps = cap.get(cv2.CAP_PROP_FPS) or 20.0
+    show_debug = cfg.debug
+    cam_fps = buf_cap.get(cv2.CAP_PROP_FPS) or cfg.fps
 
     def on_mouse(event, x, y, flags, param):
         if event == cv2.EVENT_RBUTTONDOWN:
@@ -277,14 +432,15 @@ def main():
             if abs(x - sx) > 15 and abs(y - sy) > 15:
                 ui["pick"] = (min(sx, x), min(sy, y), abs(x - sx), abs(y - sy))
 
-    cv2.setMouseCallback(win, on_mouse)
+    if not cfg.headless:
+        cv2.setMouseCallback(win, on_mouse)
     notice = ""
     try:
-        while cap.isOpened():
-            ret, frame = cap.read()
-            if not ret:
+        while buf_cap.isOpened():
+            ret, frame = buf_cap.read(timeout=1.0)
+            if not ret or frame is None:
                 break
-            if recorder.video_path is None:
+            if cfg.record and recorder.video_path is None:
                 recorder.start(frame.shape, fps=cam_fps)
             t0 = time.perf_counter()
 
@@ -299,11 +455,11 @@ def main():
             if pipe.state == "IDLE":
                 if ui["drag_start"] and ui["drag_cur"]:
                     cv2.rectangle(frame, ui["drag_start"], ui["drag_cur"], (0, 255, 255), 2)
-                left, sub, col = "RAW FEED | Drag ROI around target", "l=load v=debug r=rec q=quit", (255, 220, 0)
+                left = f"RAW FEED | buf={buf_cap.buffered_count}/{cfg.buffer_size}"
+                sub, col = "Drag ROI | l=load v=debug f=filters r=rec q=quit", (255, 220, 0)
             elif pipe.state == "LOCKED" and res is not None:
                 x, y, w, h = res.bbox
                 cx, cy = int(round(res.center_px[0])), int(round(res.center_px[1]))
-                # Coasting = prediction-only hold (miss>0): visible but never a fresh detection
                 box_col = (0, 140, 255) if res.coasting else (0, 255, 0)
                 cv2.rectangle(frame, (int(round(x)), int(round(y))), (int(round(x + w)), int(round(y + h))), box_col, 1 if res.coasting else 2)
                 if res.contour is not None and len(res.contour) >= 3:
@@ -327,54 +483,69 @@ def main():
                         cv2.line(frame, (hcx, hcy), (cx, cy), (0, 215, 255), 1, cv2.LINE_AA)
                         _draw_pill(frame, "CO-MOVER", int(round(hx)), max(56, int(round(hy)) - 4), (0, 180, 255), scale=0.40)
 
-                # Place object name cleanly away from 2-line top HUD bar
+                comp_txt = " ".join(f"{k}:{int(round(v * 100))}%" for k, v in list(res.color_composition.items())[:3])
+                ab_txt = f" NO[{','.join(res.abandoned_colors)}]" if res.abandoned_colors else ""
                 lbl_y = int(round(y)) - 8 if y >= 72 else int(round(y + h)) + 20
-                _draw_pill(frame, f"{res.label} ({res.shape_guess}/{res.rigidity}) psr={res.psr:.1f} pat={res.patch_score:.2f}", int(round(x)), lbl_y, (0, 255, 0))
+                _draw_pill(frame, f"{res.label} ({res.shape_guess}/{res.rigidity}) psr={res.psr:.1f} bf={res.bf_score:.2f}", int(round(x)), lbl_y, (0, 255, 0))
                 sz = f" ~{res.approx_size_m[0]*100:.0f}cm" if res.approx_size_m else ""
                 mot = "STATIC" if res.is_stationary else "MOVING"
                 left = f"{'COAST' if res.coasting else 'LOCKED'} [{res.acp_status}]{sz}"
-                sub = f"{mot} shp={res.shape_sim:.2f} | s=save d=drop v=debug"
+                sub = f"{mot} {comp_txt}{ab_txt} rel={res.rel_score:.2f} | s=save d=drop f=filters"
                 col = (0, 255, 0)
             else:
                 left = f"SEARCHING ({pipe.model.label}) [{pipe.model.acp_status}]"
-                sub = "d=drop l=load v=debug q=quit"
+                sub = "d=drop l=load r=rec q=quit"
                 col = (0, 165, 255)
 
             ms = (time.perf_counter() - t0) * 1000.0
             fps_now = 1000.0 / max(ms, 0.1)
-            rec_tag = f"REC {int(np.ceil(recorder.remaining_s()))}s" if recorder.active else "REC DONE"
-            right = f"{rec_tag} | {fps_now:.0f}fps ({ms:.1f}ms)"
+            rec_tag = f"REC {int(np.ceil(recorder.remaining_s()))}s" if recorder.active else "REC OFF"
+            right = f"{rec_tag} | b={buf_cap.buffered_count} | {fps_now:.0f}fps ({ms:.1f}ms)"
             if notice:
                 sub = f"{sub} {notice}".strip()
             _draw_hud(frame, left, right, sub, col)
             recorder.write(frame, pipe.state, res, pipe.model)
-            cv2.imshow(win, frame)
 
-            key = cv2.waitKey(1) & 0xFF
-            if key in (ord("q"), 27):
-                break
-            if key in (ord("d"), ord("D")):
-                pipe.drop()
-                notice = ""
-            elif key in (ord("r"), ord("R")):
-                if recorder.active:
-                    recorder.stop()
-                    notice = "| rec stopped"
-                else:
-                    recorder.start(frame.shape, fps=cam_fps)
-                    notice = "| rec 60s"
-            elif key in (ord("v"), ord("V")):
-                show_debug = not show_debug
-            elif key in (ord("s"), ord("S")):
-                saved = pipe.save_profile()
-                notice = f"| saved {os.path.basename(saved)}" if saved else ""
-            elif key in (ord("l"), ord("L")):
-                loaded = pipe.load_latest_profile()
-                notice = f"| loaded {os.path.basename(loaded)}" if loaded else "| no profile"
+            if not cfg.headless:
+                cv2.imshow(win, frame)
+                if show_filters:
+                    cv2.imshow(f_win, pipe.model.render_filter_panel(pipe.state))
+                key = cv2.waitKey(1) & 0xFF
+                if key in (ord("q"), 27):
+                    break
+                if key in (ord("d"), ord("D")):
+                    pipe.drop()
+                    notice = ""
+                elif key in (ord("r"), ord("R")):
+                    if recorder.active:
+                        recorder.stop()
+                        notice = "| rec stopped"
+                    else:
+                        recorder.start(frame.shape, fps=cam_fps)
+                        notice = f"| rec {cfg.rec_duration_s:.0f}s"
+                elif key in (ord("v"), ord("V")):
+                    show_debug = not show_debug
+                elif key in (ord("f"), ord("F")):
+                    show_filters = not show_filters
+                    pipe.model.collect_filter_vis = show_filters
+                    if not show_filters:
+                        try:
+                            cv2.destroyWindow(f_win)
+                        except cv2.error:
+                            pass
+                    notice = f"| filters {'on' if show_filters else 'off'}"
+                elif key in (ord("s"), ord("S")):
+                    saved = pipe.save_profile()
+                    notice = f"| saved {os.path.basename(saved)}" if saved else ""
+                elif key in (ord("l"), ord("L")):
+                    loaded = pipe.load_latest_profile()
+                    notice = f"| loaded {os.path.basename(loaded)}" if loaded else "| no profile"
     finally:
         recorder.stop()
-        cap.release()
-        cv2.destroyAllWindows()
+        pipe.close()
+        buf_cap.release()
+        if not cfg.headless:
+            cv2.destroyAllWindows()
         pipe.close()
 
 

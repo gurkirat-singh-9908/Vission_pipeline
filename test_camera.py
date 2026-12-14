@@ -6,8 +6,16 @@ import unittest
 import cv2
 import numpy as np
 
-from appearance_shape import DeformablePatchGrid, ShapeGuesser, degraded_color_bins, estimate_light_and_flatten
-from camera import VisionPipeline, _draw_hud
+from appearance_shape import (
+    DeformablePatchGrid,
+    PRIMITIVE_SHAPES,
+    RelationModel,
+    ShapeGuesser,
+    classify_contour_shape,
+    degraded_color_bins,
+    estimate_light_and_flatten,
+)
+from camera import BufferedCapture, VisionPipeline, _draw_hud, parse_args
 from detector_model import CustomObjectModel
 from master_acp import ACPAnalyzer
 from recorder import TestRecorder
@@ -92,7 +100,7 @@ class TestV2SelfLearningVision(unittest.TestCase):
         cv2.circle(f_circ, (100, 100), 55, (20, 90, 220), -1)
         sg = ShapeGuesser()
         _, _, cnt = sg.extract_from_roi(f_circ, (40, 40, 120, 120))
-        self.assertEqual(sg.guess, "circle")
+        self.assertEqual(sg.guess, "sphere")
 
         # Occlude ~18% slice from circle contour -> 80% partial match remains high
         m_occ = np.zeros((200, 200), dtype=np.uint8)
@@ -821,6 +829,205 @@ class TestV2SelfLearningVision(unittest.TestCase):
         self.assertIsNotNone(res2)
         self.assertFalse(res2.coasting)
         self.assertEqual(res2.miss, 0)
+
+    def test_primitive_shapes_only_and_deformable_flag(self):
+        """All shapes classify strictly into {rectangle, sphere, triangle}, while folded cloth flags is_deformable."""
+        f_tri = np.full((180, 180, 3), 230, dtype=np.uint8)
+        tri = np.array([[[90, 25]], [[30, 145]], [[150, 145]]], dtype=np.int32)
+        cv2.fillPoly(f_tri, [tri], (30, 140, 210))
+        sg_t = ShapeGuesser()
+        sg_t.extract_from_roi(f_tri, (20, 20, 140, 135))
+        self.assertEqual(sg_t.guess, "triangle")
+        self.assertIn(sg_t.guess, PRIMITIVE_SHAPES)
+
+        # U-shaped folded silhouette -> low solidity (<0.62) sets is_deformable=True while shape stays primitive
+        m_fold = np.zeros((120, 120), dtype=np.uint8)
+        cv2.rectangle(m_fold, (15, 20), (28, 100), 255, -1)
+        cv2.rectangle(m_fold, (92, 20), (105, 100), 255, -1)
+        cv2.rectangle(m_fold, (15, 86), (105, 100), 255, -1)
+        cnts, _ = cv2.findContours(m_fold, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+        guess, metrics = classify_contour_shape(max(cnts, key=cv2.contourArea), 90, 80)
+        self.assertIn(guess, PRIMITIVE_SHAPES)
+        self.assertTrue(metrics["is_deformable"])
+
+    def test_multicolor_sphere_chess_lookahead_and_subset_relation(self):
+        """Red/blue/green sphere moving toward a red wall anticipates red overlap and relies on blue+green relations."""
+        H, W = 320, 480
+        bg = np.full((H, W, 3), (220, 222, 224), dtype=np.uint8)
+        # Solid red wall region on right half
+        bg[:, 270:460] = (25, 25, 225)
+
+        ball = np.full((72, 72, 3), (220, 222, 224), dtype=np.uint8)
+        cv2.circle(ball, (36, 36), 34, (220, 60, 25), -1)  # blue base
+        # Paint ~30% red left wedge and ~25% green right wedge inside circle
+        yy, xx = np.mgrid[:72, :72]
+        inside = ((xx - 36) ** 2 + (yy - 36) ** 2) <= 33 ** 2
+        ball[inside & (xx < 26)] = (25, 25, 225)           # red zone
+        ball[inside & (xx >= 50)] = (35, 195, 35)          # green zone
+
+        mask_ball = np.zeros((H, W), dtype=bool)
+        # Draw directly with exact per-frame overlay cleanly
+        def draw_ball(img, cx_b, cy_b):
+            x0, y0 = int(cx_b - 36), int(cy_b - 36)
+            sub = img[y0 : y0 + 72, x0 : x0 + 72]
+            sub[inside] = ball[inside]
+
+        m = CustomObjectModel()
+        f0 = bg.copy()
+        draw_ball(f0, 90, 160)
+        m.learn_from_roi(f0, (52, 122, 76, 76), "rbg_sphere")
+        comp = m.relation.obj_rel.get("composition", {})
+        self.assertIn("red", comp)
+        self.assertIn("blue", comp)
+        self.assertIn("green", comp)
+
+        g_prev = cv2.cvtColor(f0, cv2.COLOR_BGR2GRAY)
+        abandoned_red_early = False
+        res = None
+        for step in range(1, 16):
+            cx_i = 90 + step * 16  # 106 -> 330 (crosses into red wall at x=270!)
+            fi = bg.copy()
+            draw_ball(fi, cx_i, 160)
+            gi = cv2.cvtColor(fi, cv2.COLOR_BGR2GRAY)
+            res = m.update(g_prev, gi, fi, dt=0.033)
+            self.assertIsNotNone(res)
+            if "red" in res.abandoned_colors and cx_i < 270:
+                abandoned_red_early = True
+            g_prev = gi
+
+        self.assertTrue(abandoned_red_early)
+        self.assertIn("red", res.abandoned_colors)
+        self.assertAlmostEqual(res.center_px[0], 330.0, delta=14.0)
+        self.assertGreaterEqual(res.rel_score, 0.55)
+
+    def test_iterative_bfmatcher_catches_wrong_object_lock(self):
+        """Iterative BFMatcher against ACP screenshot detects deliberate wrong-object drift and recovers true object."""
+        H, W = 320, 440
+        bg = np.full((H, W, 3), 210, dtype=np.uint8)
+        # High-texture target (rich ORB keypoints)
+        rng = np.random.default_rng(7)
+        target = np.full((80, 80, 3), 180, dtype=np.uint8)
+        for _ in range(35):
+            px, py = int(rng.integers(8, 72)), int(rng.integers(8, 72))
+            col = (int(rng.integers(10, 80)), int(rng.integers(10, 120)), int(rng.integers(140, 250)))
+            cv2.rectangle(target, (px - 4, py - 4), (px + 4, py + 4), col, -1)
+        # Completely different high-texture wrong decoy
+        decoy = np.full((80, 80, 3), 180, dtype=np.uint8)
+        for k in range(8, 74, 12):
+            cv2.line(decoy, (6, k), (74, k), (30, 150, 40), 3)
+            cv2.line(decoy, (k, 6), (k, 74), (200, 60, 40), 2)
+
+        m = CustomObjectModel()
+        m.bf_interval = 1  # verify every frame in test
+        f0 = bg.copy()
+        f0[120:200, 60:140] = target
+        m.learn_from_roi(f0, (58, 118, 84, 84), "textured_target")
+        self.assertGreaterEqual(m.acp_refs[0]["n_kp"], 8)
+
+        # Put decoy inside the current lock box while real target sits at x=310
+        f_swap = bg.copy()
+        f_swap[120:200, 60:140] = decoy
+        f_swap[120:200, 310:390] = target
+        g_prev = cv2.cvtColor(f0, cv2.COLOR_BGR2GRAY)
+        g_swap = cv2.cvtColor(f_swap, cv2.COLOR_BGR2GRAY)
+
+        m.update(g_prev, g_swap, f_swap, dt=0.033)
+        res2 = m.update(g_swap, g_swap, f_swap, dt=0.033)
+        self.assertIsNotNone(res2)
+        self.assertGreater(res2.center_px[0], 290.0)  # recovered true ACP screenshot object
+        self.assertEqual(res2.bf_status, "recovered_bf")
+
+    def test_unconditional_9s_continuous_detection_while_locked(self):
+        """Global background detection runs periodically even while continuously LOCKED (never waits for loss)."""
+        H, W = 320, 420
+        bg = np.full((H, W, 3), 205, dtype=np.uint8)
+        patch = _striped_cloth_patch(70, 70)
+        pipe = VisionPipeline(use_acp=False, bg_redetect_interval_s=0.06)
+        calls = []
+        orig_global = pipe.model.global_redetect_from_snapshot
+
+        def tracked_global(snap, frame, dt=0.033):
+            calls.append(snap["frame_idx"])
+            return orig_global(snap, frame, dt=dt)
+
+        pipe.model.global_redetect_from_snapshot = tracked_global
+        try:
+            f0 = bg.copy()
+            f0[110:180, 140:210] = patch
+            pipe.select_roi(f0, (138, 108, 74, 74))
+            for _ in range(3):
+                pipe.process_frame(f0, dt=0.033)
+                time.sleep(0.08)
+            self.assertEqual(pipe.state, "LOCKED")
+            self.assertGreaterEqual(len(calls), 2)
+        finally:
+            pipe.close()
+
+    def test_cli_flags_and_buffered_capture(self):
+        """CLI flags override defaults cleanly and BufferedCapture queues frames & releases handles."""
+        cfg_def = parse_args([])
+        self.assertFalse(cfg_def.record)
+        self.assertEqual(cfg_def.buffer_size, 8)
+        self.assertAlmostEqual(cfg_def.bg_interval_s, 9.0)
+        self.assertEqual(cfg_def.bf_interval, 15)
+
+        cfg_rec = parse_args(["--record", "--buffer-size", "16", "--bg-interval", "9.0", "--no-acp", "--no-debug"])
+        self.assertTrue(cfg_rec.record)
+        self.assertEqual(cfg_rec.buffer_size, 16)
+        self.assertFalse(cfg_rec.use_acp)
+        self.assertFalse(cfg_rec.debug)
+
+        tmp_vid = os.path.join(PKG_DIR, "recordings", "_unit_test_buf.avi")
+        os.makedirs(os.path.dirname(tmp_vid), exist_ok=True)
+        try:
+            wr = cv2.VideoWriter(tmp_vid, cv2.VideoWriter_fourcc(*"MJPG"), 20.0, (160, 120))
+            for idx in range(10):
+                fr = np.full((120, 160, 3), 20 + idx * 10, dtype=np.uint8)
+                wr.write(fr)
+            wr.release()
+
+            cap = cv2.VideoCapture(tmp_vid)
+            buf = BufferedCapture(cap, buffer_size=8)
+            try:
+                time.sleep(0.08)
+                self.assertGreaterEqual(buf.captured_frames, 1)
+                self.assertLessEqual(buf.buffered_count, 8)
+                ok, frame = buf.read(timeout=1.0)
+                self.assertTrue(ok)
+                self.assertEqual(frame.shape, (120, 160, 3))
+            finally:
+                buf.release()
+            self.assertFalse(buf._thread.is_alive())
+        finally:
+            if os.path.exists(tmp_vid):
+                os.remove(tmp_vid)
+
+    def test_filter_inspector_panel_renders_all_4_feeds(self):
+        """Filter Inspector composes BFMatcher Ref<->Live, Color+Chess, Edges+Shape, and MOSSE Peak into one 640x480 feed."""
+        self.assertTrue(parse_args([]).filters)
+        self.assertFalse(parse_args(["--no-filters"]).filters)
+
+        H, W = 320, 420
+        bg = np.full((H, W, 3), 210, dtype=np.uint8)
+        patch = _striped_cloth_patch(80, 72)
+        m = CustomObjectModel()
+        m.collect_filter_vis = True
+        f0 = bg.copy()
+        f0[110:182, 140:220] = patch
+        m.learn_from_roi(f0, (138, 108, 84, 76), "striped_target")
+        g0 = cv2.cvtColor(f0, cv2.COLOR_BGR2GRAY)
+        f1 = bg.copy()
+        f1[112:184, 148:228] = patch
+        res = m.update(g0, cv2.cvtColor(f1, cv2.COLOR_BGR2GRAY), f1, dt=0.033)
+        self.assertIsNotNone(res)
+
+        panel = m.render_filter_panel("LOCKED", w=640, h=480)
+        self.assertEqual(panel.shape, (480, 640, 3))
+        # All 4 quadrants (BFMatcher, Color+Chess, Edges+Shape, MOSSE Peak) must have non-zero visual content
+        self.assertGreater(int(panel[:240, :320].sum()), 0)
+        self.assertGreater(int(panel[:240, 320:].sum()), 0)
+        self.assertGreater(int(panel[240:, :320].sum()), 0)
+        self.assertGreater(int(panel[240:, 320:].sum()), 0)
 
 
 if __name__ == "__main__":

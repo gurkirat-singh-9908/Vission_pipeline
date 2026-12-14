@@ -1,0 +1,923 @@
+{"f": 0, "t": 0.002, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 1, "t": 0.058, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 2, "t": 0.127, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 3, "t": 0.195, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 4, "t": 0.259, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 5, "t": 0.327, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 6, "t": 0.395, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 7, "t": 0.458, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 8, "t": 0.526, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 9, "t": 0.59, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 10, "t": 0.658, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 11, "t": 0.726, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 12, "t": 0.79, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 13, "t": 0.858, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 14, "t": 0.926, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 15, "t": 0.991, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 16, "t": 1.058, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 17, "t": 1.122, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 18, "t": 1.158, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 19, "t": 1.222, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 20, "t": 1.29, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 21, "t": 1.359, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 22, "t": 1.423, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 23, "t": 1.49, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 24, "t": 1.558, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 25, "t": 1.622, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 26, "t": 1.69, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 27, "t": 1.754, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 28, "t": 1.79, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 29, "t": 1.854, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 30, "t": 1.922, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 31, "t": 1.99, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 32, "t": 2.055, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 33, "t": 2.122, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 34, "t": 2.19, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 35, "t": 2.254, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 36, "t": 2.322, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 37, "t": 2.386, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 38, "t": 2.454, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 39, "t": 2.522, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 40, "t": 2.586, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 41, "t": 2.654, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 42, "t": 2.722, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 43, "t": 2.786, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 44, "t": 2.854, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 45, "t": 2.918, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 46, "t": 2.954, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 47, "t": 3.018, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 48, "t": 3.086, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 49, "t": 3.154, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 50, "t": 3.219, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 51, "t": 3.286, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 52, "t": 3.354, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 53, "t": 3.418, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 54, "t": 3.487, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 55, "t": 3.551, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 56, "t": 3.586, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 57, "t": 3.65, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 58, "t": 3.718, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 59, "t": 3.786, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 60, "t": 3.85, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 61, "t": 3.919, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 62, "t": 3.987, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 63, "t": 4.051, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 64, "t": 4.118, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 65, "t": 4.182, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 66, "t": 4.251, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 67, "t": 4.318, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 68, "t": 4.382, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 69, "t": 4.45, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 70, "t": 4.518, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 71, "t": 4.582, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 72, "t": 4.65, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 73, "t": 4.718, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 74, "t": 4.782, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 75, "t": 4.85, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 76, "t": 4.914, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 77, "t": 4.982, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 78, "t": 5.05, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 79, "t": 5.115, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 80, "t": 5.182, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 81, "t": 5.25, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 82, "t": 5.314, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 83, "t": 5.382, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 84, "t": 5.447, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 85, "t": 5.515, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 86, "t": 5.582, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 87, "t": 5.646, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 88, "t": 5.714, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 89, "t": 5.782, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 90, "t": 5.846, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 91, "t": 5.914, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 92, "t": 5.978, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 93, "t": 6.014, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 94, "t": 6.078, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 95, "t": 6.146, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 96, "t": 6.214, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 97, "t": 6.278, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 98, "t": 6.347, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 99, "t": 6.414, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 100, "t": 6.478, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 101, "t": 6.546, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 102, "t": 6.611, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 103, "t": 6.678, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 104, "t": 6.746, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 105, "t": 6.81, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 106, "t": 6.878, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 107, "t": 6.946, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 108, "t": 7.01, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 109, "t": 7.078, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 110, "t": 7.143, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 111, "t": 7.179, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 112, "t": 7.242, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 113, "t": 7.311, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 114, "t": 7.379, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 115, "t": 7.442, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 116, "t": 7.51, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 117, "t": 7.578, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 118, "t": 7.642, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 119, "t": 7.71, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 120, "t": 7.775, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 121, "t": 7.81, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 122, "t": 7.874, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 123, "t": 7.942, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 124, "t": 8.011, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 125, "t": 8.075, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 126, "t": 8.142, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 127, "t": 8.211, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 128, "t": 8.275, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 129, "t": 8.342, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 130, "t": 8.406, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 131, "t": 8.474, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 132, "t": 8.542, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 133, "t": 8.607, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 134, "t": 8.674, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 135, "t": 8.742, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 136, "t": 8.807, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 137, "t": 8.875, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 138, "t": 8.939, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 139, "t": 8.974, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 140, "t": 9.038, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 141, "t": 9.106, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 142, "t": 9.174, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 143, "t": 9.238, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 144, "t": 9.306, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 145, "t": 9.375, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 146, "t": 9.439, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 147, "t": 9.506, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 148, "t": 9.57, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 149, "t": 9.606, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 150, "t": 9.671, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 151, "t": 9.739, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 152, "t": 9.806, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 153, "t": 9.871, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 154, "t": 9.938, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 155, "t": 10.006, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 156, "t": 10.07, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 157, "t": 10.139, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 158, "t": 10.202, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 159, "t": 10.271, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 160, "t": 10.338, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 161, "t": 10.402, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 162, "t": 10.471, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 163, "t": 10.538, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 164, "t": 10.602, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 165, "t": 10.67, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 166, "t": 10.738, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 167, "t": 10.803, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 168, "t": 10.87, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 169, "t": 10.934, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 170, "t": 11.002, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 171, "t": 11.07, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 172, "t": 11.134, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 173, "t": 11.202, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 174, "t": 11.271, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 175, "t": 11.334, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 176, "t": 11.402, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 177, "t": 11.467, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 178, "t": 11.534, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 179, "t": 11.603, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 180, "t": 11.667, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 181, "t": 11.734, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 182, "t": 11.802, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 183, "t": 11.866, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 184, "t": 11.934, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 185, "t": 11.999, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 186, "t": 12.034, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 187, "t": 12.098, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 188, "t": 12.167, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 189, "t": 12.234, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 190, "t": 12.298, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 191, "t": 12.366, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 192, "t": 12.434, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 193, "t": 12.499, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 194, "t": 12.566, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 195, "t": 12.63, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 196, "t": 12.698, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 197, "t": 12.767, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 198, "t": 12.83, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 199, "t": 12.898, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 200, "t": 12.966, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 201, "t": 13.031, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 202, "t": 13.098, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 203, "t": 13.162, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 204, "t": 13.198, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 205, "t": 13.262, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 206, "t": 13.33, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 207, "t": 13.398, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 208, "t": 13.462, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 209, "t": 13.531, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 210, "t": 13.598, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 211, "t": 13.663, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 212, "t": 13.73, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 213, "t": 13.794, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 214, "t": 13.83, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 215, "t": 13.894, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 216, "t": 13.963, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 217, "t": 14.03, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 218, "t": 14.094, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 219, "t": 14.163, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 220, "t": 14.23, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 221, "t": 14.294, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 222, "t": 14.362, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 223, "t": 14.426, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 224, "t": 14.495, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 225, "t": 14.562, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 226, "t": 14.626, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 227, "t": 14.694, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 228, "t": 14.762, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 229, "t": 14.826, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 230, "t": 14.894, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 231, "t": 14.962, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 232, "t": 15.026, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 233, "t": 15.094, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 234, "t": 15.158, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 235, "t": 15.225, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 236, "t": 15.294, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 237, "t": 15.358, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 238, "t": 15.426, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 239, "t": 15.494, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 240, "t": 15.558, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 241, "t": 15.626, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 242, "t": 15.691, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 243, "t": 15.758, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 244, "t": 15.826, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 245, "t": 15.89, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 246, "t": 15.958, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 247, "t": 16.026, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 248, "t": 16.091, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 249, "t": 16.158, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 250, "t": 16.223, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 251, "t": 16.258, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 252, "t": 16.322, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 253, "t": 16.39, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 254, "t": 16.458, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 255, "t": 16.523, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 256, "t": 16.59, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 257, "t": 16.658, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 258, "t": 16.722, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 259, "t": 16.79, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 260, "t": 16.854, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 261, "t": 16.922, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 262, "t": 16.991, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 263, "t": 17.054, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 264, "t": 17.122, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 265, "t": 17.19, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 266, "t": 17.254, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 267, "t": 17.322, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 268, "t": 17.386, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 269, "t": 17.422, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 270, "t": 17.486, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 271, "t": 17.554, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 272, "t": 17.622, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 273, "t": 17.686, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 274, "t": 17.754, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 275, "t": 17.823, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 276, "t": 17.886, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 277, "t": 17.954, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 278, "t": 18.018, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 279, "t": 18.054, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 280, "t": 18.118, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 281, "t": 18.186, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 282, "t": 18.254, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 283, "t": 18.318, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 284, "t": 18.386, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 285, "t": 18.454, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 286, "t": 18.518, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 287, "t": 18.586, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 288, "t": 18.65, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 289, "t": 18.719, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 290, "t": 18.786, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 291, "t": 18.85, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 292, "t": 18.918, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 293, "t": 18.986, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 294, "t": 19.05, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 295, "t": 19.118, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 296, "t": 19.186, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 297, "t": 19.25, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 298, "t": 19.318, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 299, "t": 19.382, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 300, "t": 19.45, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 301, "t": 19.518, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 302, "t": 19.582, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 303, "t": 19.65, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 304, "t": 19.718, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 305, "t": 19.781, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 306, "t": 19.85, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 307, "t": 19.914, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 308, "t": 19.982, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 309, "t": 20.05, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 310, "t": 20.114, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 311, "t": 20.182, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 312, "t": 20.25, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 313, "t": 20.314, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 314, "t": 20.382, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 315, "t": 20.446, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 316, "t": 20.482, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 317, "t": 20.546, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 318, "t": 20.614, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 319, "t": 20.682, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 320, "t": 20.746, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 321, "t": 20.814, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 322, "t": 20.882, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 323, "t": 20.946, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 324, "t": 21.014, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 325, "t": 21.078, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 326, "t": 21.146, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 327, "t": 21.214, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 328, "t": 21.278, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 329, "t": 21.345, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 330, "t": 21.413, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 331, "t": 21.477, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 332, "t": 21.546, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 333, "t": 21.61, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 334, "t": 21.646, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 335, "t": 21.71, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 336, "t": 21.778, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 337, "t": 21.846, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 338, "t": 21.91, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 339, "t": 21.978, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 340, "t": 22.046, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 341, "t": 22.11, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 342, "t": 22.178, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 343, "t": 22.242, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 344, "t": 22.278, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 345, "t": 22.342, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 346, "t": 22.41, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 347, "t": 22.478, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 348, "t": 22.542, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 349, "t": 22.61, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 350, "t": 22.678, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 351, "t": 22.742, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 352, "t": 22.81, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 353, "t": 22.874, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 354, "t": 22.942, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 355, "t": 23.01, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 356, "t": 23.074, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 357, "t": 23.142, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 358, "t": 23.21, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 359, "t": 23.274, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 360, "t": 23.342, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 361, "t": 23.406, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 362, "t": 23.442, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 363, "t": 23.506, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 364, "t": 23.574, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 365, "t": 23.642, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 366, "t": 23.706, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 367, "t": 23.774, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 368, "t": 23.842, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 369, "t": 23.906, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 370, "t": 23.975, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 371, "t": 24.038, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 372, "t": 24.074, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 373, "t": 24.138, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 374, "t": 24.206, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 375, "t": 24.274, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 376, "t": 24.338, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 377, "t": 24.406, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 378, "t": 24.474, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 379, "t": 24.538, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 380, "t": 24.606, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 381, "t": 24.67, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 382, "t": 24.738, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 383, "t": 24.806, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 384, "t": 24.87, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 385, "t": 24.938, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 386, "t": 25.006, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 387, "t": 25.07, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 388, "t": 25.138, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 389, "t": 25.206, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 390, "t": 25.27, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 391, "t": 25.338, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 392, "t": 25.402, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 393, "t": 25.47, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 394, "t": 25.537, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 395, "t": 25.601, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 396, "t": 25.669, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 397, "t": 25.738, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 398, "t": 25.802, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 399, "t": 25.87, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 400, "t": 25.934, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 401, "t": 26.002, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 402, "t": 26.07, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 403, "t": 26.134, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 404, "t": 26.202, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 405, "t": 26.27, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 406, "t": 26.334, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 407, "t": 26.402, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 408, "t": 26.466, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 409, "t": 26.502, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 410, "t": 26.566, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 411, "t": 26.634, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 412, "t": 26.702, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 413, "t": 26.766, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 414, "t": 26.834, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 415, "t": 26.901, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 416, "t": 26.965, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 417, "t": 27.034, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 418, "t": 27.098, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 419, "t": 27.166, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 420, "t": 27.234, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 421, "t": 27.298, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 422, "t": 27.366, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 423, "t": 27.434, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 424, "t": 27.498, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 425, "t": 27.566, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 426, "t": 27.63, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 427, "t": 27.666, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 428, "t": 27.73, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 429, "t": 27.797, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 430, "t": 27.865, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 431, "t": 27.93, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 432, "t": 27.998, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 433, "t": 28.066, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 434, "t": 28.13, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 435, "t": 28.198, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 436, "t": 28.262, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 437, "t": 28.298, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 438, "t": 28.361, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 439, "t": 28.43, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 440, "t": 28.497, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 441, "t": 28.562, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 442, "t": 28.63, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 443, "t": 28.698, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 444, "t": 28.762, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 445, "t": 28.83, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 446, "t": 28.894, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 447, "t": 28.962, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 448, "t": 29.03, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 449, "t": 29.094, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 450, "t": 29.162, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 451, "t": 29.229, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 452, "t": 29.294, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 453, "t": 29.362, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 454, "t": 29.43, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 455, "t": 29.493, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 456, "t": 29.562, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 457, "t": 29.626, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 458, "t": 29.694, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 459, "t": 29.762, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 460, "t": 29.826, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 461, "t": 29.894, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 462, "t": 29.962, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 463, "t": 30.026, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 464, "t": 30.094, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 465, "t": 30.158, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 466, "t": 30.226, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 467, "t": 30.293, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 468, "t": 30.357, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 469, "t": 30.425, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 470, "t": 30.494, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 471, "t": 30.558, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 472, "t": 30.625, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 473, "t": 30.69, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 474, "t": 30.726, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 475, "t": 30.79, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 476, "t": 30.858, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 477, "t": 30.926, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 478, "t": 30.989, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 479, "t": 31.058, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 480, "t": 31.126, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 481, "t": 31.19, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 482, "t": 31.258, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 483, "t": 31.322, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 484, "t": 31.39, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 485, "t": 31.457, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 486, "t": 31.521, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 487, "t": 31.589, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 488, "t": 31.658, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 489, "t": 31.722, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 490, "t": 31.79, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 491, "t": 31.854, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 492, "t": 31.89, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 493, "t": 31.954, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 494, "t": 32.022, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 495, "t": 32.09, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 496, "t": 32.154, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 497, "t": 32.222, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 498, "t": 32.289, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 499, "t": 32.354, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 500, "t": 32.422, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 501, "t": 32.486, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 502, "t": 32.522, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 503, "t": 32.586, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 504, "t": 32.654, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 505, "t": 32.722, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 506, "t": 32.786, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 507, "t": 32.853, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 508, "t": 32.922, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 509, "t": 32.986, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 510, "t": 33.054, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 511, "t": 33.118, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 512, "t": 33.185, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 513, "t": 33.254, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 514, "t": 33.318, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 515, "t": 33.386, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 516, "t": 33.454, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 517, "t": 33.517, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 518, "t": 33.586, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 519, "t": 33.653, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 520, "t": 33.717, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 521, "t": 33.786, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 522, "t": 33.849, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 523, "t": 33.918, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 524, "t": 33.986, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 525, "t": 34.05, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 526, "t": 34.118, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 527, "t": 34.186, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 528, "t": 34.25, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 529, "t": 34.318, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 530, "t": 34.382, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 531, "t": 34.449, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 532, "t": 34.518, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 533, "t": 34.582, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 534, "t": 34.65, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 535, "t": 34.718, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 536, "t": 34.782, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 537, "t": 34.85, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 538, "t": 34.914, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 539, "t": 34.95, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 540, "t": 35.014, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 541, "t": 35.082, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 542, "t": 35.15, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 543, "t": 35.213, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 544, "t": 35.282, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 545, "t": 35.349, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 546, "t": 35.413, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 547, "t": 35.482, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 548, "t": 35.546, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 549, "t": 35.614, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 550, "t": 35.681, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 551, "t": 35.745, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 552, "t": 35.813, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 553, "t": 35.882, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 554, "t": 35.946, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 555, "t": 36.014, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 556, "t": 36.078, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 557, "t": 36.113, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 558, "t": 36.177, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 559, "t": 36.246, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 560, "t": 36.314, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 561, "t": 36.378, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 562, "t": 36.446, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 563, "t": 36.514, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 564, "t": 36.577, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 565, "t": 36.645, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 566, "t": 36.709, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 567, "t": 36.746, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 568, "t": 36.81, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 569, "t": 36.878, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 570, "t": 36.946, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 571, "t": 37.01, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 572, "t": 37.077, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 573, "t": 37.146, "state": "IDLE", "label": "custom", "acp": "idle", "miss": 0}
+{"f": 574, "t": 37.349, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [531.1, 102.2, 73.0, 348.0], "psr": 5.61, "col": 0.443, "pat": 1.0, "shp": 0.913, "guess": "deformable", "static": true, "coast": false}
+{"f": 575, "t": 37.375, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.1, 101.6, 73.0, 348.0], "psr": 5.59, "col": 0.442, "pat": 0.959, "shp": 0.889, "guess": "deformable", "static": false, "coast": false}
+{"f": 576, "t": 37.429, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.7, 101.6, 73.0, 348.0], "psr": 5.57, "col": 0.44, "pat": 0.975, "shp": 0.894, "guess": "deformable", "static": false, "coast": false}
+{"f": 577, "t": 37.497, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.8, 101.7, 73.0, 348.0], "psr": 5.56, "col": 0.442, "pat": 0.975, "shp": 0.897, "guess": "deformable", "static": true, "coast": false}
+{"f": 578, "t": 37.564, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.0, 102.2, 73.0, 348.0], "psr": 5.5, "col": 0.443, "pat": 0.971, "shp": 0.888, "guess": "deformable", "static": true, "coast": false}
+{"f": 579, "t": 37.63, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.1, 102.2, 73.0, 348.0], "psr": 5.51, "col": 0.444, "pat": 0.971, "shp": 0.888, "guess": "deformable", "static": true, "coast": false}
+{"f": 580, "t": 37.699, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.1, 101.8, 73.0, 348.0], "psr": 5.55, "col": 0.443, "pat": 0.97, "shp": 0.889, "guess": "deformable", "static": true, "coast": false}
+{"f": 581, "t": 37.764, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.3, 101.9, 73.0, 348.0], "psr": 5.43, "col": 0.442, "pat": 0.974, "shp": 0.92, "guess": "deformable", "static": true, "coast": false}
+{"f": 582, "t": 37.831, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.4, 102.3, 73.0, 348.0], "psr": 5.47, "col": 0.441, "pat": 0.975, "shp": 0.877, "guess": "deformable", "static": true, "coast": false}
+{"f": 583, "t": 37.9, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.2, 102.2, 73.0, 348.0], "psr": 5.51, "col": 0.441, "pat": 0.976, "shp": 0.914, "guess": "deformable", "static": true, "coast": false}
+{"f": 584, "t": 37.964, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.3, 102.3, 73.0, 348.0], "psr": 5.52, "col": 0.443, "pat": 0.979, "shp": 0.904, "guess": "deformable", "static": true, "coast": false}
+{"f": 585, "t": 38.032, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.6, 102.6, 73.0, 348.0], "psr": 5.38, "col": 0.442, "pat": 0.975, "shp": 0.919, "guess": "deformable", "static": true, "coast": false}
+{"f": 586, "t": 38.096, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.5, 99.6, 73.0, 348.0], "psr": 5.48, "col": 0.442, "pat": 0.975, "shp": 0.929, "guess": "deformable", "static": false, "coast": false}
+{"f": 587, "t": 38.164, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.5, 101.8, 73.0, 348.0], "psr": 5.39, "col": 0.442, "pat": 0.979, "shp": 0.892, "guess": "deformable", "static": true, "coast": false}
+{"f": 588, "t": 38.232, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.9, 103.0, 73.0, 348.0], "psr": 5.33, "col": 0.442, "pat": 0.982, "shp": 0.913, "guess": "deformable", "static": false, "coast": false}
+{"f": 589, "t": 38.296, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.4, 102.1, 73.0, 348.0], "psr": 5.5, "col": 0.443, "pat": 0.974, "shp": 0.908, "guess": "deformable", "static": true, "coast": false}
+{"f": 590, "t": 38.364, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.4, 102.7, 73.0, 348.0], "psr": 5.43, "col": 0.444, "pat": 0.986, "shp": 0.928, "guess": "deformable", "static": true, "coast": false}
+{"f": 591, "t": 38.433, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.3, 102.4, 73.0, 348.0], "psr": 5.41, "col": 0.441, "pat": 0.983, "shp": 0.927, "guess": "deformable", "static": true, "coast": false}
+{"f": 592, "t": 38.497, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.3, 102.4, 73.0, 348.0], "psr": 5.42, "col": 0.442, "pat": 0.985, "shp": 0.907, "guess": "deformable", "static": true, "coast": false}
+{"f": 593, "t": 38.565, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.1, 102.1, 73.0, 348.0], "psr": 5.43, "col": 0.441, "pat": 0.978, "shp": 0.889, "guess": "deformable", "static": true, "coast": false}
+{"f": 594, "t": 38.629, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.1, 102.1, 73.0, 348.0], "psr": 5.46, "col": 0.441, "pat": 0.982, "shp": 0.921, "guess": "deformable", "static": true, "coast": false}
+{"f": 595, "t": 38.696, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.8, 101.9, 73.0, 348.0], "psr": 5.54, "col": 0.441, "pat": 0.979, "shp": 0.904, "guess": "deformable", "static": true, "coast": false}
+{"f": 596, "t": 38.763, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.8, 101.7, 73.0, 348.0], "psr": 5.53, "col": 0.443, "pat": 0.982, "shp": 0.911, "guess": "deformable", "static": true, "coast": false}
+{"f": 597, "t": 38.828, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.0, 101.7, 73.0, 348.0], "psr": 5.61, "col": 0.441, "pat": 0.981, "shp": 0.908, "guess": "deformable", "static": true, "coast": false}
+{"f": 598, "t": 38.896, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.7, 101.7, 73.0, 348.0], "psr": 5.65, "col": 0.439, "pat": 0.98, "shp": 0.896, "guess": "deformable", "static": true, "coast": false}
+{"f": 599, "t": 38.964, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.1, 101.5, 73.0, 348.0], "psr": 5.54, "col": 0.441, "pat": 0.979, "shp": 0.936, "guess": "deformable", "static": true, "coast": false}
+{"f": 600, "t": 39.028, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.2, 102.1, 73.0, 348.0], "psr": 5.45, "col": 0.439, "pat": 0.985, "shp": 0.912, "guess": "deformable", "static": true, "coast": false}
+{"f": 601, "t": 39.096, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.1, 102.1, 73.0, 348.0], "psr": 5.52, "col": 0.44, "pat": 0.982, "shp": 0.909, "guess": "deformable", "static": true, "coast": false}
+{"f": 602, "t": 39.16, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.8, 101.8, 73.0, 348.0], "psr": 5.59, "col": 0.438, "pat": 0.983, "shp": 0.896, "guess": "deformable", "static": true, "coast": false}
+{"f": 603, "t": 39.231, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.6, 101.7, 73.0, 348.0], "psr": 5.57, "col": 0.437, "pat": 0.982, "shp": 0.922, "guess": "deformable", "static": true, "coast": false}
+{"f": 604, "t": 39.296, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.9, 101.7, 73.0, 348.0], "psr": 5.52, "col": 0.44, "pat": 0.987, "shp": 0.904, "guess": "deformable", "static": true, "coast": false}
+{"f": 605, "t": 39.36, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.5, 101.6, 73.0, 348.0], "psr": 5.63, "col": 0.44, "pat": 0.98, "shp": 0.897, "guess": "deformable", "static": true, "coast": false}
+{"f": 606, "t": 39.428, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.0, 101.1, 73.0, 348.0], "psr": 5.68, "col": 0.438, "pat": 0.98, "shp": 0.919, "guess": "deformable", "static": true, "coast": false}
+{"f": 607, "t": 39.496, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.5, 101.1, 73.0, 348.0], "psr": 5.67, "col": 0.441, "pat": 0.984, "shp": 0.904, "guess": "deformable", "static": true, "coast": false}
+{"f": 608, "t": 39.56, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.1, 101.2, 73.0, 348.0], "psr": 5.77, "col": 0.443, "pat": 0.983, "shp": 0.915, "guess": "deformable", "static": true, "coast": false}
+{"f": 609, "t": 39.628, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.1, 101.0, 73.0, 348.0], "psr": 5.78, "col": 0.439, "pat": 0.983, "shp": 0.927, "guess": "deformable", "static": true, "coast": false}
+{"f": 610, "t": 39.696, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.9, 100.5, 73.0, 348.0], "psr": 5.78, "col": 0.441, "pat": 0.982, "shp": 0.921, "guess": "deformable", "static": true, "coast": false}
+{"f": 611, "t": 39.76, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.0, 103.1, 73.0, 348.0], "psr": 5.73, "col": 0.44, "pat": 0.983, "shp": 0.912, "guess": "deformable", "static": false, "coast": false}
+{"f": 612, "t": 39.828, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.8, 101.2, 73.0, 348.0], "psr": 5.71, "col": 0.441, "pat": 0.986, "shp": 0.913, "guess": "deformable", "static": true, "coast": false}
+{"f": 613, "t": 39.892, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.4, 100.7, 73.0, 348.0], "psr": 5.7, "col": 0.444, "pat": 0.984, "shp": 0.914, "guess": "deformable", "static": true, "coast": false}
+{"f": 614, "t": 39.96, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.2, 100.9, 73.0, 348.0], "psr": 5.66, "col": 0.441, "pat": 0.985, "shp": 0.897, "guess": "deformable", "static": true, "coast": false}
+{"f": 615, "t": 40.028, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.1, 100.8, 73.0, 348.0], "psr": 5.72, "col": 0.443, "pat": 0.985, "shp": 0.89, "guess": "deformable", "static": true, "coast": false}
+{"f": 616, "t": 40.092, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.6, 101.2, 73.0, 348.0], "psr": 5.74, "col": 0.442, "pat": 0.988, "shp": 0.901, "guess": "deformable", "static": true, "coast": false}
+{"f": 617, "t": 40.16, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.2, 100.9, 73.0, 348.0], "psr": 5.76, "col": 0.445, "pat": 0.986, "shp": 0.907, "guess": "deformable", "static": true, "coast": false}
+{"f": 618, "t": 40.228, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.7, 100.6, 73.0, 348.0], "psr": 5.66, "col": 0.443, "pat": 0.986, "shp": 0.927, "guess": "deformable", "static": true, "coast": false}
+{"f": 619, "t": 40.293, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.7, 101.1, 73.0, 348.0], "psr": 5.69, "col": 0.441, "pat": 0.989, "shp": 0.927, "guess": "deformable", "static": true, "coast": false}
+{"f": 620, "t": 40.36, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.0, 100.7, 73.0, 348.0], "psr": 5.7, "col": 0.444, "pat": 0.99, "shp": 0.915, "guess": "deformable", "static": true, "coast": false}
+{"f": 621, "t": 40.423, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.0, 101.0, 73.0, 348.0], "psr": 5.63, "col": 0.443, "pat": 0.992, "shp": 0.919, "guess": "deformable", "static": true, "coast": false}
+{"f": 622, "t": 40.491, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.8, 100.8, 73.0, 348.0], "psr": 5.75, "col": 0.44, "pat": 0.99, "shp": 0.908, "guess": "deformable", "static": true, "coast": false}
+{"f": 623, "t": 40.561, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.0, 100.8, 73.0, 348.0], "psr": 5.68, "col": 0.442, "pat": 0.991, "shp": 0.909, "guess": "deformable", "static": true, "coast": false}
+{"f": 624, "t": 40.624, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.8, 100.8, 73.0, 348.0], "psr": 5.68, "col": 0.443, "pat": 0.99, "shp": 0.901, "guess": "deformable", "static": true, "coast": false}
+{"f": 625, "t": 40.691, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.9, 100.9, 73.0, 348.0], "psr": 5.67, "col": 0.442, "pat": 0.992, "shp": 0.898, "guess": "deformable", "static": true, "coast": false}
+{"f": 626, "t": 40.759, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.5, 101.1, 73.0, 348.0], "psr": 5.61, "col": 0.443, "pat": 0.989, "shp": 0.893, "guess": "deformable", "static": true, "coast": false}
+{"f": 627, "t": 40.823, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.5, 101.0, 73.0, 348.0], "psr": 5.66, "col": 0.443, "pat": 0.99, "shp": 0.896, "guess": "deformable", "static": true, "coast": false}
+{"f": 628, "t": 40.892, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 101.0, 73.0, 348.0], "psr": 5.67, "col": 0.442, "pat": 0.993, "shp": 0.89, "guess": "deformable", "static": true, "coast": false}
+{"f": 629, "t": 40.956, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.3, 101.3, 73.0, 348.0], "psr": 5.65, "col": 0.441, "pat": 0.989, "shp": 0.909, "guess": "deformable", "static": true, "coast": false}
+{"f": 630, "t": 40.987, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.5, 101.6, 73.0, 348.0], "psr": 5.69, "col": 0.443, "pat": 0.992, "shp": 0.922, "guess": "deformable", "static": true, "coast": false}
+{"f": 631, "t": 41.056, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.5, 101.5, 73.0, 348.0], "psr": 5.65, "col": 0.441, "pat": 0.993, "shp": 0.968, "guess": "deformable", "static": true, "coast": false}
+{"f": 632, "t": 41.124, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.0, 101.7, 73.0, 348.0], "psr": 5.69, "col": 0.443, "pat": 0.99, "shp": 0.902, "guess": "deformable", "static": true, "coast": false}
+{"f": 633, "t": 41.192, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.4, 100.8, 73.0, 348.0], "psr": 5.76, "col": 0.44, "pat": 0.99, "shp": 0.91, "guess": "deformable", "static": true, "coast": false}
+{"f": 634, "t": 41.256, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.5, 100.9, 73.0, 348.0], "psr": 5.71, "col": 0.442, "pat": 0.99, "shp": 0.909, "guess": "deformable", "static": true, "coast": false}
+{"f": 635, "t": 41.323, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.3, 100.6, 73.0, 348.0], "psr": 5.71, "col": 0.441, "pat": 0.991, "shp": 0.917, "guess": "deformable", "static": true, "coast": false}
+{"f": 636, "t": 41.391, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.3, 100.8, 73.0, 348.0], "psr": 5.7, "col": 0.442, "pat": 0.995, "shp": 0.889, "guess": "deformable", "static": true, "coast": false}
+{"f": 637, "t": 41.455, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.1, 100.9, 73.0, 348.0], "psr": 5.74, "col": 0.442, "pat": 0.994, "shp": 0.89, "guess": "deformable", "static": true, "coast": false}
+{"f": 638, "t": 41.528, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.8, 100.4, 73.0, 348.0], "psr": 5.72, "col": 0.444, "pat": 0.991, "shp": 0.916, "guess": "deformable", "static": true, "coast": false}
+{"f": 639, "t": 41.584, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.7, 100.2, 73.0, 348.0], "psr": 5.76, "col": 0.441, "pat": 0.993, "shp": 0.897, "guess": "deformable", "static": true, "coast": false}
+{"f": 640, "t": 41.654, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.2, 100.5, 73.0, 348.0], "psr": 5.71, "col": 0.444, "pat": 0.992, "shp": 0.918, "guess": "deformable", "static": true, "coast": false}
+{"f": 641, "t": 41.72, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.3, 100.8, 73.0, 348.0], "psr": 5.76, "col": 0.443, "pat": 0.994, "shp": 0.902, "guess": "deformable", "static": true, "coast": false}
+{"f": 642, "t": 41.787, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.9, 100.8, 73.0, 348.0], "psr": 5.78, "col": 0.441, "pat": 0.994, "shp": 0.899, "guess": "deformable", "static": true, "coast": false}
+{"f": 643, "t": 41.856, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.8, 101.0, 73.0, 348.0], "psr": 5.72, "col": 0.443, "pat": 0.994, "shp": 0.909, "guess": "deformable", "static": true, "coast": false}
+{"f": 644, "t": 41.924, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.1, 100.5, 73.0, 348.0], "psr": 5.68, "col": 0.443, "pat": 0.992, "shp": 0.895, "guess": "deformable", "static": true, "coast": false}
+{"f": 645, "t": 41.988, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.4, 100.6, 73.0, 348.0], "psr": 5.66, "col": 0.442, "pat": 0.99, "shp": 0.919, "guess": "deformable", "static": true, "coast": false}
+{"f": 646, "t": 42.056, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.0, 100.8, 73.0, 348.0], "psr": 5.77, "col": 0.442, "pat": 0.993, "shp": 0.902, "guess": "deformable", "static": true, "coast": false}
+{"f": 647, "t": 42.12, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.0, 100.4, 73.0, 348.0], "psr": 5.73, "col": 0.444, "pat": 0.995, "shp": 0.886, "guess": "deformable", "static": true, "coast": false}
+{"f": 648, "t": 42.152, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.2, 100.8, 73.0, 348.0], "psr": 5.77, "col": 0.442, "pat": 0.993, "shp": 0.895, "guess": "deformable", "static": true, "coast": false}
+{"f": 649, "t": 42.22, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.8, 100.7, 73.0, 348.0], "psr": 5.81, "col": 0.441, "pat": 0.994, "shp": 0.902, "guess": "deformable", "static": true, "coast": false}
+{"f": 650, "t": 42.288, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.8, 100.6, 73.0, 348.0], "psr": 5.75, "col": 0.44, "pat": 0.993, "shp": 0.91, "guess": "deformable", "static": true, "coast": false}
+{"f": 651, "t": 42.357, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.7, 100.9, 73.0, 348.0], "psr": 5.76, "col": 0.442, "pat": 0.993, "shp": 0.93, "guess": "deformable", "static": true, "coast": false}
+{"f": 652, "t": 42.42, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.7, 100.6, 73.0, 348.0], "psr": 5.81, "col": 0.442, "pat": 0.995, "shp": 0.933, "guess": "deformable", "static": true, "coast": false}
+{"f": 653, "t": 42.488, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.2, 100.6, 73.0, 348.0], "psr": 5.73, "col": 0.445, "pat": 0.992, "shp": 0.922, "guess": "deformable", "static": true, "coast": false}
+{"f": 654, "t": 42.556, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.5, 100.7, 73.0, 348.0], "psr": 5.72, "col": 0.441, "pat": 0.99, "shp": 0.905, "guess": "deformable", "static": true, "coast": false}
+{"f": 655, "t": 42.619, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.1, 100.7, 73.0, 348.0], "psr": 5.73, "col": 0.442, "pat": 0.994, "shp": 0.908, "guess": "deformable", "static": true, "coast": false}
+{"f": 656, "t": 42.686, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.9, 100.6, 73.0, 348.0], "psr": 5.79, "col": 0.446, "pat": 0.997, "shp": 0.932, "guess": "deformable", "static": true, "coast": false}
+{"f": 657, "t": 42.749, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.0, 100.2, 73.0, 348.0], "psr": 5.72, "col": 0.443, "pat": 0.997, "shp": 0.915, "guess": "deformable", "static": true, "coast": false}
+{"f": 658, "t": 42.786, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.0, 100.5, 73.0, 348.0], "psr": 5.81, "col": 0.442, "pat": 0.995, "shp": 0.907, "guess": "deformable", "static": true, "coast": false}
+{"f": 659, "t": 42.852, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.2, 100.8, 73.0, 348.0], "psr": 5.78, "col": 0.44, "pat": 0.992, "shp": 0.895, "guess": "deformable", "static": true, "coast": false}
+{"f": 660, "t": 42.92, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.7, 101.0, 73.0, 348.0], "psr": 5.7, "col": 0.441, "pat": 0.997, "shp": 0.903, "guess": "deformable", "static": true, "coast": false}
+{"f": 661, "t": 42.988, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.4, 100.9, 73.0, 348.0], "psr": 5.73, "col": 0.441, "pat": 0.993, "shp": 0.914, "guess": "deformable", "static": true, "coast": false}
+{"f": 662, "t": 43.052, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.3, 100.7, 73.0, 348.0], "psr": 5.75, "col": 0.44, "pat": 0.994, "shp": 0.898, "guess": "deformable", "static": true, "coast": false}
+{"f": 663, "t": 43.119, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.4, 100.9, 73.0, 348.0], "psr": 5.71, "col": 0.438, "pat": 0.994, "shp": 0.9, "guess": "deformable", "static": true, "coast": false}
+{"f": 664, "t": 43.188, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.0, 101.7, 73.0, 348.0], "psr": 5.59, "col": 0.441, "pat": 0.993, "shp": 0.943, "guess": "deformable", "static": true, "coast": false}
+{"f": 665, "t": 43.252, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.3, 101.6, 73.0, 348.0], "psr": 5.54, "col": 0.442, "pat": 0.99, "shp": 0.905, "guess": "deformable", "static": true, "coast": false}
+{"f": 666, "t": 43.319, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.6, 101.7, 73.0, 348.0], "psr": 5.59, "col": 0.441, "pat": 0.994, "shp": 0.913, "guess": "deformable", "static": true, "coast": false}
+{"f": 667, "t": 43.384, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.8, 101.7, 73.0, 348.0], "psr": 5.51, "col": 0.442, "pat": 0.993, "shp": 0.94, "guess": "deformable", "static": true, "coast": false}
+{"f": 668, "t": 43.452, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.0, 101.4, 73.0, 348.0], "psr": 5.63, "col": 0.441, "pat": 0.995, "shp": 0.903, "guess": "deformable", "static": true, "coast": false}
+{"f": 669, "t": 43.52, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.8, 100.8, 73.0, 348.0], "psr": 5.75, "col": 0.443, "pat": 0.996, "shp": 0.921, "guess": "deformable", "static": true, "coast": false}
+{"f": 670, "t": 43.584, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.1, 101.0, 73.0, 348.0], "psr": 5.68, "col": 0.442, "pat": 0.998, "shp": 0.919, "guess": "deformable", "static": true, "coast": false}
+{"f": 671, "t": 43.652, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.1, 101.0, 73.0, 348.0], "psr": 5.68, "col": 0.442, "pat": 0.997, "shp": 0.908, "guess": "deformable", "static": true, "coast": false}
+{"f": 672, "t": 43.717, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 101.6, 73.0, 348.0], "psr": 5.6, "col": 0.441, "pat": 0.995, "shp": 0.89, "guess": "deformable", "static": true, "coast": false}
+{"f": 673, "t": 43.785, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.1, 101.3, 73.0, 348.0], "psr": 5.66, "col": 0.441, "pat": 0.996, "shp": 0.901, "guess": "deformable", "static": true, "coast": false}
+{"f": 674, "t": 43.852, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 101.1, 73.0, 348.0], "psr": 5.62, "col": 0.443, "pat": 0.994, "shp": 0.927, "guess": "deformable", "static": true, "coast": false}
+{"f": 675, "t": 43.92, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.9, 101.0, 73.0, 348.0], "psr": 5.71, "col": 0.44, "pat": 0.997, "shp": 0.898, "guess": "deformable", "static": true, "coast": false}
+{"f": 676, "t": 43.983, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.1, 101.1, 73.0, 348.0], "psr": 5.7, "col": 0.441, "pat": 0.997, "shp": 0.893, "guess": "deformable", "static": true, "coast": false}
+{"f": 677, "t": 44.052, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.1, 100.7, 73.0, 348.0], "psr": 5.69, "col": 0.44, "pat": 0.997, "shp": 0.904, "guess": "deformable", "static": true, "coast": false}
+{"f": 678, "t": 44.117, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.9, 100.5, 73.0, 348.0], "psr": 5.73, "col": 0.44, "pat": 0.998, "shp": 0.908, "guess": "deformable", "static": true, "coast": false}
+{"f": 679, "t": 44.183, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.4, 100.8, 73.0, 348.0], "psr": 5.63, "col": 0.438, "pat": 0.991, "shp": 0.947, "guess": "deformable", "static": true, "coast": false}
+{"f": 680, "t": 44.252, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.4, 101.0, 73.0, 348.0], "psr": 5.7, "col": 0.44, "pat": 0.994, "shp": 0.923, "guess": "deformable", "static": true, "coast": false}
+{"f": 681, "t": 44.317, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 100.8, 73.0, 348.0], "psr": 5.68, "col": 0.44, "pat": 0.997, "shp": 0.92, "guess": "deformable", "static": true, "coast": false}
+{"f": 682, "t": 44.384, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 101.0, 73.0, 348.0], "psr": 5.64, "col": 0.438, "pat": 0.997, "shp": 0.89, "guess": "deformable", "static": true, "coast": false}
+{"f": 683, "t": 44.452, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.3, 101.4, 73.0, 348.0], "psr": 5.63, "col": 0.442, "pat": 0.995, "shp": 0.913, "guess": "deformable", "static": true, "coast": false}
+{"f": 684, "t": 44.516, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.0, 101.4, 73.0, 348.0], "psr": 5.64, "col": 0.441, "pat": 0.998, "shp": 0.902, "guess": "deformable", "static": true, "coast": false}
+{"f": 685, "t": 44.584, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 101.1, 73.0, 348.0], "psr": 5.63, "col": 0.442, "pat": 0.997, "shp": 0.908, "guess": "deformable", "static": true, "coast": false}
+{"f": 686, "t": 44.648, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.4, 101.5, 73.0, 348.0], "psr": 5.63, "col": 0.441, "pat": 0.993, "shp": 0.9, "guess": "deformable", "static": true, "coast": false}
+{"f": 687, "t": 44.714, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.6, 101.5, 73.0, 348.0], "psr": 5.68, "col": 0.44, "pat": 0.993, "shp": 0.898, "guess": "deformable", "static": true, "coast": false}
+{"f": 688, "t": 44.785, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.5, 101.4, 73.0, 348.0], "psr": 5.68, "col": 0.44, "pat": 0.99, "shp": 0.895, "guess": "deformable", "static": true, "coast": false}
+{"f": 689, "t": 44.848, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.1, 101.7, 73.0, 348.0], "psr": 5.72, "col": 0.438, "pat": 0.996, "shp": 0.889, "guess": "deformable", "static": true, "coast": false}
+{"f": 690, "t": 44.916, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.3, 101.3, 73.0, 348.0], "psr": 5.66, "col": 0.44, "pat": 0.996, "shp": 0.922, "guess": "deformable", "static": true, "coast": false}
+{"f": 691, "t": 44.991, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 101.1, 73.0, 348.0], "psr": 5.68, "col": 0.443, "pat": 0.996, "shp": 0.918, "guess": "deformable", "static": true, "coast": false}
+{"f": 692, "t": 45.048, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.4, 101.1, 73.0, 348.0], "psr": 5.68, "col": 0.442, "pat": 0.996, "shp": 0.887, "guess": "deformable", "static": true, "coast": false}
+{"f": 693, "t": 45.116, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.3, 101.2, 73.0, 348.0], "psr": 5.73, "col": 0.443, "pat": 0.997, "shp": 0.929, "guess": "deformable", "static": true, "coast": false}
+{"f": 694, "t": 45.18, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.7, 101.1, 73.0, 348.0], "psr": 5.76, "col": 0.441, "pat": 0.988, "shp": 0.927, "guess": "deformable", "static": true, "coast": false}
+{"f": 695, "t": 45.211, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.4, 100.7, 73.0, 348.0], "psr": 5.76, "col": 0.44, "pat": 0.991, "shp": 0.925, "guess": "deformable", "static": true, "coast": false}
+{"f": 696, "t": 45.28, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.0, 101.1, 73.0, 348.0], "psr": 5.66, "col": 0.441, "pat": 0.996, "shp": 0.919, "guess": "deformable", "static": true, "coast": false}
+{"f": 697, "t": 45.348, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.1, 101.0, 73.0, 348.0], "psr": 5.74, "col": 0.444, "pat": 0.997, "shp": 0.929, "guess": "deformable", "static": true, "coast": false}
+{"f": 698, "t": 45.417, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.9, 101.0, 73.0, 348.0], "psr": 5.72, "col": 0.443, "pat": 0.995, "shp": 0.91, "guess": "deformable", "static": true, "coast": false}
+{"f": 699, "t": 45.481, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 101.0, 73.0, 348.0], "psr": 5.66, "col": 0.443, "pat": 0.995, "shp": 0.894, "guess": "deformable", "static": true, "coast": false}
+{"f": 700, "t": 45.549, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.4, 101.6, 73.0, 348.0], "psr": 5.65, "col": 0.442, "pat": 0.994, "shp": 0.94, "guess": "deformable", "static": true, "coast": false}
+{"f": 701, "t": 45.616, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.5, 101.5, 73.0, 348.0], "psr": 5.63, "col": 0.442, "pat": 0.991, "shp": 0.933, "guess": "deformable", "static": true, "coast": false}
+{"f": 702, "t": 45.681, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.4, 101.6, 73.0, 348.0], "psr": 5.62, "col": 0.443, "pat": 0.99, "shp": 0.903, "guess": "deformable", "static": true, "coast": false}
+{"f": 703, "t": 45.749, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 101.3, 73.0, 348.0], "psr": 5.69, "col": 0.443, "pat": 0.997, "shp": 0.926, "guess": "deformable", "static": true, "coast": false}
+{"f": 704, "t": 45.811, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 101.2, 73.0, 348.0], "psr": 5.69, "col": 0.442, "pat": 0.995, "shp": 0.898, "guess": "deformable", "static": true, "coast": false}
+{"f": 705, "t": 45.879, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 101.3, 73.0, 348.0], "psr": 5.64, "col": 0.442, "pat": 0.993, "shp": 0.896, "guess": "deformable", "static": true, "coast": false}
+{"f": 706, "t": 45.948, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 101.6, 73.0, 348.0], "psr": 5.66, "col": 0.441, "pat": 0.996, "shp": 0.915, "guess": "deformable", "static": true, "coast": false}
+{"f": 707, "t": 46.012, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.4, 100.9, 73.0, 348.0], "psr": 5.8, "col": 0.443, "pat": 0.989, "shp": 0.903, "guess": "deformable", "static": true, "coast": false}
+{"f": 708, "t": 46.081, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.6, 100.8, 73.0, 348.0], "psr": 5.74, "col": 0.444, "pat": 0.994, "shp": 0.911, "guess": "deformable", "static": true, "coast": false}
+{"f": 709, "t": 46.147, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.9, 101.1, 73.0, 348.0], "psr": 5.69, "col": 0.443, "pat": 0.994, "shp": 0.906, "guess": "deformable", "static": true, "coast": false}
+{"f": 710, "t": 46.211, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.0, 101.1, 73.0, 348.0], "psr": 5.73, "col": 0.441, "pat": 0.994, "shp": 0.9, "guess": "deformable", "static": true, "coast": false}
+{"f": 711, "t": 46.28, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.6, 100.8, 73.0, 348.0], "psr": 5.72, "col": 0.442, "pat": 0.992, "shp": 0.904, "guess": "deformable", "static": true, "coast": false}
+{"f": 712, "t": 46.345, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.3, 100.9, 73.0, 348.0], "psr": 5.74, "col": 0.444, "pat": 0.995, "shp": 0.954, "guess": "deformable", "static": true, "coast": false}
+{"f": 713, "t": 46.377, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.2, 100.3, 73.0, 348.0], "psr": 5.73, "col": 0.442, "pat": 0.997, "shp": 0.92, "guess": "deformable", "static": true, "coast": false}
+{"f": 714, "t": 46.444, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.0, 100.6, 73.0, 348.0], "psr": 5.8, "col": 0.443, "pat": 0.993, "shp": 0.923, "guess": "deformable", "static": true, "coast": false}
+{"f": 715, "t": 46.512, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.1, 100.1, 73.0, 348.0], "psr": 5.79, "col": 0.444, "pat": 0.997, "shp": 0.927, "guess": "deformable", "static": true, "coast": false}
+{"f": 716, "t": 46.58, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.3, 100.5, 73.0, 348.0], "psr": 5.86, "col": 0.443, "pat": 0.991, "shp": 0.914, "guess": "deformable", "static": true, "coast": false}
+{"f": 717, "t": 46.645, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.6, 100.9, 73.0, 348.0], "psr": 5.72, "col": 0.444, "pat": 0.991, "shp": 0.906, "guess": "deformable", "static": true, "coast": false}
+{"f": 718, "t": 46.713, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.4, 100.6, 73.0, 348.0], "psr": 5.77, "col": 0.441, "pat": 0.994, "shp": 0.916, "guess": "deformable", "static": true, "coast": false}
+{"f": 719, "t": 46.78, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.7, 101.0, 73.0, 348.0], "psr": 5.72, "col": 0.44, "pat": 0.99, "shp": 0.906, "guess": "deformable", "static": true, "coast": false}
+{"f": 720, "t": 46.844, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.4, 100.2, 73.0, 348.0], "psr": 5.73, "col": 0.444, "pat": 0.989, "shp": 0.917, "guess": "deformable", "static": true, "coast": false}
+{"f": 721, "t": 46.912, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.0, 100.5, 73.0, 348.0], "psr": 5.74, "col": 0.443, "pat": 0.994, "shp": 0.922, "guess": "deformable", "static": true, "coast": false}
+{"f": 722, "t": 46.977, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.5, 100.6, 73.0, 348.0], "psr": 5.59, "col": 0.44, "pat": 0.992, "shp": 0.917, "guess": "deformable", "static": true, "coast": false}
+{"f": 723, "t": 47.008, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.6, 100.4, 73.0, 348.0], "psr": 5.66, "col": 0.443, "pat": 0.993, "shp": 0.908, "guess": "deformable", "static": true, "coast": false}
+{"f": 724, "t": 47.076, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.1, 101.1, 73.0, 348.0], "psr": 5.54, "col": 0.44, "pat": 0.989, "shp": 0.925, "guess": "deformable", "static": true, "coast": false}
+{"f": 725, "t": 47.144, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.1, 101.5, 73.0, 348.0], "psr": 5.54, "col": 0.44, "pat": 0.992, "shp": 0.928, "guess": "deformable", "static": true, "coast": false}
+{"f": 726, "t": 47.211, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.7, 100.6, 73.0, 348.0], "psr": 5.57, "col": 0.442, "pat": 0.99, "shp": 0.912, "guess": "deformable", "static": true, "coast": false}
+{"f": 727, "t": 47.276, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.7, 100.5, 73.0, 348.0], "psr": 5.54, "col": 0.441, "pat": 0.996, "shp": 0.899, "guess": "deformable", "static": true, "coast": false}
+{"f": 728, "t": 47.345, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.4, 100.8, 73.0, 348.0], "psr": 5.61, "col": 0.44, "pat": 0.99, "shp": 0.889, "guess": "deformable", "static": true, "coast": false}
+{"f": 729, "t": 47.412, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.4, 100.7, 73.0, 348.0], "psr": 5.58, "col": 0.44, "pat": 0.99, "shp": 0.915, "guess": "deformable", "static": true, "coast": false}
+{"f": 730, "t": 47.476, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.6, 100.9, 73.0, 348.0], "psr": 5.59, "col": 0.441, "pat": 0.99, "shp": 0.917, "guess": "deformable", "static": true, "coast": false}
+{"f": 731, "t": 47.543, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.7, 100.7, 73.0, 348.0], "psr": 5.62, "col": 0.437, "pat": 0.994, "shp": 0.895, "guess": "deformable", "static": true, "coast": false}
+{"f": 732, "t": 47.607, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.9, 101.2, 73.0, 348.0], "psr": 5.51, "col": 0.44, "pat": 0.995, "shp": 0.902, "guess": "deformable", "static": true, "coast": false}
+{"f": 733, "t": 47.677, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.4, 100.9, 73.0, 348.0], "psr": 5.63, "col": 0.441, "pat": 0.993, "shp": 0.904, "guess": "deformable", "static": true, "coast": false}
+{"f": 734, "t": 47.746, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.7, 100.7, 73.0, 348.0], "psr": 5.62, "col": 0.437, "pat": 0.991, "shp": 0.908, "guess": "deformable", "static": true, "coast": false}
+{"f": 735, "t": 47.805, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.7, 100.7, 73.0, 348.0], "psr": 5.57, "col": 0.439, "pat": 0.995, "shp": 0.907, "guess": "deformable", "static": true, "coast": false}
+{"f": 736, "t": 47.875, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.3, 100.6, 73.0, 348.0], "psr": 5.69, "col": 0.443, "pat": 0.996, "shp": 0.905, "guess": "deformable", "static": true, "coast": false}
+{"f": 737, "t": 47.944, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.3, 100.6, 73.0, 348.0], "psr": 5.66, "col": 0.441, "pat": 0.993, "shp": 0.922, "guess": "deformable", "static": true, "coast": false}
+{"f": 738, "t": 48.009, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.0, 100.7, 73.0, 348.0], "psr": 5.67, "col": 0.44, "pat": 0.995, "shp": 0.891, "guess": "deformable", "static": true, "coast": false}
+{"f": 739, "t": 48.076, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 100.0, 73.0, 348.0], "psr": 5.75, "col": 0.442, "pat": 0.994, "shp": 0.911, "guess": "deformable", "static": true, "coast": false}
+{"f": 740, "t": 48.143, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.5, 100.8, 73.0, 348.0], "psr": 5.63, "col": 0.442, "pat": 0.993, "shp": 0.914, "guess": "deformable", "static": true, "coast": false}
+{"f": 741, "t": 48.208, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.3, 100.3, 73.0, 348.0], "psr": 5.64, "col": 0.445, "pat": 0.992, "shp": 0.899, "guess": "deformable", "static": true, "coast": false}
+{"f": 742, "t": 48.276, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.7, 100.6, 73.0, 348.0], "psr": 5.62, "col": 0.441, "pat": 0.99, "shp": 0.924, "guess": "deformable", "static": true, "coast": false}
+{"f": 743, "t": 48.34, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.6, 100.6, 73.0, 348.0], "psr": 5.66, "col": 0.44, "pat": 0.993, "shp": 0.905, "guess": "deformable", "static": true, "coast": false}
+{"f": 744, "t": 48.407, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.3, 101.6, 73.0, 348.0], "psr": 5.54, "col": 0.44, "pat": 0.992, "shp": 0.909, "guess": "deformable", "static": true, "coast": false}
+{"f": 745, "t": 48.476, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.2, 101.8, 73.0, 348.0], "psr": 5.54, "col": 0.442, "pat": 0.995, "shp": 0.899, "guess": "deformable", "static": true, "coast": false}
+{"f": 746, "t": 48.54, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.6, 101.3, 73.0, 348.0], "psr": 5.65, "col": 0.441, "pat": 0.99, "shp": 0.948, "guess": "deformable", "static": true, "coast": false}
+{"f": 747, "t": 48.609, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.2, 101.3, 73.0, 348.0], "psr": 5.51, "col": 0.443, "pat": 0.991, "shp": 0.898, "guess": "deformable", "static": true, "coast": false}
+{"f": 748, "t": 48.676, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.2, 101.4, 73.0, 348.0], "psr": 5.51, "col": 0.442, "pat": 0.993, "shp": 0.929, "guess": "deformable", "static": true, "coast": false}
+{"f": 749, "t": 48.74, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.0, 101.0, 73.0, 348.0], "psr": 5.58, "col": 0.442, "pat": 0.995, "shp": 0.918, "guess": "deformable", "static": true, "coast": false}
+{"f": 750, "t": 48.807, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.9, 100.8, 73.0, 348.0], "psr": 5.58, "col": 0.442, "pat": 0.996, "shp": 0.896, "guess": "deformable", "static": true, "coast": false}
+{"f": 751, "t": 48.872, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.8, 100.6, 73.0, 348.0], "psr": 5.6, "col": 0.443, "pat": 0.996, "shp": 0.92, "guess": "deformable", "static": true, "coast": false}
+{"f": 752, "t": 48.94, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.8, 100.3, 73.0, 348.0], "psr": 5.61, "col": 0.439, "pat": 0.996, "shp": 0.929, "guess": "deformable", "static": true, "coast": false}
+{"f": 753, "t": 49.008, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.7, 100.8, 73.0, 348.0], "psr": 5.62, "col": 0.443, "pat": 0.996, "shp": 0.9, "guess": "deformable", "static": true, "coast": false}
+{"f": 754, "t": 49.072, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.3, 100.7, 73.0, 348.0], "psr": 5.63, "col": 0.441, "pat": 0.994, "shp": 0.905, "guess": "deformable", "static": true, "coast": false}
+{"f": 755, "t": 49.14, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.1, 100.8, 73.0, 348.0], "psr": 5.68, "col": 0.443, "pat": 0.994, "shp": 0.927, "guess": "deformable", "static": true, "coast": false}
+{"f": 756, "t": 49.207, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.1, 100.6, 73.0, 348.0], "psr": 5.73, "col": 0.443, "pat": 0.996, "shp": 0.898, "guess": "deformable", "static": true, "coast": false}
+{"f": 757, "t": 49.271, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 100.7, 73.0, 348.0], "psr": 5.8, "col": 0.444, "pat": 0.994, "shp": 0.89, "guess": "deformable", "static": true, "coast": false}
+{"f": 758, "t": 49.34, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.5, 99.7, 73.0, 348.0], "psr": 5.78, "col": 0.443, "pat": 0.988, "shp": 0.891, "guess": "deformable", "static": true, "coast": false}
+{"f": 759, "t": 49.401, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.8, 99.7, 73.0, 348.0], "psr": 5.66, "col": 0.442, "pat": 0.994, "shp": 0.909, "guess": "deformable", "static": true, "coast": false}
+{"f": 760, "t": 49.437, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 100.2, 73.0, 348.0], "psr": 5.66, "col": 0.444, "pat": 0.995, "shp": 0.887, "guess": "deformable", "static": true, "coast": false}
+{"f": 761, "t": 49.504, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.1, 100.4, 73.0, 348.0], "psr": 5.71, "col": 0.445, "pat": 0.995, "shp": 0.902, "guess": "deformable", "static": true, "coast": false}
+{"f": 762, "t": 49.571, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.7, 100.1, 73.0, 348.0], "psr": 5.66, "col": 0.439, "pat": 0.99, "shp": 0.903, "guess": "deformable", "static": true, "coast": false}
+{"f": 763, "t": 49.641, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.3, 100.5, 73.0, 348.0], "psr": 5.61, "col": 0.445, "pat": 0.99, "shp": 0.924, "guess": "deformable", "static": true, "coast": false}
+{"f": 764, "t": 49.704, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.9, 100.3, 73.0, 348.0], "psr": 5.72, "col": 0.441, "pat": 0.993, "shp": 0.903, "guess": "deformable", "static": true, "coast": false}
+{"f": 765, "t": 49.773, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.0, 100.1, 73.0, 348.0], "psr": 5.68, "col": 0.443, "pat": 0.994, "shp": 0.95, "guess": "deformable", "static": true, "coast": false}
+{"f": 766, "t": 49.84, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 99.8, 73.0, 348.0], "psr": 5.69, "col": 0.444, "pat": 0.994, "shp": 0.902, "guess": "deformable", "static": true, "coast": false}
+{"f": 767, "t": 49.904, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 100.3, 73.0, 348.0], "psr": 5.72, "col": 0.443, "pat": 0.993, "shp": 0.903, "guess": "deformable", "static": true, "coast": false}
+{"f": 768, "t": 49.973, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.3, 99.8, 73.0, 348.0], "psr": 5.67, "col": 0.442, "pat": 0.988, "shp": 0.904, "guess": "deformable", "static": true, "coast": false}
+{"f": 769, "t": 50.036, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.7, 99.7, 73.0, 348.0], "psr": 5.68, "col": 0.442, "pat": 0.99, "shp": 0.926, "guess": "deformable", "static": true, "coast": false}
+{"f": 770, "t": 50.104, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.6, 99.5, 73.0, 348.0], "psr": 5.69, "col": 0.442, "pat": 0.992, "shp": 0.905, "guess": "deformable", "static": true, "coast": false}
+{"f": 771, "t": 50.172, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.4, 99.6, 73.0, 348.0], "psr": 5.77, "col": 0.446, "pat": 0.993, "shp": 0.929, "guess": "deformable", "static": true, "coast": false}
+{"f": 772, "t": 50.236, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.5, 99.8, 73.0, 348.0], "psr": 5.74, "col": 0.443, "pat": 0.991, "shp": 0.912, "guess": "deformable", "static": true, "coast": false}
+{"f": 773, "t": 50.304, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.9, 102.5, 73.0, 348.0], "psr": 5.73, "col": 0.444, "pat": 0.989, "shp": 0.917, "guess": "deformable", "static": false, "coast": false}
+{"f": 774, "t": 50.372, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.7, 98.8, 73.0, 348.0], "psr": 5.75, "col": 0.444, "pat": 0.986, "shp": 0.898, "guess": "deformable", "static": false, "coast": false}
+{"f": 775, "t": 50.435, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.0, 100.2, 73.0, 348.0], "psr": 5.7, "col": 0.445, "pat": 0.992, "shp": 0.907, "guess": "deformable", "static": true, "coast": false}
+{"f": 776, "t": 50.503, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.8, 100.1, 73.0, 348.0], "psr": 5.83, "col": 0.443, "pat": 0.993, "shp": 0.918, "guess": "deformable", "static": true, "coast": false}
+{"f": 777, "t": 50.569, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.8, 99.9, 73.0, 348.0], "psr": 5.73, "col": 0.44, "pat": 0.989, "shp": 0.935, "guess": "deformable", "static": true, "coast": false}
+{"f": 778, "t": 50.6, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.4, 100.6, 73.0, 348.0], "psr": 5.65, "col": 0.44, "pat": 0.995, "shp": 0.908, "guess": "deformable", "static": true, "coast": false}
+{"f": 779, "t": 50.668, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 101.0, 73.0, 348.0], "psr": 5.74, "col": 0.441, "pat": 0.987, "shp": 0.907, "guess": "deformable", "static": true, "coast": false}
+{"f": 780, "t": 50.736, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.9, 101.1, 73.0, 348.0], "psr": 5.73, "col": 0.442, "pat": 0.984, "shp": 0.906, "guess": "deformable", "static": true, "coast": false}
+{"f": 781, "t": 50.804, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.2, 100.7, 73.0, 348.0], "psr": 5.71, "col": 0.439, "pat": 0.995, "shp": 0.931, "guess": "deformable", "static": true, "coast": false}
+{"f": 782, "t": 50.868, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.4, 100.4, 73.0, 348.0], "psr": 5.67, "col": 0.443, "pat": 0.993, "shp": 0.909, "guess": "deformable", "static": true, "coast": false}
+{"f": 783, "t": 50.936, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.0, 100.8, 73.0, 348.0], "psr": 5.71, "col": 0.444, "pat": 0.997, "shp": 0.923, "guess": "deformable", "static": true, "coast": false}
+{"f": 784, "t": 51.004, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.1, 100.7, 73.0, 348.0], "psr": 5.75, "col": 0.445, "pat": 0.997, "shp": 0.896, "guess": "deformable", "static": true, "coast": false}
+{"f": 785, "t": 51.069, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.8, 101.2, 73.0, 348.0], "psr": 5.64, "col": 0.443, "pat": 0.991, "shp": 0.922, "guess": "deformable", "static": true, "coast": false}
+{"f": 786, "t": 51.136, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.4, 101.4, 73.0, 348.0], "psr": 5.71, "col": 0.445, "pat": 0.991, "shp": 0.902, "guess": "deformable", "static": true, "coast": false}
+{"f": 787, "t": 51.2, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.0, 101.6, 73.0, 348.0], "psr": 5.85, "col": 0.444, "pat": 0.987, "shp": 0.895, "guess": "deformable", "static": true, "coast": false}
+{"f": 788, "t": 51.233, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.0, 101.0, 73.0, 348.0], "psr": 5.79, "col": 0.444, "pat": 0.994, "shp": 0.899, "guess": "deformable", "static": true, "coast": false}
+{"f": 789, "t": 51.3, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.3, 100.8, 73.0, 348.0], "psr": 5.78, "col": 0.443, "pat": 0.989, "shp": 0.89, "guess": "deformable", "static": true, "coast": false}
+{"f": 790, "t": 51.368, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.4, 101.3, 73.0, 348.0], "psr": 5.85, "col": 0.443, "pat": 0.993, "shp": 0.909, "guess": "deformable", "static": true, "coast": false}
+{"f": 791, "t": 51.436, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.4, 101.1, 73.0, 348.0], "psr": 5.73, "col": 0.444, "pat": 0.994, "shp": 0.903, "guess": "deformable", "static": true, "coast": false}
+{"f": 792, "t": 51.5, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [526.8, 101.4, 73.0, 348.0], "psr": 5.81, "col": 0.444, "pat": 0.995, "shp": 0.905, "guess": "deformable", "static": true, "coast": false}
+{"f": 793, "t": 51.569, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [526.6, 100.9, 73.0, 348.0], "psr": 5.83, "col": 0.444, "pat": 0.994, "shp": 0.911, "guess": "deformable", "static": true, "coast": false}
+{"f": 794, "t": 51.636, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.0, 101.1, 73.0, 348.0], "psr": 5.81, "col": 0.443, "pat": 0.995, "shp": 0.904, "guess": "deformable", "static": true, "coast": false}
+{"f": 795, "t": 51.7, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [526.7, 101.1, 73.0, 348.0], "psr": 5.94, "col": 0.443, "pat": 0.994, "shp": 0.907, "guess": "deformable", "static": true, "coast": false}
+{"f": 796, "t": 51.768, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [526.1, 101.3, 72.7, 346.7], "psr": 6.05, "col": 0.445, "pat": 0.992, "shp": 0.91, "guess": "deformable", "static": true, "coast": false}
+{"f": 797, "t": 51.832, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [526.3, 102.0, 72.3, 344.7], "psr": 6.07, "col": 0.445, "pat": 0.991, "shp": 0.891, "guess": "deformable", "static": true, "coast": false}
+{"f": 798, "t": 51.9, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [526.8, 103.8, 71.8, 342.2], "psr": 6.22, "col": 0.447, "pat": 0.988, "shp": 0.892, "guess": "deformable", "static": true, "coast": false}
+{"f": 799, "t": 51.968, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.5, 105.2, 71.2, 339.5], "psr": 6.24, "col": 0.446, "pat": 0.988, "shp": 0.929, "guess": "deformable", "static": true, "coast": false}
+{"f": 800, "t": 52.033, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.5, 105.6, 70.6, 336.6], "psr": 6.25, "col": 0.45, "pat": 0.987, "shp": 0.922, "guess": "deformable", "static": true, "coast": false}
+{"f": 801, "t": 52.1, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.3, 107.1, 70.0, 333.5], "psr": 6.54, "col": 0.449, "pat": 0.992, "shp": 0.914, "guess": "deformable", "static": true, "coast": false}
+{"f": 802, "t": 52.169, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.6, 112.0, 69.3, 330.5], "psr": 6.72, "col": 0.448, "pat": 0.991, "shp": 0.914, "guess": "deformable", "static": false, "coast": false}
+{"f": 803, "t": 52.232, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.6, 112.2, 68.7, 327.4], "psr": 6.95, "col": 0.45, "pat": 0.986, "shp": 0.907, "guess": "deformable", "static": true, "coast": false}
+{"f": 804, "t": 52.3, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.9, 114.3, 68.0, 324.3], "psr": 6.97, "col": 0.452, "pat": 0.992, "shp": 0.894, "guess": "deformable", "static": true, "coast": false}
+{"f": 805, "t": 52.368, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.5, 117.2, 67.4, 321.3], "psr": 7.09, "col": 0.452, "pat": 0.993, "shp": 0.901, "guess": "deformable", "static": true, "coast": false}
+{"f": 806, "t": 52.432, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [527.9, 120.0, 66.8, 318.2], "psr": 7.22, "col": 0.449, "pat": 0.988, "shp": 0.922, "guess": "deformable", "static": false, "coast": false}
+{"f": 807, "t": 52.51, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [528.5, 122.9, 66.1, 315.2], "psr": 7.4, "col": 0.45, "pat": 0.985, "shp": 0.919, "guess": "deformable", "static": false, "coast": false}
+{"f": 808, "t": 52.564, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.2, 125.2, 65.5, 312.2], "psr": 7.44, "col": 0.45, "pat": 0.984, "shp": 0.906, "guess": "deformable", "static": true, "coast": false}
+{"f": 809, "t": 52.631, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.6, 128.2, 64.9, 309.3], "psr": 7.48, "col": 0.452, "pat": 0.979, "shp": 0.926, "guess": "deformable", "static": false, "coast": false}
+{"f": 810, "t": 52.7, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [529.9, 130.7, 64.3, 306.3], "psr": 7.48, "col": 0.45, "pat": 0.976, "shp": 0.9, "guess": "deformable", "static": true, "coast": false}
+{"f": 811, "t": 52.763, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.1, 133.8, 63.6, 303.4], "psr": 7.61, "col": 0.45, "pat": 0.978, "shp": 0.906, "guess": "deformable", "static": false, "coast": false}
+{"f": 812, "t": 52.833, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.2, 135.2, 63.0, 300.5], "psr": 7.94, "col": 0.451, "pat": 0.978, "shp": 0.916, "guess": "deformable", "static": true, "coast": false}
+{"f": 813, "t": 52.9, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.7, 137.2, 62.4, 297.7], "psr": 8.04, "col": 0.45, "pat": 0.98, "shp": 0.884, "guess": "deformable", "static": true, "coast": false}
+{"f": 814, "t": 52.963, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.9, 140.1, 61.8, 294.8], "psr": 7.96, "col": 0.447, "pat": 0.975, "shp": 0.9, "guess": "deformable", "static": true, "coast": false}
+{"f": 815, "t": 53.03, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [530.9, 143.7, 61.3, 292.0], "psr": 8.06, "col": 0.448, "pat": 0.975, "shp": 0.885, "guess": "deformable", "static": false, "coast": false}
+{"f": 816, "t": 53.096, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [531.1, 146.1, 60.7, 289.2], "psr": 8.13, "col": 0.45, "pat": 0.974, "shp": 0.899, "guess": "deformable", "static": false, "coast": false}
+{"f": 817, "t": 53.162, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [531.5, 147.7, 60.1, 286.5], "psr": 8.31, "col": 0.448, "pat": 0.976, "shp": 0.907, "guess": "deformable", "static": true, "coast": false}
+{"f": 818, "t": 53.231, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [532.6, 149.9, 59.5, 283.7], "psr": 8.15, "col": 0.449, "pat": 0.969, "shp": 0.91, "guess": "deformable", "static": true, "coast": false}
+{"f": 819, "t": 53.295, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [532.0, 153.4, 59.0, 281.0], "psr": 8.32, "col": 0.451, "pat": 0.974, "shp": 0.892, "guess": "deformable", "static": false, "coast": false}
+{"f": 820, "t": 53.363, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [531.9, 156.3, 58.4, 278.4], "psr": 8.45, "col": 0.45, "pat": 0.971, "shp": 0.89, "guess": "deformable", "static": false, "coast": false}
+{"f": 821, "t": 53.43, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [532.8, 158.1, 57.8, 275.7], "psr": 8.54, "col": 0.448, "pat": 0.965, "shp": 0.885, "guess": "deformable", "static": true, "coast": false}
+{"f": 822, "t": 53.494, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.3, 159.2, 57.3, 273.1], "psr": 8.67, "col": 0.45, "pat": 0.97, "shp": 0.891, "guess": "deformable", "static": true, "coast": false}
+{"f": 823, "t": 53.562, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.0, 161.6, 56.7, 270.5], "psr": 8.45, "col": 0.448, "pat": 0.971, "shp": 0.925, "guess": "deformable", "static": true, "coast": false}
+{"f": 824, "t": 53.627, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.5, 167.8, 56.2, 267.9], "psr": 8.53, "col": 0.447, "pat": 0.966, "shp": 0.889, "guess": "deformable", "static": false, "coast": false}
+{"f": 825, "t": 53.658, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.5, 167.8, 55.7, 265.4], "psr": 8.71, "col": 0.447, "pat": 0.964, "shp": 0.901, "guess": "deformable", "static": false, "coast": false}
+{"f": 826, "t": 53.726, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.3, 170.7, 55.1, 262.8], "psr": 8.71, "col": 0.447, "pat": 0.963, "shp": 0.906, "guess": "deformable", "static": false, "coast": false}
+{"f": 827, "t": 53.794, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.0, 166.7, 54.7, 260.9], "psr": 8.58, "col": 0.45, "pat": 0.969, "shp": 0.89, "guess": "deformable", "static": false, "coast": false}
+{"f": 828, "t": 53.862, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.0, 165.3, 54.4, 259.3], "psr": 8.76, "col": 0.448, "pat": 0.969, "shp": 0.894, "guess": "deformable", "static": false, "coast": false}
+{"f": 829, "t": 53.926, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.2, 162.8, 54.2, 258.4], "psr": 8.41, "col": 0.448, "pat": 0.972, "shp": 0.888, "guess": "deformable", "static": false, "coast": false}
+{"f": 830, "t": 53.993, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.4, 163.0, 54.1, 257.8], "psr": 8.47, "col": 0.449, "pat": 0.978, "shp": 0.911, "guess": "deformable", "static": false, "coast": false}
+{"f": 831, "t": 54.061, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.1, 163.3, 54.0, 257.4], "psr": 8.36, "col": 0.449, "pat": 0.97, "shp": 0.901, "guess": "deformable", "static": true, "coast": false}
+{"f": 832, "t": 54.126, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.7, 166.2, 53.9, 256.8], "psr": 8.55, "col": 0.448, "pat": 0.978, "shp": 0.901, "guess": "deformable", "static": false, "coast": false}
+{"f": 833, "t": 54.194, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.5, 167.3, 53.7, 256.1], "psr": 8.65, "col": 0.449, "pat": 0.976, "shp": 0.875, "guess": "deformable", "static": false, "coast": false}
+{"f": 834, "t": 54.259, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.4, 168.0, 53.5, 255.3], "psr": 8.68, "col": 0.449, "pat": 0.976, "shp": 0.902, "guess": "deformable", "static": true, "coast": false}
+{"f": 835, "t": 54.327, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.5, 168.8, 53.4, 254.4], "psr": 8.67, "col": 0.448, "pat": 0.98, "shp": 0.918, "guess": "deformable", "static": true, "coast": false}
+{"f": 836, "t": 54.395, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.5, 170.0, 53.2, 253.5], "psr": 8.67, "col": 0.446, "pat": 0.963, "shp": 0.902, "guess": "deformable", "static": true, "coast": false}
+{"f": 837, "t": 54.458, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.1, 168.7, 53.1, 252.9], "psr": 8.61, "col": 0.449, "pat": 0.965, "shp": 0.937, "guess": "deformable", "static": true, "coast": false}
+{"f": 838, "t": 54.528, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.0, 168.0, 53.0, 252.6], "psr": 8.64, "col": 0.45, "pat": 0.968, "shp": 0.934, "guess": "deformable", "static": true, "coast": false}
+{"f": 839, "t": 54.594, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.0, 168.2, 52.9, 252.4], "psr": 8.79, "col": 0.449, "pat": 0.974, "shp": 0.904, "guess": "deformable", "static": true, "coast": false}
+{"f": 840, "t": 54.658, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.1, 168.6, 52.9, 252.2], "psr": 8.86, "col": 0.446, "pat": 0.977, "shp": 0.912, "guess": "deformable", "static": true, "coast": false}
+{"f": 841, "t": 54.726, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.1, 169.0, 52.9, 252.2], "psr": 8.81, "col": 0.449, "pat": 0.972, "shp": 0.896, "guess": "deformable", "static": true, "coast": false}
+{"f": 842, "t": 54.791, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.1, 168.8, 52.9, 252.1], "psr": 8.71, "col": 0.449, "pat": 0.972, "shp": 0.916, "guess": "deformable", "static": true, "coast": false}
+{"f": 843, "t": 54.822, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.0, 169.1, 52.9, 252.1], "psr": 8.74, "col": 0.449, "pat": 0.974, "shp": 0.908, "guess": "deformable", "static": true, "coast": false}
+{"f": 844, "t": 54.89, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.1, 169.0, 52.9, 252.1], "psr": 8.73, "col": 0.448, "pat": 0.973, "shp": 0.919, "guess": "deformable", "static": true, "coast": false}
+{"f": 845, "t": 54.958, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.4, 169.1, 52.9, 252.0], "psr": 8.62, "col": 0.448, "pat": 0.98, "shp": 0.915, "guess": "deformable", "static": true, "coast": false}
+{"f": 846, "t": 55.027, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.6, 169.2, 52.9, 252.0], "psr": 8.53, "col": 0.446, "pat": 0.982, "shp": 0.892, "guess": "deformable", "static": true, "coast": false}
+{"f": 847, "t": 55.09, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.1, 169.1, 52.9, 252.0], "psr": 8.62, "col": 0.449, "pat": 0.981, "shp": 0.912, "guess": "deformable", "static": true, "coast": false}
+{"f": 848, "t": 55.158, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.2, 169.3, 52.9, 252.0], "psr": 8.66, "col": 0.45, "pat": 0.981, "shp": 0.903, "guess": "deformable", "static": true, "coast": false}
+{"f": 849, "t": 55.227, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.3, 169.1, 52.9, 252.0], "psr": 8.52, "col": 0.45, "pat": 0.982, "shp": 0.915, "guess": "deformable", "static": true, "coast": false}
+{"f": 850, "t": 55.291, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.5, 169.5, 52.9, 252.0], "psr": 8.69, "col": 0.448, "pat": 0.98, "shp": 0.946, "guess": "deformable", "static": true, "coast": false}
+{"f": 851, "t": 55.359, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.4, 169.3, 52.9, 252.0], "psr": 8.64, "col": 0.448, "pat": 0.982, "shp": 0.929, "guess": "deformable", "static": true, "coast": false}
+{"f": 852, "t": 55.423, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.5, 168.9, 52.9, 252.0], "psr": 8.7, "col": 0.448, "pat": 0.983, "shp": 0.93, "guess": "deformable", "static": true, "coast": false}
+{"f": 853, "t": 55.455, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.6, 169.4, 52.9, 252.0], "psr": 8.69, "col": 0.449, "pat": 0.986, "shp": 0.907, "guess": "deformable", "static": true, "coast": false}
+{"f": 854, "t": 55.523, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [535.1, 169.0, 52.9, 252.0], "psr": 8.58, "col": 0.447, "pat": 0.987, "shp": 0.943, "guess": "deformable", "static": true, "coast": false}
+{"f": 855, "t": 55.591, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.5, 168.9, 52.9, 252.0], "psr": 8.68, "col": 0.449, "pat": 0.983, "shp": 0.916, "guess": "deformable", "static": true, "coast": false}
+{"f": 856, "t": 55.659, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.0, 168.7, 52.9, 252.0], "psr": 8.72, "col": 0.448, "pat": 0.985, "shp": 0.922, "guess": "deformable", "static": true, "coast": false}
+{"f": 857, "t": 55.723, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.8, 168.0, 52.9, 252.0], "psr": 8.75, "col": 0.45, "pat": 0.99, "shp": 0.907, "guess": "deformable", "static": true, "coast": false}
+{"f": 858, "t": 55.792, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.0, 169.9, 52.9, 252.0], "psr": 8.84, "col": 0.446, "pat": 0.988, "shp": 0.921, "guess": "deformable", "static": true, "coast": false}
+{"f": 859, "t": 55.855, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.7, 169.5, 52.9, 252.0], "psr": 8.63, "col": 0.45, "pat": 0.991, "shp": 0.912, "guess": "deformable", "static": true, "coast": false}
+{"f": 860, "t": 55.92, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.2, 168.7, 52.9, 252.0], "psr": 8.88, "col": 0.449, "pat": 0.991, "shp": 0.95, "guess": "deformable", "static": true, "coast": false}
+{"f": 861, "t": 55.989, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.1, 167.3, 52.9, 252.0], "psr": 8.88, "col": 0.449, "pat": 0.987, "shp": 0.897, "guess": "deformable", "static": false, "coast": false}
+{"f": 862, "t": 56.052, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.4, 167.1, 52.9, 252.0], "psr": 9.05, "col": 0.45, "pat": 0.991, "shp": 0.94, "guess": "deformable", "static": true, "coast": false}
+{"f": 863, "t": 56.121, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.4, 167.4, 52.9, 252.0], "psr": 9.04, "col": 0.447, "pat": 0.991, "shp": 0.901, "guess": "deformable", "static": true, "coast": false}
+{"f": 864, "t": 56.188, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.6, 169.3, 52.9, 252.0], "psr": 9.01, "col": 0.448, "pat": 0.991, "shp": 0.897, "guess": "deformable", "static": false, "coast": false}
+{"f": 865, "t": 56.26, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.5, 169.5, 52.8, 251.7], "psr": 9.27, "col": 0.447, "pat": 0.985, "shp": 0.907, "guess": "deformable", "static": true, "coast": false}
+{"f": 866, "t": 56.32, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.1, 167.7, 52.7, 251.4], "psr": 9.13, "col": 0.449, "pat": 0.993, "shp": 0.895, "guess": "deformable", "static": false, "coast": false}
+{"f": 867, "t": 56.39, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.3, 167.6, 52.7, 251.3], "psr": 8.86, "col": 0.448, "pat": 0.995, "shp": 0.907, "guess": "deformable", "static": true, "coast": false}
+{"f": 868, "t": 56.456, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [532.5, 166.9, 52.7, 251.2], "psr": 9.02, "col": 0.45, "pat": 0.991, "shp": 0.906, "guess": "deformable", "static": true, "coast": false}
+{"f": 869, "t": 56.518, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [532.4, 167.6, 52.7, 251.2], "psr": 9.08, "col": 0.45, "pat": 0.993, "shp": 0.896, "guess": "deformable", "static": true, "coast": false}
+{"f": 870, "t": 56.586, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [532.7, 167.5, 52.7, 251.1], "psr": 9.01, "col": 0.449, "pat": 0.991, "shp": 0.907, "guess": "deformable", "static": true, "coast": false}
+{"f": 871, "t": 56.619, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [532.6, 169.2, 52.7, 251.1], "psr": 9.05, "col": 0.449, "pat": 0.99, "shp": 0.897, "guess": "deformable", "static": false, "coast": false}
+{"f": 872, "t": 56.687, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [532.4, 167.5, 52.7, 251.1], "psr": 9.09, "col": 0.451, "pat": 0.995, "shp": 0.917, "guess": "deformable", "static": true, "coast": false}
+{"f": 873, "t": 56.755, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.1, 169.0, 52.7, 251.1], "psr": 9.08, "col": 0.449, "pat": 0.992, "shp": 0.896, "guess": "deformable", "static": true, "coast": false}
+{"f": 874, "t": 56.823, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.3, 169.1, 52.6, 250.7], "psr": 9.21, "col": 0.45, "pat": 0.994, "shp": 0.887, "guess": "deformable", "static": true, "coast": false}
+{"f": 875, "t": 56.887, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.2, 170.0, 52.5, 250.5], "psr": 9.2, "col": 0.45, "pat": 0.995, "shp": 0.903, "guess": "deformable", "static": true, "coast": false}
+{"f": 876, "t": 56.955, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.8, 168.8, 52.5, 250.4], "psr": 9.38, "col": 0.449, "pat": 0.995, "shp": 0.909, "guess": "deformable", "static": true, "coast": false}
+{"f": 877, "t": 57.023, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.1, 168.8, 52.5, 250.3], "psr": 9.34, "col": 0.45, "pat": 0.991, "shp": 0.936, "guess": "deformable", "static": true, "coast": false}
+{"f": 878, "t": 57.088, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.9, 168.6, 52.5, 250.2], "psr": 9.17, "col": 0.45, "pat": 0.993, "shp": 0.922, "guess": "deformable", "static": true, "coast": false}
+{"f": 879, "t": 57.156, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.1, 170.4, 52.5, 250.2], "psr": 9.28, "col": 0.447, "pat": 0.995, "shp": 0.927, "guess": "deformable", "static": true, "coast": false}
+{"f": 880, "t": 57.218, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.9, 168.6, 52.5, 250.2], "psr": 9.26, "col": 0.447, "pat": 0.994, "shp": 0.917, "guess": "deformable", "static": true, "coast": false}
+{"f": 881, "t": 57.25, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.1, 170.2, 52.5, 250.2], "psr": 9.27, "col": 0.447, "pat": 0.994, "shp": 0.949, "guess": "deformable", "static": true, "coast": false}
+{"f": 882, "t": 57.318, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.8, 169.1, 52.5, 250.1], "psr": 9.31, "col": 0.448, "pat": 0.993, "shp": 0.926, "guess": "deformable", "static": true, "coast": false}
+{"f": 883, "t": 57.387, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.1, 169.0, 52.5, 250.1], "psr": 9.37, "col": 0.449, "pat": 0.991, "shp": 0.91, "guess": "deformable", "static": true, "coast": false}
+{"f": 884, "t": 57.454, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.4, 169.4, 52.5, 250.1], "psr": 9.14, "col": 0.448, "pat": 0.993, "shp": 0.902, "guess": "deformable", "static": true, "coast": false}
+{"f": 885, "t": 57.516, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.3, 169.3, 52.5, 250.1], "psr": 9.26, "col": 0.448, "pat": 0.994, "shp": 0.891, "guess": "deformable", "static": true, "coast": false}
+{"f": 886, "t": 57.588, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.7, 169.6, 52.5, 250.1], "psr": 9.27, "col": 0.448, "pat": 0.996, "shp": 0.931, "guess": "deformable", "static": true, "coast": false}
+{"f": 887, "t": 57.654, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.8, 171.1, 52.5, 250.1], "psr": 9.23, "col": 0.448, "pat": 0.995, "shp": 0.919, "guess": "deformable", "static": true, "coast": false}
+{"f": 888, "t": 57.719, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.4, 171.5, 52.4, 249.8], "psr": 9.56, "col": 0.449, "pat": 0.991, "shp": 0.914, "guess": "deformable", "static": true, "coast": false}
+{"f": 889, "t": 57.787, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.4, 171.6, 52.3, 249.2], "psr": 9.5, "col": 0.448, "pat": 0.992, "shp": 0.935, "guess": "deformable", "static": true, "coast": false}
+{"f": 890, "t": 57.851, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.7, 170.5, 52.2, 248.8], "psr": 9.23, "col": 0.45, "pat": 0.993, "shp": 0.944, "guess": "deformable", "static": true, "coast": false}
+{"f": 891, "t": 57.919, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.9, 171.5, 52.2, 248.6], "psr": 9.29, "col": 0.448, "pat": 0.992, "shp": 0.927, "guess": "deformable", "static": true, "coast": false}
+{"f": 892, "t": 57.987, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.1, 172.3, 52.1, 248.5], "psr": 9.29, "col": 0.448, "pat": 0.992, "shp": 0.919, "guess": "deformable", "static": true, "coast": false}
+{"f": 893, "t": 58.051, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.0, 172.4, 52.1, 248.4], "psr": 9.38, "col": 0.447, "pat": 0.994, "shp": 0.897, "guess": "deformable", "static": true, "coast": false}
+{"f": 894, "t": 58.119, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.7, 170.9, 52.1, 248.3], "psr": 9.32, "col": 0.448, "pat": 0.995, "shp": 0.942, "guess": "deformable", "static": true, "coast": false}
+{"f": 895, "t": 58.187, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.1, 171.9, 52.1, 248.3], "psr": 9.35, "col": 0.448, "pat": 0.993, "shp": 0.909, "guess": "deformable", "static": true, "coast": false}
+{"f": 896, "t": 58.25, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.1, 172.1, 52.1, 248.3], "psr": 9.37, "col": 0.446, "pat": 0.995, "shp": 0.889, "guess": "deformable", "static": true, "coast": false}
+{"f": 897, "t": 58.32, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.5, 170.9, 52.1, 248.3], "psr": 9.22, "col": 0.45, "pat": 0.993, "shp": 0.915, "guess": "deformable", "static": true, "coast": false}
+{"f": 898, "t": 58.387, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.0, 171.9, 52.1, 248.3], "psr": 9.41, "col": 0.448, "pat": 0.993, "shp": 0.949, "guess": "deformable", "static": true, "coast": false}
+{"f": 899, "t": 58.451, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.8, 170.9, 52.1, 248.3], "psr": 9.46, "col": 0.451, "pat": 0.993, "shp": 0.912, "guess": "deformable", "static": true, "coast": false}
+{"f": 900, "t": 58.519, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.9, 172.2, 52.1, 248.3], "psr": 9.45, "col": 0.446, "pat": 0.994, "shp": 0.926, "guess": "deformable", "static": true, "coast": false}
+{"f": 901, "t": 58.583, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [533.9, 172.2, 52.1, 248.3], "psr": 9.41, "col": 0.45, "pat": 0.996, "shp": 0.933, "guess": "deformable", "static": true, "coast": false}
+{"f": 902, "t": 58.65, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.1, 172.5, 52.1, 248.3], "psr": 9.56, "col": 0.447, "pat": 0.993, "shp": 0.91, "guess": "deformable", "static": true, "coast": false}
+{"f": 903, "t": 58.719, "state": "LOCKED", "label": "custom", "acp": "researching", "miss": 0, "bbox": [534.0, 172.4, 52.1, 248.3], "psr": 9.47, "col": 0.447, "pat": 0.997, "shp": 0.935, "guess": "deformable", "static": true, "coast": false}
+{"f": 904, "t": 58.782, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [534.2, 172.2, 52.1, 248.3], "psr": 9.48, "col": 0.448, "pat": 0.994, "shp": 0.934, "guess": "deformable", "static": true, "coast": false}
+{"f": 905, "t": 58.848, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [534.5, 170.4, 52.1, 248.3], "psr": 9.55, "col": 0.449, "pat": 0.994, "shp": 0.917, "guess": "deformable", "static": false, "coast": false}
+{"f": 906, "t": 58.918, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [534.4, 171.3, 52.1, 248.3], "psr": 9.47, "col": 0.45, "pat": 0.995, "shp": 0.925, "guess": "deformable", "static": true, "coast": false}
+{"f": 907, "t": 58.982, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [534.5, 172.2, 52.1, 248.3], "psr": 9.57, "col": 0.446, "pat": 0.992, "shp": 0.932, "guess": "deformable", "static": true, "coast": false}
+{"f": 908, "t": 59.05, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [534.7, 170.3, 52.1, 248.3], "psr": 9.52, "col": 0.446, "pat": 0.995, "shp": 0.943, "guess": "deformable", "static": true, "coast": false}
+{"f": 909, "t": 59.114, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [534.8, 172.0, 52.1, 248.3], "psr": 9.48, "col": 0.447, "pat": 0.995, "shp": 0.947, "guess": "deformable", "static": true, "coast": false}
+{"f": 910, "t": 59.182, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [535.0, 172.4, 52.1, 248.3], "psr": 9.58, "col": 0.448, "pat": 0.996, "shp": 0.949, "guess": "deformable", "static": true, "coast": false}
+{"f": 911, "t": 59.257, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [535.1, 172.3, 52.1, 248.3], "psr": 9.59, "col": 0.447, "pat": 0.996, "shp": 0.907, "guess": "deformable", "static": true, "coast": false}
+{"f": 912, "t": 59.312, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [534.7, 171.9, 52.1, 248.3], "psr": 9.51, "col": 0.448, "pat": 0.995, "shp": 0.914, "guess": "deformable", "static": true, "coast": false}
+{"f": 913, "t": 59.384, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [534.7, 172.0, 52.1, 248.3], "psr": 9.65, "col": 0.45, "pat": 0.996, "shp": 0.919, "guess": "deformable", "static": true, "coast": false}
+{"f": 914, "t": 59.451, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [534.9, 172.5, 52.1, 248.3], "psr": 9.56, "col": 0.45, "pat": 0.994, "shp": 0.945, "guess": "deformable", "static": true, "coast": false}
+{"f": 915, "t": 59.515, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [535.0, 172.3, 52.1, 248.3], "psr": 9.63, "col": 0.448, "pat": 0.994, "shp": 0.904, "guess": "deformable", "static": true, "coast": false}
+{"f": 916, "t": 59.583, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [534.9, 172.2, 52.1, 248.3], "psr": 9.64, "col": 0.448, "pat": 0.995, "shp": 0.943, "guess": "deformable", "static": true, "coast": false}
+{"f": 917, "t": 59.647, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [534.9, 172.0, 52.1, 248.3], "psr": 9.63, "col": 0.447, "pat": 0.996, "shp": 0.904, "guess": "deformable", "static": true, "coast": false}
+{"f": 918, "t": 59.679, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [535.0, 172.5, 52.1, 248.3], "psr": 9.67, "col": 0.447, "pat": 0.994, "shp": 0.906, "guess": "deformable", "static": true, "coast": false}
+{"f": 919, "t": 59.747, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [534.8, 170.6, 52.1, 248.3], "psr": 9.62, "col": 0.448, "pat": 0.994, "shp": 0.927, "guess": "deformable", "static": false, "coast": false}
+{"f": 920, "t": 59.815, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [534.6, 172.0, 52.1, 248.3], "psr": 9.65, "col": 0.448, "pat": 0.994, "shp": 0.926, "guess": "deformable", "static": true, "coast": false}
+{"f": 921, "t": 59.882, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [534.6, 172.4, 52.1, 248.3], "psr": 9.5, "col": 0.449, "pat": 0.992, "shp": 0.945, "guess": "deformable", "static": true, "coast": false}
+{"f": 922, "t": 59.947, "state": "LOCKED", "label": "Dark wooden dowel rod", "acp": "ready:Dark wooden dowel rod", "miss": 0, "bbox": [534.5, 170.6, 52.1, 248.3], "psr": 9.64, "col": 0.449, "pat": 0.99, "shp": 0.883, "guess": "deformable", "static": true, "coast": false}

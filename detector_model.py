@@ -9,9 +9,11 @@ from appearance_shape import (
     CHROMA_BINS,
     COLOR_BINS,
     DeformablePatchGrid,
+    RelationModel,
     ShapeGuesser,
     bayes_color_lut,
     degraded_color_bins,
+    edge_contrast_cue,
     estimate_light_and_flatten,
     foreground_mask,
     shift_l_channel,
@@ -48,6 +50,11 @@ class TrackResult:
     mover_active: bool = False
     miss: int = 0
     coasting: bool = False  # True when this frame is a prediction-only hold (no fresh detection)
+    color_composition: dict[str, float] = field(default_factory=dict)
+    abandoned_colors: list[str] = field(default_factory=list)
+    bf_score: float = 1.0
+    bf_status: str = "init"
+    rel_score: float = 1.0
 
 
 def _hann2d(sz: int) -> np.ndarray:
@@ -64,7 +71,9 @@ def _gauss2d(sz: int, sigma: float = 4.0) -> np.ndarray:
 
 _HANN = _hann2d(PATCH_SZ)
 _G_FFT = np.fft.fft2(_gauss2d(PATCH_SZ)).astype(np.complex64)
-_ORB = cv2.ORB_create(nfeatures=120, fastThreshold=12)
+_ORB = cv2.ORB_create(nfeatures=120, edgeThreshold=14, patchSize=16, fastThreshold=10)
+_ORB_VERIFY = cv2.ORB_create(nfeatures=120, scaleFactor=1.2, nlevels=4, edgeThreshold=12, patchSize=16, fastThreshold=12)
+_BF_MATCHER = cv2.BFMatcher(cv2.NORM_HAMMING)
 
 
 def _clip_box(bbox: tuple[float, float, float, float], W: int, H: int) -> tuple[int, int, int, int]:
@@ -171,10 +180,14 @@ class CustomObjectModel:
         self._lock = threading.RLock()
         self.shape_guesser = ShapeGuesser()
         self.patch_grid = DeformablePatchGrid()
+        self.relation = RelationModel()
         self.physics = PhysicsTracker(0.0, 0.0, 20.0, 20.0)
         self.bg_motion = BackgroundMotionFilter()
         self.distractors = DistractorBank(max_tracks=4)
         self.causal_mover = CausalMover()
+        self.bf_verify = True
+        self.bf_interval = 15
+        self.collect_filter_vis = False
         self.reset()
 
     def reset(self):
@@ -200,12 +213,15 @@ class CustomObjectModel:
         self.light_str = 0.0
         self.lut0 = np.full(COLOR_BINS, 0.5, dtype=np.float32)
         self.lut = self.lut0.copy()
+        self.active_lut = self.lut.copy()
         self.chroma_lut0 = np.full(CHROMA_BINS, 0.5, dtype=np.float32)
         self.chroma_lut = self.chroma_lut0.copy()
+        self.active_chroma_lut = self.chroma_lut.copy()
         self.A = np.zeros((3, PATCH_SZ, PATCH_SZ), dtype=np.complex64)
         self.B = np.zeros((PATCH_SZ, PATCH_SZ), dtype=np.float32)
         self.A0, self.B0 = self.A.copy(), self.B.copy()
         self.tpl_bgr: np.ndarray | None = None
+        self.acp_refs: list[dict] = []
         self.halves: list[tuple[tuple[float, float], np.ndarray, np.ndarray]] = []
         self.orb_kp, self.orb_des = None, None
         self.lk_pts: np.ndarray | None = None
@@ -214,20 +230,213 @@ class CustomObjectModel:
         self.last_patch = 0.0
         self.last_shape_sim = 1.0
         self.last_score = 0.0
+        self.last_bf_score = 1.0
+        self.last_bf_status = "init"
+        self.bf_mismatch_streak = 0
+        self.last_rel_score = 1.0
         self.color_sep = 0.25
         self.fg_l_med = 128.0
         self.last_patch_pts: list[tuple[int, int]] = []
         self._chroma_buf: np.ndarray | None = None
+        self._vis_bf: np.ndarray | None = None
+        self._vis_mosse: np.ndarray | None = None
+        self._vis_color: np.ndarray | None = None
+        self._vis_edge: np.ndarray | None = None
         self.shape_guesser.reset()
         self.patch_grid.reset()
+        self.relation.reset()
         self.bg_motion.reset()
         self.distractors.reset()
         self.causal_mover.reset()
 
-    def _color_prob(self, bgr: np.ndarray, l_override: np.ndarray | None = None) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    def _color_prob(self, bgr: np.ndarray, l_override: np.ndarray | None = None, use_active: bool = False) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
         d_bins, c_bins = degraded_color_bins(bgr, l_override=l_override)
-        p = 0.55 * self.lut[d_bins] + 0.45 * self.chroma_lut[c_bins]
+        lut = self.active_lut if use_active else self.lut
+        c_lut = self.active_chroma_lut if use_active else self.chroma_lut
+        p = 0.55 * lut[d_bins] + 0.45 * c_lut[c_bins]
         return p, d_bins, c_bins
+
+    @staticmethod
+    def _prep_bf_gray(bgr: np.ndarray) -> np.ndarray:
+        h, w = bgr.shape[:2]
+        m = max(1, h, w)
+        sc = min(1.8, 128.0 / m) if m < 128 else min(1.0, 160.0 / m)
+        g = cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY) if bgr.ndim == 3 else bgr
+        if abs(sc - 1.0) > 1e-3:
+            g = cv2.resize(g, (max(20, int(round(w * sc))), max(20, int(round(h * sc)))), interpolation=cv2.INTER_CUBIC if sc > 1.0 else cv2.INTER_AREA)
+        return g
+
+    def _add_acp_screenshot_locked(self, crop_bgr: np.ndarray, tag: str = "initial"):
+        if crop_bgr is None or crop_bgr.size == 0 or crop_bgr.shape[0] < 8 or crop_bgr.shape[1] < 8:
+            return
+        g = self._prep_bf_gray(crop_bgr)
+        kp, des = _ORB_VERIFY.detectAndCompute(g, None)
+        entry = {
+            "tag": tag,
+            "gray": g,
+            "n_kp": 0 if kp is None else len(kp),
+            "pts": None if not kp else np.float32([k.pt for k in kp]),
+            "des": None if des is None else des.copy(),
+        }
+        if not self.acp_refs:
+            self.acp_refs.append(entry)
+        elif tag == "initial":
+            self.acp_refs[0] = entry
+        else:
+            self.acp_refs = [self.acp_refs[0], *self.acp_refs[1:][-1:], entry]
+
+    def add_acp_screenshot(self, crop_bgr: np.ndarray, tag: str = "refresh"):
+        with self._lock:
+            self._add_acp_screenshot_locked(crop_bgr, tag=tag)
+
+    @classmethod
+    def _eval_bf_detail(cls, cur_bgr: np.ndarray, acp_refs: list[dict]) -> dict:
+        usable = [r for r in acp_refs if r.get("des") is not None and r.get("n_kp", 0) >= 8]
+        all_refs = [r for r in acp_refs if r.get("gray") is not None]
+        if cur_bgr is None or cur_bgr.shape[0] < 8 or cur_bgr.shape[1] < 8:
+            return {"ok": False, "score": 0.0, "status": "tiny_roi", "ref": all_refs[0] if all_refs else None}
+        g_c = cls._prep_bf_gray(cur_bgr)
+        kp_c, des_c = _ORB_VERIFY.detectAndCompute(g_c, None)
+        if not usable:
+            return {
+                "ok": True, "score": 1.0, "status": "low_tex_skip",
+                "ref": all_refs[0] if all_refs else None, "g_c": g_c, "kp_c": kp_c or [],
+                "good": [], "inl_mask": [], "inl_n": 0,
+            }
+        max_ref_kp = max(r["n_kp"] for r in usable)
+        if des_c is None or len(des_c) < 4:
+            ok_low = max_ref_kp < 12
+            return {
+                "ok": ok_low, "score": 0.0, "status": ("low_cur_ok" if ok_low else "no_cur_kp"),
+                "ref": usable[0], "g_c": g_c, "kp_c": kp_c or [],
+                "good": [], "inl_mask": [], "inl_n": 0,
+            }
+        best = {"ok": False, "score": 0.0, "status": "mismatch", "ref": usable[0], "g_c": g_c, "kp_c": kp_c, "good": [], "inl_mask": [], "inl_n": 0}
+        pts_c = np.float32([k.pt for k in kp_c])
+        for ref in usable:
+            matches = _BF_MATCHER.knnMatch(ref["des"], des_c, k=2)
+            good = [m[0] for m in matches if len(m) == 2 and m[0].distance < 0.72 * m[1].distance]
+            inl_n, inl_mask = 0, [0] * len(good)
+            if len(good) >= 6 and ref.get("pts") is not None:
+                src = np.float32([ref["pts"][m.queryIdx] for m in good])
+                dst = np.float32([pts_c[m.trainIdx] for m in good])
+                M, inl = cv2.estimateAffinePartial2D(src, dst, method=cv2.RANSAC, ransacReprojThreshold=4.5)
+                if M is not None and inl is not None:
+                    sc_est = float(np.hypot(M[0, 0], M[1, 0]))
+                    if 0.35 <= sc_est <= 3.5:
+                        inl_n = int(inl.sum())
+                        inl_mask = [int(v) for v in inl.ravel()]
+            denom = max(8.0, float(min(ref["n_kp"], len(kp_c), 80)))
+            sc_raw = float(len(good)) / denom
+            sc_inl = float(inl_n) / denom
+            score = (1.40 * sc_inl) if (ref["n_kp"] >= 16 and len(good) >= 6) else sc_raw
+            if score >= best["score"]:
+                best.update({"score": float(score), "ref": ref, "good": good, "inl_mask": inl_mask, "inl_n": inl_n})
+        best_sc = float(np.clip(best["score"], 0.0, 1.0))
+        ok = best_sc >= 0.14
+        best["score"] = best_sc
+        best["ok"] = ok
+        best["status"] = "ok" if ok else "mismatch"
+        return best
+
+    @classmethod
+    def _verify_bf_mats(cls, cur_bgr: np.ndarray, acp_refs: list[dict]) -> tuple[bool, float, str]:
+        res = cls._eval_bf_detail(cur_bgr, acp_refs)
+        return res["ok"], res["score"], res["status"]
+
+    @staticmethod
+    def _draw_panel_tile(img: np.ndarray, title: str, footer: str = "", tw: int = 320, th: int = 240) -> np.ndarray:
+        canvas = cv2.resize(img, (tw, th), interpolation=cv2.INTER_AREA if (img.shape[0] > th or img.shape[1] > tw) else cv2.INTER_LINEAR)
+        cv2.rectangle(canvas, (0, 0), (tw, 22), (18, 18, 18), -1)
+        cv2.putText(canvas, title[:42], (6, 16), cv2.FONT_HERSHEY_SIMPLEX, 0.45, (0, 255, 220), 1, cv2.LINE_AA)
+        if footer:
+            cv2.rectangle(canvas, (0, th - 20), (tw, th), (18, 18, 18), -1)
+            cv2.putText(canvas, footer[:46], (6, th - 6), cv2.FONT_HERSHEY_SIMPLEX, 0.40, (230, 230, 230), 1, cv2.LINE_AA)
+        return canvas
+
+    @classmethod
+    def _render_bf_panel(cls, detail: dict, status_override: str = "", tw: int = 320, th: int = 240) -> np.ndarray:
+        ref = detail.get("ref")
+        g_c = detail.get("g_c")
+        if ref is None or g_c is None:
+            blank = np.zeros((th, tw, 3), dtype=np.uint8)
+            return cls._draw_panel_tile(blank, "1. BFMatcher (ACP Ref <-> Live)", "no reference screenshot", tw, th)
+        g_r = ref["gray"]
+        kp_r = [cv2.KeyPoint(float(p[0]), float(p[1]), 16) for p in ref["pts"]] if ref.get("pts") is not None else []
+        kp_c = detail.get("kp_c") or []
+        good = detail.get("good") or []
+        inl_mask = detail.get("inl_mask") or []
+        # Fit both images to identical half-width aspect so side-by-side drawMatches aligns cleanly
+        h_box, w_box = 160, 150
+        sc_r = min(w_box / max(1, g_r.shape[1]), h_box / max(1, g_r.shape[0]))
+        sc_c = min(w_box / max(1, g_c.shape[1]), h_box / max(1, g_c.shape[0]))
+        r_rs = cv2.resize(cv2.cvtColor(g_r, cv2.COLOR_GRAY2BGR), (max(16, int(round(g_r.shape[1] * sc_r))), max(16, int(round(g_r.shape[0] * sc_r)))))
+        c_rs = cv2.resize(cv2.cvtColor(g_c, cv2.COLOR_GRAY2BGR), (max(16, int(round(g_c.shape[1] * sc_c))), max(16, int(round(g_c.shape[0] * sc_c)))))
+        out_h = max(r_rs.shape[0], c_rs.shape[0]) + 44
+        out = np.full((out_h, r_rs.shape[1] + c_rs.shape[1] + 6, 3), 24, dtype=np.uint8)
+        ox_c = r_rs.shape[1] + 6
+        out[24 : 24 + r_rs.shape[0], : r_rs.shape[1]] = r_rs
+        out[24 : 24 + c_rs.shape[0], ox_c : ox_c + c_rs.shape[1]] = c_rs
+        for kp in kp_r:
+            cv2.circle(out, (int(round(kp.pt[0] * sc_r)), 24 + int(round(kp.pt[1] * sc_r))), 2, (255, 180, 40), -1)
+        for kp in kp_c:
+            cv2.circle(out, (ox_c + int(round(kp.pt[0] * sc_c)), 24 + int(round(kp.pt[1] * sc_c))), 2, (255, 180, 40), -1)
+        for idx, m in enumerate(good[:35]):
+            if m.queryIdx >= len(kp_r) or m.trainIdx >= len(kp_c):
+                continue
+            p1 = (int(round(kp_r[m.queryIdx].pt[0] * sc_r)), 24 + int(round(kp_r[m.queryIdx].pt[1] * sc_r)))
+            p2 = (ox_c + int(round(kp_c[m.trainIdx].pt[0] * sc_c)), 24 + int(round(kp_c[m.trainIdx].pt[1] * sc_c)))
+            is_inl = idx < len(inl_mask) and inl_mask[idx] > 0
+            cv2.line(out, p1, p2, (0, 255, 0) if is_inl else (0, 140, 255), 1, cv2.LINE_AA)
+        st = status_override or detail.get("status", "ok")
+        footer = f"kp={len(kp_r)}/{len(kp_c)} good={len(good)} inl={detail.get('inl_n', 0)} sc={detail.get('score', 0.0):.2f} [{st}]"
+        return cls._draw_panel_tile(out, "1. BFMatcher (ACP Ref | Live ROI)", footer, tw, th)
+
+    def _check_bf_and_recover(
+        self, frame: np.ndarray, roi_bgr: np.ndarray, motion_small: np.ndarray | None,
+        dt: float, label: str, acp_st: str, sz_m: list[float] | None, notes: str,
+        track_healthy: bool = False,
+    ) -> tuple[bool, TrackResult | None]:
+        """Run iterative BFMatcher check; on 2 consecutive mismatches switch to verified target or drop weak/wrong locks."""
+        if not self.bf_verify or self.frame_idx % max(1, self.bf_interval) != 0:
+            return False, None
+        bf_ok, bf_sc, bf_st = self._verify_bf_mats(roi_bgr, self.acp_refs)
+        self.last_bf_score, self.last_bf_status = bf_sc, bf_st
+        if bf_ok:
+            self.bf_mismatch_streak = 0
+            return False, None
+        self.bf_mismatch_streak += 1
+        if self.bf_mismatch_streak < 2:
+            return False, None
+        H_f, W_f = frame.shape[:2]
+        ex, ey = self.physics.extrapolate(dt, frame_wh=(W_f, H_f))
+        snap = self._snapshot_locked()
+        hit = self._search_global(snap, frame, motion_small, ex, ey, None) if snap else None
+        if hit is not None and hit["bf_ok"]:
+            bb = hit["bbox"]
+            ax, ay, aw, ah = self.bbox
+            bx, by, bw, bh = bb
+            inter = max(0.0, min(ax + aw, bx + bw) - max(ax, bx)) * max(0.0, min(ay + ah, by + bh) - max(ay, by))
+            iou = inter / max(1e-6, aw * ah + bw * bh - inter)
+            if not track_healthy or (iou < 0.45 and hit["bf_score"] >= bf_sc + 0.10):
+                self.bbox = list(bb)
+                self.miss = 0
+                self.bf_mismatch_streak = 0
+                self.lk_pts = None
+                self.physics.reset(bx + bw * 0.5, by + bh * 0.5, bw, bh)
+                self.last_psr, self.last_color, self.last_patch, self.last_score = hit["psr"], hit["color"], hit["patch"], hit["score"]
+                self.last_bf_score, self.last_bf_status = hit["bf_score"], "recovered_bf"
+                self.last_rel_score = hit.get("rel_score", 1.0)
+                return True, self._result(label, acp_st, sz_m, notes)
+        if track_healthy:
+            # Tilted/blurred object still matches MOSSE + PatchGrid + Bayes LUT strongly and no better alternative exists
+            self.bf_mismatch_streak = 1
+            self.last_bf_status = "tilt_hold"
+            return False, None
+        self.last_bf_status = "mismatch_redetect"
+        self.miss = 9
+        self.physics.damp_missed()
+        return True, None
 
     def _patch_features(self, bgr_patch: np.ndarray) -> np.ndarray:
         if bgr_patch.shape[0] != PATCH_SZ or bgr_patch.shape[1] != PATCH_SZ:
@@ -255,16 +464,19 @@ class CustomObjectModel:
         self.bbox = [float(tx), float(ty), float(tw), float(th)]
         self.wh0 = (float(tw), float(th))
         self.label = label
-        if self.shape_guesser.guess == "deformable":
+        if self.shape_guesser.metrics.get("is_deformable", False):
             self.rigidity = "deformable"
             self.shape_weight, self.texture_weight = 0.15, 0.50
 
         roi_bgr = frame[ty : ty + th, tx : tx + tw]
         self.tpl_bgr = roi_bgr.copy()
+        self._add_acp_screenshot_locked(roi_bgr, "initial")
         self.halves = _make_sub_halves(roi_bgr)
         roi_l = cv2.cvtColor(roi_bgr, cv2.COLOR_BGR2LAB)[..., 0]
         self.fg_l_med = float(np.median(roi_l[fg_roi])) if (fg_roi.shape == (th, tw) and fg_roi.any()) else float(np.median(roi_l))
         self.light_dir, self.light_str, l_flat_roi = estimate_light_and_flatten(roi_bgr, fg_roi if fg_roi.shape == (th, tw) else None)
+        self.relation.learn_object(roi_bgr, fg_roi if fg_roi.shape == (th, tw) else None, l_override=l_flat_roi)
+        self.relation.analyze_room(frame, exclude_bbox=(tx, ty, tw, th))
 
         d_bins, c_bins = degraded_color_bins(frame)
         d_roi, _ = degraded_color_bins(roi_bgr, l_override=l_flat_roi)
@@ -290,8 +502,10 @@ class CustomObjectModel:
 
         self.lut0 = bayes_color_lut(dfg, dbg, COLOR_BINS)
         self.lut = self.lut0.copy()
+        self.active_lut = self.lut0.copy()
         self.chroma_lut0 = bayes_color_lut(cfg, cbg, CHROMA_BINS)
         self.chroma_lut = self.chroma_lut0.copy()
+        self.active_chroma_lut = self.chroma_lut0.copy()
 
         fg_prob_m = float((0.55 * self.lut0[dfg] + 0.45 * self.chroma_lut0[cfg]).mean()) if dfg.size else 0.5
         bg_prob_m = float((0.55 * self.lut0[dbg] + 0.45 * self.chroma_lut0[cbg]).mean()) if dbg.size else 0.5
@@ -326,6 +540,7 @@ class CustomObjectModel:
             "light_dir": [round(v, 2) for v in self.light_dir],
             "light_str": round(self.light_str, 2),
             "color_sep": round(self.color_sep, 3),
+            "composition": self.relation.obj_rel.get("composition", {}),
             "patches": len(self.patch_grid.patches),
             "orb_kps": 0 if self.orb_des is None else int(len(self.orb_des)),
             **{k: round(v, 3) for k, v in self.shape_guesser.metrics.items()},
@@ -390,7 +605,7 @@ class CustomObjectModel:
         return R, _mosse_psr(R, int(py), int(px)), (int(py), int(px))
 
     def _eval_mosse(self, bgr_p: np.ndarray, use_anchor: bool = False) -> tuple[np.ndarray, float, tuple[int, int]]:
-        return self._eval_mosse_mats(bgr_p, self.lut, self.chroma_lut, self.A, self.B, self.A0, self.B0, self.lam, use_anchor)
+        return self._eval_mosse_mats(bgr_p, self.active_lut, self.active_chroma_lut, self.A, self.B, self.A0, self.B0, self.lam, use_anchor)
 
     def _lk_delta(self, prev_gray: np.ndarray | None, gray: np.ndarray) -> tuple[float, float]:
         if prev_gray is None or self.lk_pts is None or len(self.lk_pts) < 6:
@@ -504,8 +719,13 @@ class CustomObjectModel:
         H_f, W_f = frame.shape[:2]
         x, y, w, h = self.bbox
 
-        # 1. Background motion compensation + Kalman physics prediction + LK cue
+        # 1. Background motion + room relation update + chess lookahead along velocity + Kalman physics + LK cue
         motion_small = self.bg_motion.compute_motion_mask(gray, (x, y, w, h))
+        if self.frame_idx % 5 == 1 or self.relation.room_state.get("cid_small") is None:
+            self.relation.analyze_room(frame, exclude_bbox=(x, y, w, h))
+        look = self.relation.predict_chess_lookahead(self.lut, self.chroma_lut, (x, y, w, h), self.physics.velocity(), (W_f, H_f))
+        self.active_lut, self.active_chroma_lut = look["lut"], look["chroma_lut"]
+
         pred_cx, pred_cy, pred_w, pred_h = self.physics.predict(dt)
         lk_dx, lk_dy = self._lk_delta(prev_gray, gray)
         if self.physics.speed < 25.0 and (lk_dx != 0.0 or lk_dy != 0.0):
@@ -551,9 +771,9 @@ class CustomObjectModel:
         m_cx = best_pc[0] + (px + sub_x - half) * (best_pw / PATCH_SZ)
         m_cy = best_pc[1] + (py + sub_y - half) * (best_ph / PATCH_SZ)
 
-        # Unoccluded sub-half rescue ONLY when center MOSSE PSR dips (e.g. hand gripping middle)
+        # Unoccluded sub-half rescue ONLY when center MOSSE PSR dips (or monochrome camouflaged ahead)
         grip_hit = None
-        if best_psr < 5.0:
+        if best_psr < (5.6 if look["camouflaged"] else 5.0):
             grip_hit = self._check_halves_grip(frame, pred_cx, pred_cy, pred_w, pred_h)
 
         # Subject-only position fusion (CausalMover NEVER overrides locked position)
@@ -601,6 +821,10 @@ class CustomObjectModel:
         jump = float(np.hypot(new_cx - pred_cx, new_cy - pred_cy))
         gate = max(0.55 * max(nw, nh), 2.5 * self.physics.speed * dt + 12.0)
         if jump > gate and best_psr < 7.0 and grip_hit is None:
+            px1, py1, piw, pih = _clip_box((pred_cx - nw * 0.5, pred_cy - nh * 0.5, nw, nh), W_f, H_f)
+            acted, rec_res = self._check_bf_and_recover(frame, frame[py1 : py1 + pih, px1 : px1 + piw], motion_small, dt, label, acp_st, sz_m, notes)
+            if acted:
+                return rec_res
             self.miss += 1
             self.last_psr, self.last_color, self.last_patch = best_psr, float(self.last_color), patch_sc
             self.physics.damp_missed()
@@ -624,21 +848,32 @@ class CustomObjectModel:
 
         nx, ny, nw, nh = clamp_bbox(new_cx - nw * 0.5, new_cy - nh * 0.5, nw, nh, W_f, H_f)
 
-        # 3. Foreground silhouette (illumination shift compensation + reflective metal via foreground_mask) + shape update
+        # 3. Foreground silhouette (illumination + chess-lookahead color shift) + subset relation + shape update
         ix1, iy1, iw, ih = _clip_box((nx, ny, nw, nh), W_f, H_f)
         roi_bgr = frame[iy1 : iy1 + ih, ix1 : ix1 + iw]
         cur_l_med = float(np.median(cv2.cvtColor(roi_bgr, cv2.COLOR_BGR2LAB)[..., 0]))
         delta_l = self.fg_l_med - cur_l_med
         l_ov = shift_l_channel(roi_bgr, delta_l) if abs(delta_l) >= 10.0 else None
-        p_roi, _, _ = self._color_prob(roi_bgr, l_override=l_ov)
+        p_roi, _, _ = self._color_prob(roi_bgr, l_override=l_ov, use_active=True)
         fg_mask_roi = foreground_mask(roi_bgr, p_roi, self.color_sep)
         fg_prob = float(p_roi.mean())
+        rel_sc = self.relation.score_subset_relation(roi_bgr, look["surviving"], fg_mask_roi)
         confident_view = (best_psr >= 5.0) or (best_psr >= 4.2 and patch_sc >= 0.72)
         shape_sim, _ = self.shape_guesser.update_from_mask(
             fg_mask_roi, nw, nh,
             slope=1.5 if confident_view else 2.0,
             admit_thresh=0.50 if confident_view else 0.60,
         )
+
+        # Iterative BFMatcher check against frozen ACP search screenshot(s) (2-strike rule)
+        track_healthy = ((best_psr >= 5.5) and (patch_sc >= 0.65) and (fg_prob >= 0.30)) or (
+            (best_psr >= 4.8) and (patch_sc >= 0.85) and (fg_prob >= 0.28)
+        )
+        acted, rec_res = self._check_bf_and_recover(
+            frame, roi_bgr, motion_small, dt, label, acp_st, sz_m, notes, track_healthy=track_healthy
+        )
+        if acted:
+            return rec_res
 
         if self.frame_idx % 5 == 0 and int(fg_mask_roi.sum()) >= 25:
             self.light_dir, self.light_str, _ = estimate_light_and_flatten(roi_bgr, fg_mask_roi)
@@ -657,7 +892,7 @@ class CustomObjectModel:
         conf = float(np.clip(
             (1.0 - cw_weight - tex_weight * 0.5) * min(1.0, max(best_psr / 10.0, grip_score))
             + (tex_weight * 0.5) * patch_sc
-            + cw_weight * fg_prob
+            + cw_weight * (max(fg_prob, rel_sc) if look["abandoned"] else fg_prob)
             + shp_weight * 0.2 * shape_sim,
             0.0, 1.0,
         ))
@@ -669,10 +904,13 @@ class CustomObjectModel:
                 (best_psr >= 4.2 and fg_prob >= 0.42)
                 or (patch_sc >= 0.60 and fg_prob >= 0.40)
                 or (fg_prob >= 0.58 and shape_sim >= 0.45)
+                or (bool(look["abandoned"]) and best_psr >= 3.2 and rel_sc >= 0.58 and patch_sc >= 0.50)
             )
         else:
             good_lock = (
                 (best_psr >= 4.2 and fg_prob >= 0.38)  # PSR alone let t1 park on bare table (col 0.32)
+                or (bool(look["abandoned"]) and best_psr >= 3.0 and rel_sc >= 0.58 and patch_sc >= 0.45)
+                or (bool(look["camouflaged"]) and best_psr >= 3.4 and patch_sc >= 0.65)
                 or (grip_score >= 0.56 and best_psr >= 2.2)
                 or (best_psr >= 3.2 and patch_sc >= 0.80 and fg_prob >= 0.35)
                 or (best_psr >= 2.6 and patch_sc >= 0.75 and fg_prob >= 0.60)
@@ -680,6 +918,29 @@ class CustomObjectModel:
 
         self.last_psr, self.last_color, self.last_patch = best_psr, fg_prob, patch_sc
         self.last_shape_sim, self.last_score, self.last_patch_pts = shape_sim, conf, patch_pts
+        self.last_rel_score = rel_sc
+
+        # Update 4-panel Filter Inspector visuals only when GUI inspector is active
+        if self.collect_filter_vis:
+            if (self.frame_idx % min(3, max(1, self.bf_interval)) == 0) or self._vis_bf is None:
+                self._vis_bf = self._render_bf_panel(self._eval_bf_detail(roi_bgr, self.acp_refs), status_override=self.last_bf_status)
+            p_u8 = np.clip(p_roi * 255.0, 0, 255).astype(np.uint8)
+            c_heat = cv2.applyColorMap(p_u8, cv2.COLORMAP_JET)
+            ab_s = f" NO[{','.join(look['abandoned'])}]" if look["abandoned"] else ""
+            comp_s = " ".join(f"{k}:{int(round(v * 100))}%" for k, v in list(self.relation.obj_rel.get("composition", {}).items())[:3])
+            self._vis_color = self._draw_panel_tile(c_heat, f"2. Color Prob + Chess{ab_s}", f"fg={fg_prob:.2f} rel={rel_sc:.2f} | {comp_s}")
+            e_u8 = np.clip(edge_contrast_cue(roi_bgr) * 255.0, 0, 255).astype(np.uint8)
+            e_bgr = cv2.applyColorMap(e_u8, cv2.COLORMAP_OCEAN)
+            if self.shape_guesser.last_cnt is not None and len(self.shape_guesser.last_cnt) >= 3:
+                cv2.polylines(e_bgr, [self.shape_guesser.last_cnt], True, (0, 255, 0), 2)
+            def_tag = "soft" if self.shape_guesser.metrics.get("is_deformable") else "solid"
+            self._vis_edge = self._draw_panel_tile(e_bgr, "3. Edges + Silhouette", f"shp={self.shape_guesser.guess}({def_tag}) sim={shape_sim:.2f}")
+            r_min, r_max = float(best_r.min()), float(best_r.max())
+            r_u8 = np.clip((best_r - r_min) / max(1e-6, r_max - r_min) * 255.0, 0, 255).astype(np.uint8)
+            m_heat = cv2.resize(cv2.applyColorMap(r_u8, cv2.COLORMAP_INFERNO), (320, 240), interpolation=cv2.INTER_NEAREST)
+            pk_x, pk_y = int(round((px + 0.5) * 320.0 / PATCH_SZ)), int(round((py + 0.5) * 240.0 / PATCH_SZ))
+            cv2.drawMarker(m_heat, (pk_x, pk_y), (0, 255, 0), cv2.MARKER_CROSS, 18, 2)
+            self._vis_mosse = self._draw_panel_tile(m_heat, "4. MOSSE Peak + PatchGrid", f"psr={best_psr:.1f} pat={patch_sc:.2f} grip={grip_score:.2f} sc={self.scale_s:.2f}")
 
         if not good_lock:
             self.miss += 1
@@ -702,7 +963,7 @@ class CustomObjectModel:
                 self.B = (1.0 - lr_rate) * self.B + lr_rate * np.sum((F_u * np.conj(F_u)).real, axis=0)
             if patch_sc >= 0.65:
                 self.patch_grid.adapt(gray, chroma_full, nx + nw * 0.5, ny + nh * 0.5, nw, nh, self.wh0, lr=lr_rate * 0.6)
-            if best_psr >= 5.5 and fg_prob >= 0.50 and int(fg_mask_roi.sum()) >= 30:
+            if best_psr >= 5.5 and fg_prob >= 0.50 and int(fg_mask_roi.sum()) >= 30 and not look["abandoned"] and not look["camouflaged"]:
                 bx1, by1 = max(0, int(round(nx - 0.35 * nw))), max(0, int(round(ny - 0.35 * nh)))
                 bx2, by2 = min(W_f, int(round(nx + 1.35 * nw))), min(H_f, int(round(ny + 1.35 * nh)))
                 if bx2 > bx1 and by2 > by1:
@@ -724,6 +985,25 @@ class CustomObjectModel:
             self.lk_pts = None if pts is None else pts.astype(np.float32) + np.array([[[ix1, iy1]]], np.float32)
 
         return self._result(label, acp_st, sz_m, notes)
+
+    def render_filter_panel(self, state: str = "LOCKED", w: int = 640, h: int = 480) -> np.ndarray:
+        """Composes the 2x2 live Filter Inspector feed: [BFMatcher | Color+Chess] / [Edges+Shape | MOSSE]."""
+        with self._lock:
+            tw, th = max(160, w // 2), max(120, h // 2)
+            if not self.active:
+                blank = np.zeros((h, w, 3), dtype=np.uint8)
+                cv2.putText(blank, "IDLE: Drag ROI on camera window to inspect filters", (36, h // 2), cv2.FONT_HERSHEY_SIMPLEX, 0.58, (220, 220, 220), 1, cv2.LINE_AA)
+                return blank
+            empty = np.zeros((th, tw, 3), dtype=np.uint8)
+            p1 = cv2.resize(self._vis_bf, (tw, th)) if self._vis_bf is not None else self._draw_panel_tile(empty, "1. BFMatcher", state, tw, th)
+            p2 = cv2.resize(self._vis_color, (tw, th)) if self._vis_color is not None else self._draw_panel_tile(empty, "2. Color + Chess", state, tw, th)
+            p3 = cv2.resize(self._vis_edge, (tw, th)) if self._vis_edge is not None else self._draw_panel_tile(empty, "3. Edges + Shape", state, tw, th)
+            p4 = cv2.resize(self._vis_mosse, (tw, th)) if self._vis_mosse is not None else self._draw_panel_tile(empty, "4. MOSSE Peak", state, tw, th)
+            grid = np.vstack([np.hstack([p1, p2]), np.hstack([p3, p4])])
+            if state == "SEARCHING":
+                cv2.rectangle(grid, (w // 2 - 75, h // 2 - 14), (w // 2 + 75, h // 2 + 14), (0, 120, 255), -1)
+                cv2.putText(grid, "SEARCHING...", (w // 2 - 58, h // 2 + 5), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (255, 255, 255), 2, cv2.LINE_AA)
+            return grid
 
     def _result(self, label: str, acp_st: str, sz_m: list[float] | None, notes: str) -> TrackResult:
         x, y, w, h = self.bbox
@@ -752,6 +1032,11 @@ class CustomObjectModel:
             mover_active=self.causal_mover.active,
             miss=int(self.miss),
             coasting=self.miss > 0,
+            color_composition=dict(self.relation.obj_rel.get("composition", {})),
+            abandoned_colors=list(self.relation.abandoned_colors),
+            bf_score=float(self.last_bf_score),
+            bf_status=str(self.last_bf_status),
+            rel_score=float(self.last_rel_score),
         )
 
     def _snapshot_locked(self) -> dict | None:
@@ -762,11 +1047,15 @@ class CustomObjectModel:
             mover_hint = (self.causal_mover.cx + self.causal_mover.offset[0], self.causal_mover.cy + self.causal_mover.offset[1])
         return {
             "wh0": self.wh0, "bbox": tuple(self.bbox), "rigidity": self.rigidity,
-            "lut": self.lut.copy(), "chroma_lut": self.chroma_lut.copy(),
+            "lut": self.active_lut.copy(), "chroma_lut": self.active_chroma_lut.copy(),
             "A0": self.A0.copy(), "B0": self.B0.copy(), "lam": self.lam,
             "tpl_bgr": None if self.tpl_bgr is None else self.tpl_bgr.copy(),
             "orb_pts": None if not self.orb_kp else np.float32([k.pt for k in self.orb_kp]),
             "orb_des": None if self.orb_des is None else self.orb_des.copy(),
+            "acp_refs": [dict(r) for r in self.acp_refs],
+            "obj_rel": dict(self.relation.obj_rel),
+            "surviving_colors": list(self.relation.surviving_colors),
+            "abandoned_colors": list(self.relation.abandoned_colors),
             "shape_bank": [b.copy() for b in self.shape_guesser.bank],
             "patches": [dict(p) for p in self.patch_grid.patches],
             "is_stationary": self.physics.is_stationary, "mover_hint": mover_hint, "frame_idx": self.frame_idx,
@@ -831,6 +1120,11 @@ class CustomObjectModel:
         sg.bank = snap["shape_bank"]
         pg = DeformablePatchGrid()
         pg.patches = snap["patches"]
+        rm = RelationModel()
+        rm.obj_rel = snap.get("obj_rel", {"composition": {}, "centers": {}, "edges": {}})
+        surviving = snap.get("surviving_colors") or list(rm.obj_rel.get("composition", {}).keys())
+        abandoned = snap.get("abandoned_colors") or []
+        acp_refs = snap.get("acp_refs") or []
 
         # 0. Inferred CausalMover search hint (if active)
         if mover_hint is not None:
@@ -910,6 +1204,7 @@ class CustomObjectModel:
             tpl_ge = _gray_edge(t_v)
 
         best_val, best_box, best_psr, best_col, best_pat = -1.0, None, 0.0, 0.0, 0.0
+        best_bf_ok, best_bf_sc, best_rel = True, 1.0, 1.0
         for cand_idx, (bx, by, bw, bh) in enumerate(cands):
             is_orb = cand_idx in orb_cands
             ix, iy, iw, ih = _clip_box((bx, by, bw, bh), W, H)
@@ -925,13 +1220,16 @@ class CustomObjectModel:
             if rx2 > rx1 and ry2 > ry1:
                 _, chroma_buf[ry1:ry2, rx1:rx2] = degraded_color_bins(frame[ry1:ry2, rx1:rx2])
             _, _, pat_s, _ = pg.track(gray_full, chroma_buf, cx, cy, iw, ih, wh0)
-            rd, rc = degraded_color_bins(frame[iy : iy + ih, ix : ix + iw])
+            cand_bgr = frame[iy : iy + ih, ix : ix + iw]
+            rd, rc = degraded_color_bins(cand_bgr)
             fg_c = float((0.55 * lut[rd] + 0.45 * chroma_lut[rc]).mean())
+            rel_s = rm.score_subset_relation(cand_bgr, surviving) if rm.obj_rel.get("composition") else 0.5
+            bf_ok, bf_s, _ = self._verify_bf_mats(cand_bgr, acp_refs)
 
             tpl_s = 0.0
             if tpl_ge is not None:
                 tg, te = tpl_ge
-                cand_rs = cv2.resize(frame[iy : iy + ih, ix : ix + iw], (tg.shape[1], tg.shape[0]))
+                cand_rs = cv2.resize(cand_bgr, (tg.shape[1], tg.shape[0]))
                 cg, ce = _gray_edge(cand_rs)
                 sg_v = float(cv2.matchTemplate(cg, tg, cv2.TM_CCOEFF_NORMED)[0, 0]) if cg.std() > 1.0 and tg.std() > 1.0 else 0.0
                 se_v = float(cv2.matchTemplate(ce, te, cv2.TM_CCOEFF_NORMED)[0, 0]) if ce.std() > 1.0 and te.std() > 1.0 else sg_v
@@ -947,17 +1245,27 @@ class CustomObjectModel:
                 mx1, my1 = max(0, int(ix * mw / W)), max(0, int(iy * mh / H))
                 mx2, my2 = min(mw, max(mx1 + 1, int((ix + iw) * mw / W))), min(mh, max(my1 + 1, int((iy + ih) * mh / H)))
                 mot_b = 1.0 if float(motion_small[my1:my2, mx1:mx2].mean()) / 255.0 > 0.10 else -0.5
-            val = 0.35 * min(1.0, psr / 9.0) + 0.22 * tpl_s + 0.18 * pat_s + 0.13 * fg_c + 0.08 * phys_b + 0.08 * mot_b - d_pen
+            val = (
+                0.28 * min(1.0, psr / 9.0) + 0.20 * tpl_s + 0.16 * pat_s
+                + 0.14 * rel_s + 0.10 * (bf_s if bf_ok else 0.0)
+                + 0.08 * fg_c + 0.06 * phys_b + 0.06 * mot_b - d_pen
+            )
+            rel_pass = bool(abandoned) and psr >= 3.2 and rel_s >= 0.62 and (tpl_s >= 0.24 or pat_s >= 0.55)
             if rigidity == "deformable":
-                ok = (psr >= 4.0 and fg_c >= 0.45) or (pat_s >= 0.62 and fg_c >= 0.50) or (tpl_s >= 0.55 and fg_c >= 0.42)
+                ok = (psr >= 4.0 and fg_c >= 0.45) or (pat_s >= 0.62 and fg_c >= 0.50) or (tpl_s >= 0.55 and fg_c >= 0.42) or rel_pass
             else:
-                ok = (psr >= 4.2 and (tpl_s >= 0.28 or fg_c >= 0.58 or is_orb or tpl_ge is None)) or (psr >= 4.8 and tpl_s >= 0.42)
+                ok = (psr >= 4.2 and (tpl_s >= 0.28 or fg_c >= 0.58 or is_orb or tpl_ge is None)) or (psr >= 4.8 and tpl_s >= 0.42) or rel_pass
             if ok and val > best_val:
                 best_val, best_box, best_psr, best_col, best_pat = val, clamp_bbox(float(ix), float(iy), float(iw), float(ih), W, H), psr, fg_c, pat_s
+                best_bf_ok, best_bf_sc, best_rel = bf_ok, bf_s, rel_s
 
         if best_box is None:
             return None
-        return {"bbox": best_box, "score": best_val, "psr": best_psr, "color": best_col, "patch": best_pat, "frame_idx": snap["frame_idx"]}
+        return {
+            "bbox": best_box, "score": best_val, "psr": best_psr, "color": best_col,
+            "patch": best_pat, "bf_ok": best_bf_ok, "bf_score": best_bf_sc,
+            "rel_score": best_rel, "frame_idx": snap["frame_idx"],
+        }
 
     def global_redetect_from_snapshot(self, snap: dict, frame: np.ndarray, dt: float = 0.033) -> dict | None:
         if not snap:
@@ -979,14 +1287,25 @@ class CustomObjectModel:
             # A coasting lock may be rescued, but only by a candidate that is itself strong;
             # otherwise a weak background hit silently hijacks a healthy track.
             rescued = self.miss > 0 and cand["psr"] >= 4.2 and cand["score"] >= self.last_score - 0.10
-            accept = rescued or (iou < 0.35 and cand["psr"] >= 5.0 and cand["score"] > self.last_score + score_margin)
+            bf_drift_fix = self.bf_mismatch_streak >= 2 and cand.get("bf_ok", True)
+            strong_switch = (
+                iou < 0.35
+                and cand["psr"] >= 5.0
+                and cand["score"] > self.last_score + score_margin
+                and (cand.get("bf_ok", True) or cand.get("rel_score", 0.5) >= 0.55)
+            )
+            accept = rescued or bf_drift_fix or strong_switch
             if not accept:
                 return False
             self.bbox = list(cb)
             self.miss = 0
+            self.bf_mismatch_streak = 0
             self.lk_pts = None
             self.physics.reset(bx + bw * 0.5, by + bh * 0.5, bw, bh)
             self.last_psr, self.last_color, self.last_patch, self.last_score = cand["psr"], cand["color"], cand["patch"], cand["score"]
+            self.last_bf_score = float(cand.get("bf_score", 1.0))
+            self.last_bf_status = "9s_switch" if not rescued else "rescued"
+            self.last_rel_score = float(cand.get("rel_score", 1.0))
             return True
 
     def redetect(self, frame: np.ndarray, dt: float = 0.033) -> TrackResult | None:
@@ -1007,14 +1326,24 @@ class CustomObjectModel:
                 snap, frame, motion_small, ex, ey, mover_hint,
                 distractor_fn=lambda cx, cy: self.distractors.match_penalty(cx, cy, self.physics.is_stationary, self.physics.dwell_s),
             )
+            if self.collect_filter_vis:
+                d_s, c_s = degraded_color_bins(cv2.resize(frame, (320, 240)))
+                p_glob = 0.55 * self.active_lut[d_s] + 0.45 * self.active_chroma_lut[c_s]
+                self._vis_color = self._draw_panel_tile(cv2.applyColorMap(np.clip(p_glob * 255.0, 0, 255).astype(np.uint8), cv2.COLORMAP_JET), "2. Global Search Prob", "searching full frame")
+                e_glob = np.clip(edge_contrast_cue(cv2.resize(frame, (320, 240))) * 255.0, 0, 255).astype(np.uint8)
+                self._vis_edge = self._draw_panel_tile(cv2.applyColorMap(e_glob, cv2.COLORMAP_OCEAN), "3. Global Edge Cue", "scanning edges")
             if hit is None:
                 return None
             best_box = hit["bbox"]
             self.bbox = list(best_box)
             self.miss = 0
+            self.bf_mismatch_streak = 0
             self.lk_pts = None
             self.physics.correct(best_box[0] + best_box[2] * 0.5, best_box[1] + best_box[3] * 0.5, best_box[2], best_box[3], dt)
             self.last_psr, self.last_color, self.last_patch, self.last_score = hit["psr"], hit["color"], hit["patch"], hit["score"]
+            self.last_bf_score = float(hit.get("bf_score", 1.0))
+            self.last_bf_status = "redetect_ok"
+            self.last_rel_score = float(hit.get("rel_score", 1.0))
             return self._result(self.label, self.acp_status, self.approx_size_m, self.notes)
 
     def save_profile(self, directory: str) -> str:
@@ -1065,10 +1394,14 @@ class CustomObjectModel:
         self.acp_status = f"loaded:{self.label}"
         self.A, self.B, self.A0, self.B0 = npz["A"], npz["B"], npz["A0"], npz["B0"]
         self.lut, self.lut0 = npz["lut"], npz["lut0"]
+        self.active_lut = self.lut.copy()
         self.chroma_lut, self.chroma_lut0 = npz["chroma_lut"], npz["chroma_lut0"]
+        self.active_chroma_lut = self.chroma_lut.copy()
         if "tpl_bgr" in npz and npz["tpl_bgr"].size > 0:
             self.tpl_bgr = npz["tpl_bgr"]
             self.halves = _make_sub_halves(self.tpl_bgr)
+            self._add_acp_screenshot_locked(self.tpl_bgr, "initial")
+            self.relation.learn_object(self.tpl_bgr)
         self.shape_guesser.bank = [b for b in npz["bank"]]
         for row, lbp, ch in zip(npz["p_arr"], npz["p_lbp"], npz["p_chr"]):
             self.patch_grid.patches.append({"rel_dx": float(row[0]), "rel_dy": float(row[1]), "pw": int(row[2]), "ph": int(row[3]), "lbp": lbp, "chroma": ch})

@@ -4,6 +4,8 @@ import numpy as np
 CHROMA_BINS = 25  # 0 = achromatic; 1..24 = 12 hue angles x 2 chroma levels
 COLOR_BINS = 77   # 3 coarse lightness zones x 25 chroma bins + 2 achromatic extremes (jet-black, bright-white)
 LBP_BINS = 10     # rotation-invariant uniform LBP
+PRIMITIVE_SHAPES = ("rectangle", "sphere", "triangle")
+CANONICAL_COLORS = ("red", "orange", "yellow", "green", "cyan", "blue", "purple", "black", "gray", "white")
 
 
 def _build_ab_polar_lut() -> np.ndarray:
@@ -18,6 +20,24 @@ def _build_ab_polar_lut() -> np.ndarray:
     return lut.astype(np.uint8)
 
 
+def _build_ab_canon_lut() -> np.ndarray:
+    """Map LAB (A, B) to chromatic bucket 0..6 (red, orange, yellow, green, cyan, blue, purple) or 255 (achromatic)."""
+    a = np.arange(256, dtype=np.float32) - 128.0
+    b = np.arange(256, dtype=np.float32) - 128.0
+    bb, aa = np.meshgrid(b, a)
+    chroma = np.hypot(aa, bb)
+    ang = (np.degrees(np.arctan2(bb, aa)) + 360.0) % 360.0
+    hue_id = np.where(
+        (ang >= 15.0) & (ang < 50.0), 0,          # red
+        np.where(ang < 82.0, 1,                   # orange
+        np.where(ang < 118.0, 2,                  # yellow
+        np.where(ang < 175.0, 3,                  # green
+        np.where(ang < 255.0, 4,                  # cyan
+        np.where(ang < 312.0, 5, 6)))))           # blue / purple
+    )
+    return np.where(chroma < 22.0, 255, hue_id).astype(np.uint8)
+
+
 def _build_ri_lbp_lut() -> np.ndarray:
     lut = np.full(256, 9, dtype=np.uint8)
     for i in range(256):
@@ -28,12 +48,44 @@ def _build_ri_lbp_lut() -> np.ndarray:
 
 
 _AB_LUT = _build_ab_polar_lut()
+_AB_CANON = _build_ab_canon_lut()
+_AB_CHROMA = np.hypot(np.arange(256, dtype=np.float32)[:, None] - 128.0, np.arange(256, dtype=np.float32)[None, :] - 128.0).astype(np.float32)
 _LBP_LUT = _build_ri_lbp_lut()
 _L_LUT = np.where(np.arange(256) < 65, 0, np.where(np.arange(256) >= 215, 2, 1)).astype(np.uint8)
 _ROT_MATS = [
     np.array([[np.cos(t), -np.sin(t)], [np.sin(t), np.cos(t)]], dtype=np.float32)
     for t in np.linspace(0, 2 * np.pi, 12, endpoint=False)
 ]
+
+
+def _build_canon_bin_masks() -> tuple[np.ndarray, np.ndarray]:
+    """Boolean masks [10, COLOR_BINS] and [10, CHROMA_BINS] linking canonical colors to Bayes LUT bins."""
+    col_m = np.zeros((len(CANONICAL_COLORS), COLOR_BINS), dtype=bool)
+    chr_m = np.zeros((len(CANONICAL_COLORS), CHROMA_BINS), dtype=bool)
+    for c_id in range(7):
+        bins25 = np.unique(_AB_LUT[_AB_CANON == c_id])
+        chr_m[c_id, bins25] = True
+        for l_zone in range(3):
+            col_m[c_id, l_zone * CHROMA_BINS + bins25] = True
+    col_m[7, [0, 75]] = True      # black
+    col_m[8, [25]] = True         # gray
+    col_m[9, [50, 76]] = True     # white
+    chr_m[7:, 0] = True
+    return col_m, chr_m
+
+
+_CANON_COLOR_MASK, _CANON_CHROMA_MASK = _build_canon_bin_masks()
+
+
+def canonical_color_map(bgr: np.ndarray, l_override: np.ndarray | None = None) -> np.ndarray:
+    """Returns uint8 canonical color index (0..9 matching CANONICAL_COLORS) for every pixel."""
+    lab = cv2.cvtColor(bgr, cv2.COLOR_BGR2LAB)
+    L = l_override if l_override is not None else lab[..., 0]
+    a, b = lab[..., 1], lab[..., 2]
+    cid = _AB_CANON[a, b]
+    chr_val = _AB_CHROMA[a, b]
+    achr = (cid == 255) | ((L < 48) & (chr_val < 38.0)) | ((L >= 200) & (chr_val < 32.0))
+    return np.where(achr, np.where(L < 55, 7, np.where(L >= 185, 9, 8)), cid).astype(np.uint8)
 
 
 def estimate_light_and_flatten(bgr: np.ndarray, fg_mask: np.ndarray | None = None) -> tuple[tuple[float, float], float, np.ndarray]:
@@ -166,8 +218,12 @@ def _resample_contour(cnt: np.ndarray, n_pts: int = 32) -> np.ndarray | None:
 
 
 def classify_contour_shape(cnt: np.ndarray | None, w: float, h: float) -> tuple[str, dict]:
+    """Classifies contour strictly into primitive shapes {rectangle, sphere, triangle} + orthogonally sets is_deformable."""
     if cnt is None or len(cnt) < 3:
-        return "unknown", {"aspect": w / max(1.0, h), "extent": 1.0, "solidity": 1.0, "circularity": 0.7}
+        return "rectangle", {
+            "aspect": w / max(1.0, h), "extent": 1.0, "solidity": 1.0,
+            "circularity": 0.7, "is_deformable": False,
+        }
     area = float(cv2.contourArea(cnt))
     perim = float(cv2.arcLength(cnt, True))
     hull = cv2.convexHull(cnt)
@@ -181,21 +237,21 @@ def classify_contour_shape(cnt: np.ndarray | None, w: float, h: float) -> tuple[
     eps = 0.03 * perim
     approx = cv2.approxPolyDP(cnt, eps, True)
     nv = len(approx)
+    is_deformable = bool(solidity < 0.62)
 
-    if solidity < 0.62:
-        guess = "deformable"
-    elif nv == 3:
+    if nv == 3 or (nv == 4 and extent < 0.56 and solidity > 0.75):
         guess = "triangle"
-    elif nv == 4 and extent > 0.74:
+    elif nv == 4 and extent > 0.72:
         guess = "rectangle"
-    elif circularity > 0.84 and 0.75 <= aspect <= 1.33:
-        guess = "circle"
-    elif 5 <= nv <= 8 and solidity >= 0.85:
-        guess = "polygon"
+    elif circularity > 0.81 and 0.68 <= aspect <= 1.47:
+        guess = "sphere"
     else:
-        guess = "irregular"
+        guess = "rectangle"
 
-    return guess, {"aspect": aspect, "extent": extent, "solidity": solidity, "circularity": circularity}
+    return guess, {
+        "aspect": aspect, "extent": extent, "solidity": solidity,
+        "circularity": circularity, "is_deformable": is_deformable,
+    }
 
 
 class ShapeGuesser:
@@ -302,9 +358,6 @@ class ShapeGuesser:
         guess, metrics = classify_contour_shape(cnt, w, h)
         self.last_cnt = cnt
         if sim >= admit_thresh:
-            # Do not flip rigid/articulated objects to deformable when a lid/part opens
-            if self.guess in ("rectangle", "circle", "polygon", "triangle") and guess == "deformable":
-                guess = self.guess
             self.guess, self.metrics = guess, metrics
             pts = _resample_contour(cnt)
             if pts is not None and sim < 0.88 and len(self.bank) < self.max_bank:
@@ -466,3 +519,268 @@ class DeformablePatchGrid:
                 p["grad"] = (1.0 - lr) * p["grad"] + lr * _patch_grad_energy(p_gray)
             if "l_mean" in p:
                 p["l_mean"] = (1.0 - lr) * p["l_mean"] + lr * float(p_gray.mean())
+
+
+class RelationModel:
+    """Object/room color composition, pairwise spatial geometry, and velocity chess-lookahead."""
+
+    def __init__(self):
+        self.reset()
+
+    def reset(self):
+        self.obj_rel: dict = {"composition": {}, "centers": {}, "edges": {}}
+        self.room_state: dict = {"composition": {}, "regions": [], "cid_small": None, "scale": 1.0}
+        self.abandoned_colors: list[str] = []
+        self.surviving_colors: list[str] = []
+        self.color_camouflaged: bool = False
+
+    @staticmethod
+    def extract_object_relations(bgr_roi: np.ndarray, fg_mask: np.ndarray | None = None, l_override: np.ndarray | None = None) -> dict:
+        h, w = bgr_roi.shape[:2]
+        if h < 2 or w < 2:
+            return {"composition": {}, "centers": {}, "edges": {}}
+        cid = canonical_color_map(bgr_roi, l_override=l_override)
+        mask = (fg_mask > 0) if (fg_mask is not None and fg_mask.shape == (h, w) and bool((fg_mask > 0).any())) else np.ones((h, w), dtype=bool)
+        n_fg = max(1, int(mask.sum()))
+        counts = np.bincount(cid[mask], minlength=len(CANONICAL_COLORS))
+        comp: dict[str, float] = {}
+        centers: dict[str, tuple[float, float]] = {}
+        for idx, cnt in sorted(enumerate(counts), key=lambda t: t[1], reverse=True):
+            frac = float(cnt) / float(n_fg)
+            if frac < 0.04:
+                continue
+            name = CANONICAL_COLORS[idx]
+            comp[name] = round(frac, 3)
+            if frac >= 0.08:
+                ys, xs = np.where((cid == idx) & mask)
+                nx = float(xs.mean()) / max(1.0, w - 1.0) - 0.5
+                ny = float(ys.mean()) / max(1.0, h - 1.0) - 0.5
+                centers[name] = (round(nx, 3), round(ny, 3))
+        edges: dict[tuple[str, str], dict] = {}
+        keys = list(centers.keys())
+        for i in range(len(keys)):
+            for j in range(i + 1, len(keys)):
+                ca, cb = keys[i], keys[j]
+                dx = centers[cb][0] - centers[ca][0]
+                dy = centers[cb][1] - centers[ca][1]
+                edges[(ca, cb)] = {
+                    "dx": round(dx, 3), "dy": round(dy, 3),
+                    "dist": round(float(np.hypot(dx, dy)), 3),
+                    "ratio": round(comp[cb] / max(1e-3, comp[ca]), 3),
+                }
+        return {"composition": comp, "centers": centers, "edges": edges}
+
+    def learn_object(self, bgr_roi: np.ndarray, fg_mask: np.ndarray | None = None, l_override: np.ndarray | None = None) -> dict:
+        self.obj_rel = self.extract_object_relations(bgr_roi, fg_mask, l_override=l_override)
+        self.surviving_colors = list(self.obj_rel["composition"].keys())
+        self.abandoned_colors = []
+        self.color_camouflaged = False
+        return self.obj_rel
+
+    def analyze_room(self, frame: np.ndarray, exclude_bbox: tuple[float, float, float, float] | None = None) -> dict:
+        H, W = frame.shape[:2]
+        scale = min(1.0, 120.0 / max(1, H, W))
+        sw, sh = max(16, int(round(W * scale))), max(16, int(round(H * scale)))
+        small = frame if scale == 1.0 else cv2.resize(frame, (sw, sh), interpolation=cv2.INTER_AREA)
+        cid_s = canonical_color_map(small)
+
+        bg_mask = np.ones((sh, sw), dtype=bool)
+        if exclude_bbox is not None:
+            ex, ey, ew, eh = [v * scale for v in exclude_bbox]
+            x1, y1 = max(0, int(ex - 0.1 * ew)), max(0, int(ey - 0.1 * eh))
+            x2, y2 = min(sw, int(ex + 1.1 * ew)), min(sh, int(ey + 1.1 * eh))
+            bg_mask[y1:y2, x1:x2] = False
+
+        n_bg = max(1, int(bg_mask.sum()))
+        counts = np.bincount(cid_s[bg_mask], minlength=len(CANONICAL_COLORS))
+        room_comp = {
+            CANONICAL_COLORS[i]: round(float(c) / n_bg, 3)
+            for i, c in enumerate(counts) if (c / n_bg) >= 0.04
+        }
+        regions: list[dict] = []
+        for idx, name in enumerate(CANONICAL_COLORS):
+            if room_comp.get(name, 0.0) < 0.05:
+                continue
+            rmask = ((cid_s == idx) & bg_mask).astype(np.uint8) * 255
+            cnts, _ = cv2.findContours(rmask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+            if not cnts:
+                continue
+            c = max(cnts, key=cv2.contourArea)
+            area = float(cv2.contourArea(c))
+            if area < 30.0:
+                continue
+            bx, by, bw, bh = cv2.boundingRect(c)
+            shape_p, _ = classify_contour_shape(c, bw, bh)
+            regions.append({
+                "color": name,
+                "bbox": (bx / scale, by / scale, bw / scale, bh / scale),
+                "center": ((bx + bw * 0.5) / scale, (by + bh * 0.5) / scale),
+                "shape": shape_p,
+                "frac": round(area / max(1.0, float(sh * sw)), 3),
+            })
+        self.room_state = {"composition": room_comp, "regions": regions, "cid_small": cid_s, "scale": scale}
+        return self.room_state
+
+    def predict_chess_lookahead(
+        self,
+        lut: np.ndarray,
+        chroma_lut: np.ndarray,
+        bbox: tuple[float, float, float, float],
+        vel: tuple[float, float],
+        frame_wh: tuple[int, int],
+    ) -> dict:
+        """Look ahead 0.15-0.50s along velocity; abandon overlapping colors if >=1 strong color survives."""
+        comp = self.obj_rel.get("composition", {})
+        cid_s = self.room_state.get("cid_small")
+        scale = float(self.room_state.get("scale", 1.0))
+        if not comp or cid_s is None:
+            self.abandoned_colors, self.surviving_colors, self.color_camouflaged = [], list(comp.keys()), False
+            return {"lut": lut, "chroma_lut": chroma_lut, "abandoned": [], "surviving": self.surviving_colors, "camouflaged": False}
+
+        sh, sw = cid_s.shape[:2]
+        bx, by, bw, bh = bbox
+        cx, cy = bx + bw * 0.5, by + bh * 0.5
+        vx, vy = vel
+        speed = float(np.hypot(vx, vy))
+
+        ahead_mask = np.zeros((sh, sw), dtype=bool)
+        if speed >= 15.0:
+            for t_h in (0.15, 0.30, 0.45):
+                px, py = (cx + vx * t_h) * scale, (cy + vy * t_h) * scale
+                hw, hh = max(2.0, 0.45 * bw * scale), max(2.0, 0.45 * bh * scale)
+                x1, y1 = max(0, int(round(px - hw))), max(0, int(round(py - hh)))
+                x2, y2 = min(sw, int(round(px + hw))), min(sh, int(round(py + hh)))
+                if x2 > x1 and y2 > y1:
+                    ahead_mask[y1:y2, x1:x2] = True
+        else:
+            pad = 0.35 * max(bw, bh) * scale
+            ox1, oy1 = max(0, int(round(bx * scale - pad))), max(0, int(round(by * scale - pad)))
+            ox2, oy2 = min(sw, int(round((bx + bw) * scale + pad))), min(sh, int(round((by + bh) * scale + pad)))
+            ahead_mask[oy1:oy2, ox1:ox2] = True
+            ix1, iy1 = max(0, int(round(bx * scale))), max(0, int(round(by * scale)))
+            ix2, iy2 = min(sw, int(round((bx + bw) * scale))), min(sh, int(round((by + bh) * scale)))
+            ahead_mask[iy1:iy2, ix1:ix2] = False
+
+        # Exclude current object footprint when moving fast so self-color isn't miscounted as ahead clutter
+        if speed >= 15.0:
+            ix1, iy1 = max(0, int(round(bx * scale))), max(0, int(round(by * scale)))
+            ix2, iy2 = min(sw, int(round((bx + bw) * scale))), min(sh, int(round((by + bh) * scale)))
+            ahead_mask[iy1:iy2, ix1:ix2] = False
+
+        n_ah = int(ahead_mask.sum())
+        if n_ah < 6:
+            self.abandoned_colors, self.surviving_colors, self.color_camouflaged = [], list(comp.keys()), False
+            return {"lut": lut, "chroma_lut": chroma_lut, "abandoned": [], "surviving": self.surviving_colors, "camouflaged": False}
+
+        ah_counts = np.bincount(cid_s[ahead_mask], minlength=len(CANONICAL_COLORS))
+        ah_frac = ah_counts.astype(np.float32) / float(n_ah)
+        conflicting = [
+            name for name, frac in comp.items()
+            if frac >= 0.08 and ah_frac[CANONICAL_COLORS.index(name)] >= 0.22
+        ]
+        surviving = [name for name, frac in comp.items() if name not in conflicting and frac >= 0.12]
+        surv_mass = float(sum(comp[c] for c in surviving))
+        chrom_surv = float(sum(comp[c] for c in surviving if c not in ("black", "gray", "white")))
+        # Only abandon conflicting colors if meaningful distinct surviving mass (>=32%) remains,
+        # and never suppress ambient neutral 'gray' unless distinct chromatic hues retain >=45% of object.
+        if "gray" in conflicting and chrom_surv < 0.45:
+            conflicting = [c for c in conflicting if c != "gray"]
+            surviving = [name for name, frac in comp.items() if name not in conflicting and frac >= 0.12]
+            surv_mass = float(sum(comp[c] for c in surviving))
+
+        if conflicting and surviving and surv_mass >= 0.32:
+            lut_adj = lut.copy()
+            chr_adj = chroma_lut.copy()
+            for cname in conflicting:
+                cid_i = CANONICAL_COLORS.index(cname)
+                lut_adj[_CANON_COLOR_MASK[cid_i]] = np.minimum(lut_adj[_CANON_COLOR_MASK[cid_i]], 0.12)
+                if cid_i < 7:
+                    chr_adj[_CANON_CHROMA_MASK[cid_i]] = np.minimum(chr_adj[_CANON_CHROMA_MASK[cid_i]], 0.12)
+            # Only zero out chroma bin 0 if ALL achromatic shades present in object are abandoned
+            if all(a in conflicting for a in ("black", "gray", "white") if a in comp):
+                chr_adj[0] = np.minimum(chr_adj[0], 0.12)
+            self.abandoned_colors = sorted(conflicting)
+            self.surviving_colors = surviving
+            self.color_camouflaged = False
+            return {"lut": lut_adj, "chroma_lut": chr_adj, "abandoned": self.abandoned_colors, "surviving": surviving, "camouflaged": False}
+
+        camo = any(
+            frac >= 0.35 and ah_frac[CANONICAL_COLORS.index(name)] >= 0.30
+            for name, frac in comp.items()
+        )
+        self.abandoned_colors = []
+        self.surviving_colors = [c for c in comp if comp[c] >= 0.08]
+        self.color_camouflaged = bool(camo)
+        return {"lut": lut, "chroma_lut": chroma_lut, "abandoned": [], "surviving": self.surviving_colors, "camouflaged": bool(camo)}
+
+    def score_subset_relation(self, cand_bgr: np.ndarray, surviving: list[str] | None = None, fg_mask: np.ndarray | None = None) -> float:
+        """Scores whether candidate preserves the surviving colors' composition ratios and relative spatial offsets."""
+        surv = surviving if surviving is not None else self.surviving_colors
+        exp_comp = self.obj_rel.get("composition", {})
+        surv = [c for c in surv if exp_comp.get(c, 0.0) >= 0.08]
+        if not surv:
+            return 0.5
+        h, w = cand_bgr.shape[:2]
+        if h < 4 or w < 4:
+            return 0.0
+        cid = canonical_color_map(cand_bgr)
+        mask = (fg_mask > 0) if (fg_mask is not None and fg_mask.shape == (h, w)) else np.ones((h, w), dtype=bool)
+        n_pix = max(1, int(mask.sum()))
+        counts = np.bincount(cid[mask], minlength=len(CANONICAL_COLORS))
+
+        obs_fracs, obs_centers = {}, {}
+        tot_surv = 0
+        for cname in surv:
+            idx = CANONICAL_COLORS.index(cname)
+            cnt = int(counts[idx])
+            tot_surv += cnt
+            obs_fracs[cname] = cnt / float(n_pix)
+            if cnt >= 4:
+                ys, xs = np.where((cid == idx) & mask)
+                obs_centers[cname] = (float(xs.mean()) / max(1.0, w - 1.0) - 0.5, float(ys.mean()) / max(1.0, h - 1.0) - 0.5)
+
+        if tot_surv < max(6, int(0.08 * n_pix)):
+            return 0.0
+        # Presence across all expected surviving colors
+        pres = float(np.mean([min(1.0, obs_fracs[c] / max(0.05, 0.45 * exp_comp[c])) for c in surv]))
+
+        # Relative composition proportions inside the surviving subset
+        if len(surv) == 1:
+            c0 = surv[0]
+            ratio_sc = float(np.exp(-3.0 * abs(obs_fracs[c0] - exp_comp[c0])))
+        else:
+            exp_sum = max(1e-4, sum(exp_comp[c] for c in surv))
+            obs_sum = max(1.0, float(tot_surv))
+            ratio_err = float(np.mean([
+                abs((counts[CANONICAL_COLORS.index(c)] / obs_sum) - (exp_comp[c] / exp_sum))
+                for c in surv
+            ]))
+            ratio_sc = float(np.exp(-4.0 * ratio_err))
+
+        # Relative vector geometry between every pair of surviving colors (invariant to lighting & lost color)
+        exp_edges = self.obj_rel.get("edges", {})
+        geo_scores = []
+        for i in range(len(surv)):
+            for j in range(i + 1, len(surv)):
+                ca, cb = surv[i], surv[j]
+                if ca not in obs_centers or cb not in obs_centers:
+                    geo_scores.append(0.0)
+                    continue
+                edge = exp_edges.get((ca, cb))
+                sign = 1.0
+                if edge is None and (cb, ca) in exp_edges:
+                    edge = exp_edges[(cb, ca)]
+                    sign = -1.0
+                if edge is None:
+                    continue
+                odx = obs_centers[cb][0] - obs_centers[ca][0]
+                ody = obs_centers[cb][1] - obs_centers[ca][1]
+                edx, edy = edge["dx"] * sign, edge["dy"] * sign
+                vec_err = float(np.hypot(odx - edx, ody - edy))
+                dist_err = abs(float(np.hypot(odx, ody)) - edge["dist"])
+                # Weight isotropic distance alongside vector offset so mild roll/tilt still scores cleanly
+                geo_scores.append(0.55 * float(np.exp(-3.2 * vec_err)) + 0.45 * float(np.exp(-4.0 * dist_err)))
+
+        if geo_scores:
+            return float(np.clip(0.35 * pres + 0.30 * ratio_sc + 0.35 * float(np.mean(geo_scores)), 0.0, 1.0))
+        return float(np.clip(0.55 * pres + 0.45 * ratio_sc, 0.0, 1.0))

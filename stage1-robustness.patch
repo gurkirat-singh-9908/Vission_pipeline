@@ -1,0 +1,699 @@
+From cb2945f40ad17de74e2c5b137b28a7b7e0199f20 Mon Sep 17 00:00:00 2001
+From: gurkirat-singh-9908
+ <108849974+gurkirat-singh-9908@users.noreply.github.com>
+Date: Sun, 13 Dec 2026 17:17:40 +0000
+Subject: [PATCH] Stage 1 v5.2: fix box ballooning, sliver collapse, teleport
+ and border locks
+
+Driven by offline replay of t1-t13 + the two 13-Dec test sessions (replay.py).
+
+- detector_model: anchored scale state (wh0) replaces compounding per-frame
+  scale gain (t1/t10 box reached 20x area at psr~5)
+- detector_model: _fit_track_box projects every committed box onto the
+  admissible area/aspect manifold (sliver 12x57 from 35x164, ballooning)
+- detector_model: _crop_inside keeps the MOSSE search window inside the frame
+  (mirrored border acted as a synthetic edge; box walked off the top-right)
+- detector_model: displacement gate rejects >0.55*max(w,h) jumps unless psr>=7
+- detector_model: color evidence required for PSR-only lock (t1 parked on bare
+  table at col 0.32 vs 0.59 at learn time)
+- detector_model: coasting/miss fields on TrackResult; bg re-detect rescue gated
+- appearance_shape: coverage-aware patch grid score (sliver scored 0.96 before)
+- camera/recorder: COAST HUD state, coast telemetry, thread-safe bbox read
+- replay.py: offline replay + metrics harness
+- test_camera: 30 tests (5 new regression tests)
+---
+ ReadMe.md           |  11 +++-
+ STATE.md            |  43 ++++++++------
+ appearance_shape.py |   7 ++-
+ camera.py           |  11 +++-
+ detector_model.py   | 117 +++++++++++++++++++++++++++++++++----
+ recorder.py         |   1 +
+ replay.py           | 138 ++++++++++++++++++++++++++++++++++++++++++++
+ test_camera.py      | 135 +++++++++++++++++++++++++++++++++++++++++++
+ 8 files changed, 425 insertions(+), 38 deletions(-)
+ create mode 100644 replay.py
+
+diff --git a/ReadMe.md b/ReadMe.md
+index 7f7aa6b..6307896 100644
+--- a/ReadMe.md
++++ b/ReadMe.md
+@@ -30,7 +30,8 @@
+ | `physics_motion.py` | `PhysicsTracker` (Kalman), `BackgroundMotionFilter`, `DistractorBank`, `CausalMover` |
+ | `master_acp.py` | Asynchronous `agy acp` JSON-RPC client for object identification & physical priors |
+ | `recorder.py` | Sequential `t1`..`tn` 60 s `.mp4` + `.jsonl` telemetry recorder |
+-| `test_camera.py` | 25 headless unit & regression tests |
++| `replay.py` | Offline replay + metrics over `recordings/` (lock %, jumps, off-frame, PSR, box drift) |
++| `test_camera.py` | 30 headless unit & regression tests |
+ | `STATE.md` | Current engineering state, key decisions, and next actions |
+ | `recordings/` | Recorded real-world test sessions (`t1`..`t13` `.mp4` + `.jsonl` telemetry) |
+ | `archive/` | Archived earlier prototypes |
+@@ -40,14 +41,18 @@
+ ## Quick Start & Verification
+ 
+ ```bash
+-# Run syntax check + 25 unit/regression tests
++# Run syntax check + 30 unit/regression tests
+ python3 -m py_compile *.py && python3 -m unittest -v test_camera.py
+ 
++# Replay every recorded session offline and print tracking metrics
++python3 replay.py            # or: python3 replay.py t8 test_20261213_190937
++
+ # Run live camera pipeline (/dev/video1)
+ python3 camera.py
+ ```
+ 
+ ### Latest Verified Baseline
+-- **Unit tests:** 25/25 passing (`test_camera.py`)
++- **Unit tests:** 30/30 passing (`test_camera.py`)
+ - **CPU speed (640x480):** ~54.7 FPS (`18.30 ms/frame`)
+ - **Recorded sessions:** `t1`–`t13` in `recordings/` (`t1`–`t9` headless replay verified with `oob=0`; `t10`–`t13` newly recorded for further analysis and Stage 2 tuning).
++- **Offline replay:** all 15 sessions replayed frame-by-frame (`replay.py`) as the Stage 1 regression metric; `TrackResult.coasting` marks prediction-only hold frames.
+diff --git a/STATE.md b/STATE.md
+index 48d186b..26ea299 100644
+--- a/STATE.md
++++ b/STATE.md
+@@ -3,28 +3,33 @@
+ _Last updated: 13 December 2026_
+ 
+ ## 1. Current Focus
+-Stage 1 v5.1 complete: made color, shape, and global re-detection more flexible and first-principles grounded (`appearance_shape.py` + `detector_model.py`), while preserving single-in/single-out `VisionPipeline.process_frame`.
++Stage 1 v5.2: a telemetry-driven robustness pass. The two new sessions (`test_20261213_184812`, `test_20261213_190937`) plus `t1`–`t13` were replayed offline frame-by-frame (`replay.py`) to find where the lock actually breaks, then the four root causes were fixed inside `detector_model.py` / `appearance_shape.py`. `VisionPipeline.process_frame` contract is unchanged.
+ 
+ ## 2. Key Decisions & Constraints
+-- **Inferred `CausalMover` (`physics_motion.py`):** Removed hardcoded YCrCb skin `HandKeyMover` (which latched onto brown wooden shelves and yanked locks off stationary targets during waving-hand tests). `CausalMover` inspects independent motion blobs (`BackgroundMotionFilter`) and builds `causal_conf` ONLY when contact (`edge_gap <= 22 px`), subject speed (`> 25 px/s`), and shared velocity (`cos >= 0.72`, `0.45..2.2x` speed) persist for `>= 3` frames. Search hint only—never overrides `update()`.
+-- **Achromatic / Reflective Silhouettes (`appearance_shape.py`):** `foreground_mask()` combines degraded LAB probability with `edge_contrast_cue` + morphological close when `color_sep < 0.40` or color area `< 22%`, fixing 2px specular highlight collapse (`shp=0.40` -> full bottle contour).
+-- **Grip Occlusion + Multi-Scale Edge+Gray Recovery (`detector_model.py`):**
+-  - `_make_sub_halves` + `_check_halves_grip`: matches unoccluded top/bottom (or left/right) halves when a hand grips the object's middle, maintaining lock and freezing online MOSSE/LUT updates while gripped (`is_gripped`).
+-  - `_template_proposals`: runs fast multi-scale Edge+Gray `cv2.matchTemplate` (`[0.65, 0.85, 1.0, 1.35, 1.85]`) in `_search_global` so silver/dark objects on matching walls recover even with low `color_prob` and `0` `ORB` keypoints.
+-- **Flexible Color, Shape & Re-Detection (v5.1):**
+-  - `appearance_shape.py`: Added `shift_l_channel` (`±28` LAB luminance shift compensation) and parameterized `ShapeGuesser.partial_match` / `update_from_mask` (`slope`, `admit_thresh`) for organic multi-view/articulated shape admission anchored to `bank[0]`.
+-  - `detector_model.py`: Shifted color blend to `0.55/0.45` LUT/chroma + L shift compensation; velocity-expanded `_search_window` for `speed > 80 px/s`; relaxed rigid secondary lock (`psr >= 3.2 and pat >= 0.80 and fg_prob >= 0.35`, gating all online adaptation strictly to `psr >= 4.2`); target-aware `_search_global` scale (`min(wh0)*scale >= 20 px`), 3-peak NMS per scale in `_template_proposals`, and structural verification (`tpl_s >= 0.28` or `fg_c >= 0.58` or `ORB`) to reject false wall/doorway locks.
+-- **Parallel Recovery & ACP Refresh (`camera.py`, `master_acp.py`, `recorder.py`):** `7.5 s` parallel global re-detect thread (`_bg_epoch`-safe), `12 s` periodic + repeatable `1.85x` close-up ACP re-queries, `t1..tn` sequential 60 s recordings.
++- **Box validity manifold (`_fit_track_box`):** every committed box is projected onto admissible area `[0.35, 2.2²]×wh0` (rigid) / `[0.30, 3.0²]×wh0` (deformable) and aspect `0.62–1.6×` / `0.45–2.2×` of the initial aspect. MOSSE resizes every patch to 48×48, so it is scale-invariant and cannot reject a wrong-sized box on its own — the prior has to be explicit.
++- **Anchored scale state (`self.scale_s`):** the old `nw = 0.5*w + 0.5*pred_w*best_sc` compounded multiplicatively (1.05ⁿ ≈ 21× area in 60 frames → whole-frame box at `psr≈5`, `pat≈0.97`, `t1` f413 / `t10` f776). Scale is now one slow state anchored to `wh0`, moved only on `psr ≥ 6` frames (gain 0.12, else 0.02), and the box follows it with bounded per-frame growth.
++- **Coverage-aware patch score (`DeformablePatchGrid.track`):** the score was the mean of *matched* patches only, so a 12×57 sliver of a 35×164 bottle scored 0.96. Score is now `mean × (0.55 + 0.45·coverage)` — sliver drops to ~0.6, half-occluded objects stay usable.
++- **In-frame search crop (`_crop_inside`):** `getRectSubPix` mirrors pixels at the frame border, and that mirrored strip is a strong synthetic edge MOSSE locks onto (`test_20261213_184812` f893-897: box walked off the top/right corner). Windows are now shifted inside the frame instead of reflected; the interpolated crop is kept when the window is fully in-frame so PSR calibration is unchanged.
++- **Displacement gate:** a new center further than `max(0.55·max(w,h), 2.5·speed·dt + 12)` from the prediction is rejected unless `psr ≥ 7` (or a grip half matches) — kills ~90 px/frame teleports onto wall edges.
++- **Coasting flag:** `TrackResult.coasting` / `miss` mark prediction-only hold frames (up to 8). HUD shows `COAST` with a thin orange box, telemetry logs `coast`. Downstream 6D pose must never trust a coasting box.
++- **Background re-detect gating:** a coasting lock is only rescued by a candidate with `psr ≥ 4.2` and `score ≥ last_score − 0.10`; previously any candidate rescued any miss.
++- **Deformable contour growth bounded:** the silhouette bbox may only refine the box when its area is 0.55–1.8× the current box (a small fragment or a background contour no longer widens it).
++- **Thread-safe bbox read:** ACP snapshot capture uses `model.bbox_snapshot()` under the model lock.
++
++### Evidence from the recorded sessions
++- `test_20261213_184812`: 822/923 LOCKED, but at f570–572 the box jumped from the steel bottle onto painting foliage and ran to `y=-36`; at f892+ it collapsed to a 12×57 sliver and teleported ~90 px/frame to the top-right corner.
++- `test_20261213_190937`: 569 LOCKED / 225 SEARCHING; lock lost every ~10 s after 9 misses, recovering at `psr≈4.6` with a shrunken box.
++- `t1` f413 `[0,129,387,351]` (21× area) and `t10` f776 `[85,83,426,397]` (20× area) — ballooning while classified deformable.
+ 
+ ## 3. Completed Files
+-- `appearance_shape.py` — light estimator, degraded 77-bin LAB, RI-LBP, `foreground_mask`, `ShapeGuesser`, `DeformablePatchGrid`.
+-- `physics_motion.py` — `PhysicsTracker`, `BackgroundMotionFilter`, `DistractorBank`, `CausalMover`.
+-- `detector_model.py` — streamlined v5 `CustomObjectModel` with Edge+Gray proposals & grip-occlusion sub-halves.
+-- `master_acp.py` — snapshot-based `agy acp` JSON-RPC client with `periodic`/`closeup` refresh & session cleanup.
+-- `camera.py` — `/dev/video1` pipeline (`7.5 s` bg re-detect, `12 s` + close-up ACP, `CO-MOVER` debug overlay).
+-- `recorder.py` — sequential `t1..tn` `.mp4` + `.jsonl` 60 s test recorder.
+-- `test_camera.py` — 25 headless unit/regression tests covering adversarial waving hand, brown shelf rejection, middle-grip occlusion, silver-on-white recovery, `28x30` small dark case recovery (`t6`), false wall/painting rejection (`t2`/`t9`), `±45` illumination shift color flexibility, and tilted/articulated shape bank admission.
++- `detector_model.py` — `_fit_track_box`, `_crop_inside`, anchored scale, displacement gate, coasting output, gated bg re-detect.
++- `appearance_shape.py` — coverage-aware `DeformablePatchGrid.track` score.
++- `camera.py` — `COAST` HUD state, thread-safe ACP bbox.
++- `recorder.py` — `coast` telemetry field.
++- `replay.py` — offline replay/metrics harness over `recordings/*.jsonl` + `.mp4` (lock %, stray, off-frame, jumps, PSR, aspect drift, area ratio).
++- `test_camera.py` — 30 headless tests (5 new: sliver guard, balloon guard, border lock, patch coverage, coasting flag).
+ 
+ ## 4. Next Actions
+-1. Run `python3 camera.py` against `/dev/video1` (test waving hand over stationary bottle, gripping middle while moving, close-up ACP re-ID, and fast motion) to confirm live behavior (`t10`).
+-2. Once real-world tracking exceeds ~85% efficiency, prepare Stage 2 neural network distillation & 6D `solvePnP` (`ROBO_ws`).
++1. Re-run `python3 camera.py` on `/dev/video1` and record `t14`+ (same script: waving hand, middle grip, fast swing, target leaving frame, target leaving and returning) to confirm the fixed failure modes live.
++2. Watch the `COAST` tag — if it flickers during normal motion, the displacement gate floor (`0.55·max(w,h)`) is too tight for fast swings.
++3. Once real-world tracking exceeds ~85% across edge cases, prepare Stage 2 neural distillation & 6D `solvePnP` (`ROBO_ws`).
+diff --git a/appearance_shape.py b/appearance_shape.py
+index 209b9e3..956c16e 100644
+--- a/appearance_shape.py
++++ b/appearance_shape.py
+@@ -432,7 +432,12 @@ class DeformablePatchGrid:
+ 
+         if not votes_x:
+             return pred_cx, pred_cy, 0.0, []
+-        return float(np.median(votes_x)), float(np.median(votes_y)), float(np.mean(scores)), pts_vis
++        # Coverage-aware score: averaging only the matched patches let a 12x57 sliver of a
++        # 35x164 bottle score 0.95 (most patches simply never voted). Unmatched patches now
++        # count as 0 similarity, but partially occluded objects keep a usable score.
++        cov = len(votes_x) / max(1, len(self.patches))
++        score = float(np.mean(scores)) * (0.55 + 0.45 * cov)
++        return float(np.median(votes_x)), float(np.median(votes_y)), score, pts_vis
+ 
+     def adapt(self, gray: np.ndarray, chroma_full: np.ndarray, cx: float, cy: float, cur_w: float, cur_h: float, init_wh: tuple[float, float], lr: float = 0.05):
+         if not self.patches:
+diff --git a/camera.py b/camera.py
+index 30719ff..08eef8a 100644
+--- a/camera.py
++++ b/camera.py
+@@ -110,7 +110,10 @@ class VisionPipeline:
+     def _trigger_acp(self, frame: np.ndarray, stats: dict, reason: str) -> bool:
+         if self.acp is None or not self.model.active:
+             return False
+-        x, y, w, h = [int(round(v)) for v in self.model.bbox]
++        bbox = self.model.bbox_snapshot()
++        if bbox is None:
++            return False
++        x, y, w, h = [int(round(v)) for v in bbox]
+         H, W = frame.shape[:2]
+         x1, y1 = max(0, x), max(0, y)
+         x2, y2 = min(W, x + max(1, w)), min(H, y + max(1, h))
+@@ -300,7 +303,9 @@ def main():
+             elif pipe.state == "LOCKED" and res is not None:
+                 x, y, w, h = res.bbox
+                 cx, cy = int(round(res.center_px[0])), int(round(res.center_px[1]))
+-                cv2.rectangle(frame, (int(round(x)), int(round(y))), (int(round(x + w)), int(round(y + h))), (0, 255, 0), 2)
++                # Coasting = prediction-only hold (miss>0): visible but never a fresh detection
++                box_col = (0, 140, 255) if res.coasting else (0, 255, 0)
++                cv2.rectangle(frame, (int(round(x)), int(round(y))), (int(round(x + w)), int(round(y + h))), box_col, 1 if res.coasting else 2)
+                 if res.contour is not None and len(res.contour) >= 3:
+                     cv2.polylines(frame, [res.contour], True, (255, 255, 0), 1)
+                 cv2.circle(frame, (cx, cy), 4, (0, 0, 255), -1)
+@@ -327,7 +332,7 @@ def main():
+                 _draw_pill(frame, f"{res.label} ({res.shape_guess}/{res.rigidity}) psr={res.psr:.1f} pat={res.patch_score:.2f}", int(round(x)), lbl_y, (0, 255, 0))
+                 sz = f" ~{res.approx_size_m[0]*100:.0f}cm" if res.approx_size_m else ""
+                 mot = "STATIC" if res.is_stationary else "MOVING"
+-                left = f"LOCKED [{res.acp_status}]{sz}"
++                left = f"{'COAST' if res.coasting else 'LOCKED'} [{res.acp_status}]{sz}"
+                 sub = f"{mot} shp={res.shape_sim:.2f} | s=save d=drop v=debug"
+                 col = (0, 255, 0)
+             else:
+diff --git a/detector_model.py b/detector_model.py
+index 237da1f..f2b5f28 100644
+--- a/detector_model.py
++++ b/detector_model.py
+@@ -46,6 +46,8 @@ class TrackResult:
+     distractors: list[tuple[float, float, float, float]] = field(default_factory=list)
+     mover_bbox: tuple[float, float, float, float] | None = None
+     mover_active: bool = False
++    miss: int = 0
++    coasting: bool = False  # True when this frame is a prediction-only hold (no fresh detection)
+ 
+ 
+ def _hann2d(sz: int) -> np.ndarray:
+@@ -88,6 +90,30 @@ def _crop_context(arr: np.ndarray, cx: float, cy: float, cw: float, ch: float, e
+     return cv2.getRectSubPix(arr, (pw, ph), (float(cx), float(cy)))
+ 
+ 
++def _crop_inside(arr: np.ndarray, cx: float, cy: float, cw: float, ch: float, extra_margin: float = 0.0) -> tuple[np.ndarray, float, float, int, int]:
++    """Search patch that is always a real crop of the frame (no border reflection).
++
++    `getRectSubPix` mirrors pixels at the frame border; a mirrored border is a strong
++    synthetic edge that MOSSE happily locks onto (recorded t-sessions: box climbing the
++    top/right frame edge). Shifting the window inside the frame removes that artifact.
++    Returns (patch, patch_center_x, patch_center_y, pw, ph).
++    """
++    H, W = arr.shape[:2]
++    pw, ph = _search_window(cw, ch, extra_margin=extra_margin)
++    pw, ph = min(max(16, pw), W), min(max(16, ph), H)
++    x_in = cx - pw * 0.5
++    y_in = cy - ph * 0.5
++    if x_in >= 0.0 and y_in >= 0.0 and x_in + pw <= W and y_in + ph <= H:
++        # Fully inside: keep the interpolated crop (matches the original PSR scale exactly).
++        return cv2.getRectSubPix(arr, (pw, ph), (float(cx), float(cy))), float(cx), float(cy), pw, ph
++    x0 = float(np.clip(cx - pw * 0.5, 0.0, max(0.0, W - pw)))
++    y0 = float(np.clip(cy - ph * 0.5, 0.0, max(0.0, H - ph)))
++    patch = arr[int(round(y0)) : int(round(y0)) + ph, int(round(x0)) : int(round(x0)) + pw]
++    if patch.shape[0] != ph or patch.shape[1] != pw:
++        patch = cv2.copyMakeBorder(patch, 0, ph - patch.shape[0], 0, pw - patch.shape[1], cv2.BORDER_REPLICATE)
++    return np.ascontiguousarray(patch), x0 + pw * 0.5, y0 + ph * 0.5, pw, ph
++
++
+ def _mosse_psr(resp: np.ndarray, py: int, px: int) -> float:
+     h, w = resp.shape
+     mask = np.ones((h, w), dtype=bool)
+@@ -161,6 +187,7 @@ class CustomObjectModel:
+         self.approx_size_m: list[float] | None = None
+         self.bbox = [0.0, 0.0, 0.0, 0.0]
+         self.wh0 = (0.0, 0.0)
++        self.scale_s = 1.0  # slow, wh0-anchored object scale state (MOSSE is scale-invariant)
+         self.miss = 0
+         self.frame_idx = 0
+         self.color_weight = 0.30
+@@ -439,6 +466,29 @@ class CustomObjectModel:
+         min_a, max_a = (0.30, 3.3) if rig in ("deformable", "articulated") else (0.38, 2.6)
+         return (min_a * asp0) <= asp <= (max_a * asp0)
+ 
++    def _fit_track_box(self, w: float, h: float, frame_wh: tuple[int, int]) -> tuple[float, float]:
++        """Project a tracked box onto the admissible size/aspect manifold around `wh0`.
++
++        Stops the two recorded failure modes: box ballooning (area grew 17-21x, whole-frame
++        box at psr~5) and sliver collapse (35x164 -> 12x57). MOSSE resizes every patch to
++        48x48, so it cannot reject either on its own; the prior has to be explicit.
++        """
++        W_f, H_f = frame_wh
++        w0, h0 = max(12.0, self.wh0[0]), max(12.0, self.wh0[1])
++        rig = self.rigidity
++        cap = 3.0 if rig == "deformable" else 2.2
++        area_lo = 0.30 if rig == "deformable" else 0.35
++        asp_lo, asp_hi = (0.45, 2.2) if rig == "deformable" else (0.62, 1.6)
++        asp0 = w0 / h0
++        asp = float(np.clip(w / max(1.0, h), asp0 * asp_lo, asp0 * asp_hi))
++        a0 = w0 * h0
++        area = float(np.clip(w * h, area_lo * a0, cap * cap * a0))
++        h = float(np.sqrt(area / asp))
++        w = asp * h
++        w = float(np.clip(w, 12.0, max(12.0, min(cap * w0, W_f - 2.0))))
++        h = float(np.clip(h, 12.0, max(12.0, min(cap * h0, H_f - 2.0))))
++        return w, h
++
+     def _frame_contour(self, x: float, y: float) -> np.ndarray | None:
+         cnt = self.shape_guesser.last_cnt
+         return None if cnt is None else (cnt.astype(np.float32) + np.array([[[x, y]]], dtype=np.float32)).astype(np.int32)
+@@ -476,14 +526,15 @@ class CustomObjectModel:
+         extra_margin = min(36.0, 0.35 * max(pred_w, pred_h), max(0.0, (self.physics.speed - 80.0) * dt * 1.4)) if self.physics.speed > 80.0 else 0.0
+         best_r, best_psr, best_score_s, best_peak, best_sc = None, 0.0, -1e9, (PATCH_SZ // 2, PATCH_SZ // 2), 1.0
+         best_pw, best_ph = _search_window(pred_w, pred_h, extra_margin=extra_margin)
++        best_pc = (pred_cx, pred_cy)
+         for sc in scales:
+-            pw_s, ph_s = _search_window(pred_w * sc, pred_h * sc, extra_margin=extra_margin)
+-            pb = cv2.getRectSubPix(frame, (pw_s, ph_s), (float(pred_cx), float(pred_cy)))
++            pb, pcx, pcy, pw_s, ph_s = _crop_inside(frame, pred_cx, pred_cy, pred_w * sc, pred_h * sc, extra_margin=extra_margin)
+             R, psr, peak = self._eval_mosse(pb)
+             score_s = psr * (1.0 if sc == 1.0 else 0.985)
+             if best_r is None or score_s > best_score_s:
+                 best_r, best_psr, best_score_s, best_peak, best_sc = R, psr, score_s, peak, sc
+                 best_pw, best_ph = pw_s, ph_s
++                best_pc = (pcx, pcy)
+ 
+         py, px = best_peak
+         half = PATCH_SZ / 2.0
+@@ -497,8 +548,8 @@ class CustomObjectModel:
+             if d > 1e-6:
+                 sub_y = float(np.clip(0.5 * (best_r[py + 1, px] - best_r[py - 1, px]) / d, -0.5, 0.5))
+ 
+-        m_cx = pred_cx + (px + sub_x - half) * (best_pw / PATCH_SZ)
+-        m_cy = pred_cy + (py + sub_y - half) * (best_ph / PATCH_SZ)
++        m_cx = best_pc[0] + (px + sub_x - half) * (best_pw / PATCH_SZ)
++        m_cy = best_pc[1] + (py + sub_y - half) * (best_ph / PATCH_SZ)
+ 
+         # Unoccluded sub-half rescue ONLY when center MOSSE PSR dips (e.g. hand gripping middle)
+         grip_hit = None
+@@ -529,8 +580,31 @@ class CustomObjectModel:
+             new_cx = w_m * m_cx + (1.0 - w_m) * pred_cx
+             new_cy = w_m * m_cy + (1.0 - w_m) * pred_cy
+ 
+-        nw = float(np.clip(0.5 * w + 0.5 * (pred_w * best_sc), max(12.0, 0.25 * self.wh0[0]), min(float(W_f), 4.5 * self.wh0[0])))
+-        nh = float(np.clip(0.5 * h + 0.5 * (pred_h * best_sc), max(12.0, 0.25 * self.wh0[1]), min(float(H_f), 4.5 * self.wh0[1])))
++        # Anchored scale: a per-frame multiplicative gain compounds (1.05^n -> 21x area in
++        # 60 frames, seen in t1/t10). Track one slow scale state, only move it on confident
++        # frames, and let the box follow it with bounded per-frame growth.
++        w0, h0 = max(12.0, self.wh0[0]), max(12.0, self.wh0[1])
++        meas_s = 0.5 * (w / w0) + 0.5 * (h / h0)
++        cap_s = 3.0 if rigidity == "deformable" else 2.2
++        if self.scale_adapt:
++            gain = 0.12 if best_psr >= 6.0 else 0.02
++            tgt_s = meas_s * (best_sc if best_psr >= 6.0 else 1.0)
++            self.scale_s = float(np.clip((1.0 - gain) * self.scale_s + gain * tgt_s, 0.45, cap_s))
++        else:
++            self.scale_s = float(np.clip(meas_s, 0.45, cap_s))
++        nw = float(np.clip(0.70 * w + 0.30 * w0 * self.scale_s, 12.0, min(float(W_f), cap_s * w0)))
++        nh = float(np.clip(0.70 * h + 0.30 * h0 * self.scale_s, 12.0, min(float(H_f), cap_s * h0)))
++        nw, nh = self._fit_track_box(nw, nh, (W_f, H_f))
++
++        # Implausible displacement gate: a 90 px/frame teleport onto a wall edge is not the
++        # subject. Only a strong correlation may move the lock further than physics allows.
++        jump = float(np.hypot(new_cx - pred_cx, new_cy - pred_cy))
++        gate = max(0.55 * max(nw, nh), 2.5 * self.physics.speed * dt + 12.0)
++        if jump > gate and best_psr < 7.0 and grip_hit is None:
++            self.miss += 1
++            self.last_psr, self.last_color, self.last_patch = best_psr, float(self.last_color), patch_sc
++            self.physics.damp_missed()
++            return None if self.miss > 8 else self._result(label, acp_st, sz_m, notes)
+ 
+         # Distractor update & check
+         wx1, wy1 = max(0, int(round(new_cx - 1.6 * nw))), max(0, int(round(new_cy - 1.6 * nh)))
+@@ -571,9 +645,12 @@ class CustomObjectModel:
+ 
+         if rigidity == "deformable" and fg_prob >= 0.48 and self.shape_guesser.last_cnt is not None:
+             bx, by, bw, bh = cv2.boundingRect(self.shape_guesser.last_cnt)
+-            if bw >= 14 and bh >= 14 and bw * bh >= 0.25 * nw * nh:
+-                nw = float(np.clip(0.8 * nw + 0.2 * bw, 14.0, 2.8 * self.wh0[0]))
+-                nh = float(np.clip(0.8 * nh + 0.2 * bh, 14.0, 2.8 * self.wh0[1]))
++            # Only a contour of comparable extent refines the box; a tiny fragment or a
++            # background contour must not drag the box wider (whole-frame ballooning case).
++            if bw >= 14 and bh >= 14 and 0.55 * nw * nh <= bw * bh <= 1.8 * nw * nh:
++                nw = float(np.clip(0.8 * nw + 0.2 * bw, 14.0, 3.0 * self.wh0[0]))
++                nh = float(np.clip(0.8 * nh + 0.2 * bh, 14.0, 3.0 * self.wh0[1]))
++                nw, nh = self._fit_track_box(nw, nh, (W_f, H_f))
+                 nx, ny, nw, nh = clamp_bbox(0.85 * nx + 0.15 * (ix1 + bx), 0.85 * ny + 0.15 * (iy1 + by), nw, nh, W_f, H_f)
+ 
+         grip_score = grip_hit[2] if grip_hit is not None else 0.0
+@@ -586,10 +663,16 @@ class CustomObjectModel:
+         ))
+ 
+         if rigidity == "deformable":
+-            good_lock = (best_psr >= 4.2) or (patch_sc >= 0.60 and fg_prob >= 0.40) or (fg_prob >= 0.58 and shape_sim >= 0.45)
++            # A deformable target may fold, so PSR alone is not enough evidence: t1 slid from the
++            # ceramic donut (col 0.59) onto bare table (col 0.32) at psr 7.2 and kept LOCKED.
++            good_lock = (
++                (best_psr >= 4.2 and fg_prob >= 0.42)
++                or (patch_sc >= 0.60 and fg_prob >= 0.40)
++                or (fg_prob >= 0.58 and shape_sim >= 0.45)
++            )
+         else:
+             good_lock = (
+-                (best_psr >= 4.2)
++                (best_psr >= 4.2 and fg_prob >= 0.38)  # PSR alone let t1 park on bare table (col 0.32)
+                 or (grip_score >= 0.56 and best_psr >= 2.2)
+                 or (best_psr >= 3.2 and patch_sc >= 0.80 and fg_prob >= 0.35)
+                 or (best_psr >= 2.6 and patch_sc >= 0.75 and fg_prob >= 0.60)
+@@ -667,6 +750,8 @@ class CustomObjectModel:
+             distractors=[t.bbox for t in self.distractors.tracks],
+             mover_bbox=self.causal_mover.bbox if self.causal_mover.active else None,
+             mover_active=self.causal_mover.active,
++            miss=int(self.miss),
++            coasting=self.miss > 0,
+         )
+ 
+     def _snapshot_locked(self) -> dict | None:
+@@ -691,6 +776,11 @@ class CustomObjectModel:
+         with self._lock:
+             return self._snapshot_locked()
+ 
++    def bbox_snapshot(self) -> tuple[float, float, float, float] | None:
++        """Thread-safe bbox read (the ACP trigger runs on the capture thread while update() mutates it)."""
++        with self._lock:
++            return tuple(self.bbox) if self.active else None
++
+     def _template_proposals(self, small_bgr: np.ndarray, tpl_bgr: np.ndarray | None, scale: float, wh0: tuple[float, float]) -> list[tuple[float, float, float, float]]:
+         """Multi-scale Edge+Gray template matching for achromatic/reflective targets."""
+         if tpl_bgr is None:
+@@ -886,7 +976,10 @@ class CustomObjectModel:
+             bx, by, bw, bh = cb
+             inter = max(0.0, min(ax + aw, bx + bw) - max(ax, bx)) * max(0.0, min(ay + ah, by + bh) - max(ay, by))
+             iou = inter / max(1e-6, aw * ah + bw * bh - inter)
+-            accept = (self.miss > 0) or (iou < 0.35 and cand["psr"] >= 5.0 and cand["score"] > self.last_score + score_margin)
++            # A coasting lock may be rescued, but only by a candidate that is itself strong;
++            # otherwise a weak background hit silently hijacks a healthy track.
++            rescued = self.miss > 0 and cand["psr"] >= 4.2 and cand["score"] >= self.last_score - 0.10
++            accept = rescued or (iou < 0.35 and cand["psr"] >= 5.0 and cand["score"] > self.last_score + score_margin)
+             if not accept:
+                 return False
+             self.bbox = list(cb)
+diff --git a/recorder.py b/recorder.py
+index d2c3427..eadba25 100644
+--- a/recorder.py
++++ b/recorder.py
+@@ -77,6 +77,7 @@ class TestRecorder:
+                     "shp": round(res.shape_sim, 3),
+                     "guess": res.shape_guess,
+                     "static": res.is_stationary,
++                    "coast": bool(getattr(res, "coasting", False)),
+                 })
+             self.log_f.write(json.dumps(rec) + "\n")
+         self.frame_idx += 1
+diff --git a/replay.py b/replay.py
+new file mode 100644
+index 0000000..750ff7a
+--- /dev/null
++++ b/replay.py
+@@ -0,0 +1,138 @@
++"""Offline replay + regression metrics for recorded sessions (`recordings/t*.jsonl` + `.mp4`).
++
++Single-in/single-out pipeline is driven frame-by-frame from the video; the ROI is taken
++from the first LOCKED frame of the matching telemetry file. No camera / GUI / ACP needed.
++
++    python3 replay.py                       # all recordings, summary table
++    python3 replay.py t8 test_20261213_190937 --verbose
++"""
++import argparse
++import glob
++import json
++import os
++import statistics as st
++import sys
++
++import cv2
++import numpy as np
++
++from camera import VisionPipeline
++
++PKG_DIR = os.path.dirname(os.path.abspath(__file__))
++REC_DIR = os.path.join(PKG_DIR, "recordings")
++
++
++def _load_telemetry(jsonl: str) -> list[dict]:
++    with open(jsonl) as f:
++        return [json.loads(line) for line in f if line.strip()]
++
++
++def _first_lock(rows: list[dict]) -> int:
++    for r in rows:
++        if r["state"] == "LOCKED" and r.get("bbox"):
++            return r["f"]
++    return -1
++
++
++def replay(tag: str, use_acp: bool = False) -> dict | None:
++    mp4 = os.path.join(REC_DIR, f"{tag}.mp4")
++    jsonl = os.path.join(REC_DIR, f"{tag}.jsonl")
++    if not (os.path.exists(mp4) and os.path.exists(jsonl)):
++        print(f"[skip] {tag}: missing video/telemetry", file=sys.stderr)
++        return None
++    rows = _load_telemetry(jsonl)
++    start_f = _first_lock(rows)
++    if start_f < 0:
++        print(f"[skip] {tag}: no LOCKED frame in telemetry", file=sys.stderr)
++        return None
++
++    cap = cv2.VideoCapture(mp4)
++    pipe = VisionPipeline(use_acp=use_acp, bg_redetect_interval_s=1e9)  # bg worker is wall-clock; keep replay deterministic
++    out = {"tag": tag, "frames": 0, "locked": 0, "searching": 0, "stray": 0,
++           "psr": [], "pat": [], "col": [], "shp": [],
++           "jump_px": 0, "aspect_drift": [], "area_ratio": [], "offframe": 0, "ref_dev": []}
++    prev_c = None
++    try:
++        f_idx = -1
++        wh0 = None
++        while True:
++            ok, frame = cap.read()
++            if not ok:
++                break
++            f_idx += 1
++            if f_idx < start_f:
++                continue
++            if f_idx == start_f:
++                x, y, w, h = rows[f_idx]["bbox"]
++                pipe.select_roi(frame, (x, y, w, h))
++                wh0 = (pipe.model.bbox[2], pipe.model.bbox[3])
++                prev_c = (x + w * 0.5, y + h * 0.5)
++                continue
++            dt = float(np.clip(rows[f_idx]["t"] - rows[f_idx - 1]["t"], 1e-3, 0.25))
++            res = pipe.process_frame(frame, dt=dt)
++            out["frames"] += 1
++            if res is None:
++                out["stray"] += 1
++                prev_c = None
++                continue
++            if pipe.state != "LOCKED":
++                out["searching"] += 1
++            else:
++                out["locked"] += 1
++            bx, by, bw, bh = res.bbox
++            if bx < 0 or by < 0 or bx + bw > frame.shape[1] or by + bh > frame.shape[0]:
++                out["offframe"] += 1
++            out["psr"].append(res.psr)
++            out["pat"].append(res.patch_score)
++            out["col"].append(res.color_score)
++            out["shp"].append(res.shape_sim)
++            out["aspect_drift"].append(abs(np.log(max(1e-3, (bw / bh) / (wh0[0] / wh0[1])))))
++            out["area_ratio"].append((bw * bh) / max(1.0, wh0[0] * wh0[1]))
++            c = (bx + bw * 0.5, by + bh * 0.5)
++            if prev_c is not None and np.hypot(c[0] - prev_c[0], c[1] - prev_c[1]) > 25.0:
++                out["jump_px"] += 1
++            prev_c = c
++            ref = rows[f_idx].get("bbox")
++            if ref and pipe.state == "LOCKED":
++                out["ref_dev"].append(float(np.hypot(c[0] - (ref[0] + ref[2] * 0.5), c[1] - (ref[1] + ref[3] * 0.5))))
++    finally:
++        cap.release()
++        pipe.close()
++    return out
++
++
++def summarize(o: dict) -> str:
++    n = max(1, o["frames"])
++    med = lambda k: st.median(o[k]) if o[k] else float("nan")
++    return (
++        f"{o['tag']:24s} lock={100.0 * o['locked'] / n:5.1f}% search={100.0 * o['searching'] / n:5.1f}% "
++        f"stray={o['stray']:3d} offframe={o['offframe']:3d} jump={o['jump_px']:3d} "
++        f"psr={med('psr'):5.2f} pat={med('pat'):.2f} shp={med('shp'):.2f} "
++        f"asp_drift={med('aspect_drift'):.2f}/{max(o['aspect_drift'] or [0]):.2f} "
++        f"area={med('area_ratio'):.2f}/{max(o['area_ratio'] or [0]):.2f} refdev={med('ref_dev'):5.1f}px"
++    )
++
++
++def main():
++    ap = argparse.ArgumentParser()
++    ap.add_argument("tags", nargs="*", help="recording tags (default: all in recordings/)")
++    ap.add_argument("--json", action="store_true", help="emit machine-readable JSON only")
++    args = ap.parse_args()
++    tags = args.tags or sorted(os.path.splitext(os.path.basename(p))[0] for p in glob.glob(os.path.join(REC_DIR, "*.jsonl")))
++    results = [r for r in (replay(t) for t in tags) if r]
++    if args.json:
++        print(json.dumps(results, indent=1))
++        return
++    for r in results:
++        print(summarize(r))
++    agg = {k: st.median([x for r in results for x in r[k]]) if any(r[k] for r in results) else float("nan")
++           for k in ("psr", "pat", "aspect_drift")}
++    tot = sum(r["frames"] for r in results)
++    print("-" * 120)
++    print(f"TOTAL lock={100.0 * sum(r['locked'] for r in results) / max(1, tot):.1f}% "
++          f"jumps={sum(r['jump_px'] for r in results)} offframe={sum(r['offframe'] for r in results)} "
++          f"med_psr={agg['psr']:.2f} med_pat={agg['pat']:.2f} med_asp={agg['aspect_drift']:.2f}")
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/test_camera.py b/test_camera.py
+index 1cf3e3a..284213b 100644
+--- a/test_camera.py
++++ b/test_camera.py
+@@ -687,6 +687,141 @@ class TestV2SelfLearningVision(unittest.TestCase):
+         self.assertGreaterEqual(len(sg.bank), 2)
+         self.assertTrue(np.allclose(sg.bank[0], anchor0))
+ 
++    def test_tracked_box_never_collapses_to_sliver(self):
++        """Reproduces test_20261213_184812 f892+: 35x164 bottle box collapsed to a 12x57 sliver
++        (0.12x area) and still reported LOCKED at psr 3.0-3.7, pat 0.96."""
++        H, W = 480, 640
++        bg = np.full((H, W, 3), (222, 226, 228), dtype=np.uint8)
++        bottle = np.full((164, 36, 3), (150, 152, 155), dtype=np.uint8)
++        cv2.rectangle(bottle, (2, 4), (20, 40), (95, 97, 100), -1)
++        cv2.line(bottle, (16, 10), (16, 158), (245, 245, 248), 3)
++
++        m = CustomObjectModel()
++        f0 = bg.copy()
++        f0[150:314, 300:336] = bottle
++        m.learn_from_roi(f0, (298, 148, 40, 168), "bottle")
++        w0, h0 = m.wh0
++        g_prev = cv2.cvtColor(f0, cv2.COLOR_BGR2GRAY)
++
++        for i in range(1, 12):
++            fi = bg.copy()
++            nx, ny = 300 + i * 6, 150 + i * 3
++            # Hand progressively covers the lower half: only the bottle shoulder/neck is left
++            fi[ny : ny + 164, nx : nx + 36] = bottle
++            cv2.rectangle(fi, (nx - 20, ny + 60), (nx + 56, ny + 200), (135, 165, 225), -1)
++            gi = cv2.cvtColor(fi, cv2.COLOR_BGR2GRAY)
++            res = m.update(g_prev, gi, fi, dt=0.033)
++            g_prev = gi
++            if res is not None and not res.coasting:
++                bw, bh = res.bbox[2], res.bbox[3]
++                self.assertGreaterEqual(bw * bh, 0.30 * w0 * h0 - 1.0)
++                self.assertGreaterEqual(bw, 0.42 * w0)
++                self.assertGreaterEqual(bh, 0.42 * h0)
++
++    def test_tracked_box_never_balloons(self):
++        """Reproduces t1 f413 / t10 f776: box grew to 21x area (whole frame) at psr~5, pat~0.97."""
++        H, W = 480, 640
++        bg = np.full((H, W, 3), (225, 228, 230), dtype=np.uint8)
++        bg[60:240, 60:300] = (40, 45, 50)  # large dark textured background block
++        obj = np.full((90, 48, 3), (200, 205, 210), dtype=np.uint8)
++        cv2.rectangle(obj, (6, 6), (40, 84), (120, 125, 130), 2)
++
++        pipe = VisionPipeline(use_acp=False)
++        try:
++            f0 = bg.copy()
++            f0[300:390, 380:428] = obj
++            pipe.select_roi(f0, (378, 298, 52, 94))
++            w0, h0 = pipe.model.wh0
++            for i in range(1, 25):
++                fi = bg.copy()
++                nx, ny = 380 + int(2 * np.sin(i / 3.0) * 10), 300 + i
++                fi[ny : ny + 90, nx : nx + 48] = obj
++                res = pipe.process_frame(fi, dt=0.066)
++                if res is not None:
++                    bw, bh = res.bbox[2], res.bbox[3]
++                    self.assertLessEqual(bw * bh, 2.25 * 2.25 * w0 * h0)
++                    self.assertLessEqual(abs(np.log((bw / bh) / (w0 / h0))), np.log(1.75))
++        finally:
++            pipe.close()
++
++    def test_no_border_lock_after_target_leaves_frame(self):
++        """Reproduces test_20261213_184812 f893-897: box ran off the top/right frame edge
++        (mirrored border is a synthetic edge) and was reported at y=-36."""
++        H, W = 360, 480
++        bg = np.full((H, W, 3), (228, 230, 232), dtype=np.uint8)
++        obj = np.full((80, 60, 3), (60, 70, 160), dtype=np.uint8)
++        cv2.line(obj, (8, 30), (52, 30), (240, 240, 245), 4)
++
++        pipe = VisionPipeline(use_acp=False)
++        try:
++            f0 = bg.copy()
++            f0[200:280, 300:360] = obj
++            pipe.select_roi(f0, (298, 198, 64, 84))
++            # Slide the target off the right edge, then keep it absent
++            for i in range(1, 14):
++                fi = bg.copy()
++                nx = 300 + i * 14
++                if nx < W:
++                    fi[200:280, nx : min(W, nx + 60)] = obj[:, : max(1, min(60, W - nx))]
++                res = pipe.process_frame(fi, dt=0.033)
++                if res is not None:
++                    x, y, w, h = res.bbox
++                    self.assertGreaterEqual(x, -0.5)
++                    self.assertGreaterEqual(y, -0.5)
++                    self.assertLessEqual(x + w, W + 0.5)
++                    self.assertLessEqual(y + h, H + 0.5)
++            # Target now fully absent: the lock must drop instead of parking on the border strip
++            for _ in range(10):
++                res = pipe.process_frame(bg.copy(), dt=0.033)
++                if res is not None:
++                    x, y, w, h = res.bbox
++                    self.assertGreaterEqual(x, -0.5)
++                    self.assertLessEqual(x + w, W + 0.5)
++            self.assertEqual(pipe.state, "SEARCHING")
++            self.assertIsNone(pipe.process_frame(bg.copy(), dt=0.033))
++        finally:
++            pipe.close()
++
++    def test_patch_score_drops_when_most_patches_missing(self):
++        """Mean-of-matched-patches scoring let a 1/9-patch match look like 0.95."""
++        H, W = 240, 320
++        roi = _striped_cloth_patch(60, 60)
++        gray_roi = cv2.cvtColor(roi, cv2.COLOR_BGR2GRAY)
++        _, chroma_roi = degraded_color_bins(roi)
++        pg = DeformablePatchGrid()
++        pg.init(roi, gray_roi, chroma_roi, np.ones(gray_roi.shape, dtype=np.uint8))
++        self.assertGreaterEqual(len(pg.patches), 6)
++
++        # Background where only a small 20x20 fragment of the pattern exists
++        scene = np.full((H, W, 3), 195, dtype=np.uint8)
++        scene[100:120, 150:170] = roi[20:40, 20:40]
++        gray_s = cv2.cvtColor(scene, cv2.COLOR_BGR2GRAY)
++        _, chroma_s = degraded_color_bins(scene)
++        _, _, score, _ = pg.track(gray_s, chroma_s, 160.0, 110.0, 60.0, 60.0, (60.0, 60.0))
++        self.assertLess(score, 0.70)
++
++    def test_coasting_flag_on_occlusion(self):
++        """Coasting frames must be flagged so 6D-pose consumers never trust a held box."""
++        H, W = 300, 400
++        bg = np.full((H, W, 3), 205, dtype=np.uint8)
++        patch = _striped_cloth_patch(56, 56)
++        m = CustomObjectModel()
++        f0 = bg.copy()
++        f0[120:176, 150:206] = patch
++        m.learn_from_roi(f0, (148, 118, 60, 60), "obj")
++        g_prev = cv2.cvtColor(f0, cv2.COLOR_BGR2GRAY)
++        g_bg = cv2.cvtColor(bg, cv2.COLOR_BGR2GRAY)
++        for _ in range(3):
++            res = m.update(g_prev, g_bg, bg, dt=0.033)
++            g_prev = g_bg
++        self.assertIsNotNone(res)
++        self.assertTrue(res.coasting)
++        self.assertGreaterEqual(res.miss, 1)
++        res2 = m.update(g_bg, cv2.cvtColor(f0, cv2.COLOR_BGR2GRAY), f0, dt=0.033)
++        self.assertIsNotNone(res2)
++        self.assertFalse(res2.coasting)
++        self.assertEqual(res2.miss, 0)
++
+ 
+ if __name__ == "__main__":
+     unittest.main()
+-- 
+2.43.0
+

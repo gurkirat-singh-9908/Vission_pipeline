@@ -76,6 +76,10 @@ class TestRecorder:
                     "pat": round(res.patch_score, 3),
                     "shp": round(res.shape_sim, 3),
                     "guess": res.shape_guess,
+                    "comp": getattr(res, "color_composition", {}),
+                    "abandoned": getattr(res, "abandoned_colors", []),
+                    "bf": round(float(getattr(res, "bf_score", 1.0)), 3),
+                    "rel": round(float(getattr(res, "rel_score", 1.0)), 3),
                     "static": res.is_stationary,
                     "coast": bool(getattr(res, "coasting", False)),
                 })
