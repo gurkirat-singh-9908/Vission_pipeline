@@ -1,0 +1,13 @@
+# Python 3.11 (64-bit, Linux). Create venv: python3.11 -m venv .venv
+numpy>=1.26,<3
+scipy>=1.11
+opencv-python==4.14.0.94
+torch>=2.5.1
+torchvision
+pyyaml
+tqdm
+pytest
+# SAM 2 (install separately, after torch):
+#   pip install git+https://github.com/facebookresearch/sam2.git
+# Checkpoint: sam2.1_hiera_tiny.pt (CPU friendly)
+# After a working install run: pip freeze > requirements.lock  (this is the real lock)

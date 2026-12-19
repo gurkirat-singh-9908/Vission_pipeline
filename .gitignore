@@ -5,3 +5,6 @@ __pycache__/
 .venv/
 recordings/_unit_test_rec/
 profiles/_tmp*
+cache/
+output/
+checkpoints/

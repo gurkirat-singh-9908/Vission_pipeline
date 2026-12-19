@@ -1,0 +1,112 @@
+# Phase 1 offline single-object tracking configuration.
+# Every threshold used by src/ lives here.
+
+paths:
+  video: data.webm
+  output_dir: output
+  annotated_video: output/annotated.mp4
+  track_csv: output/track.csv
+  auditor_results: output/auditor.jsonl
+  cache_frames_dir: cache/frames
+  sam2_checkpoint: checkpoints/sam2.1_hiera_tiny.pt
+  sam2_config: configs/sam2.1/sam2.1_hiera_t.yaml
+
+target_model:
+  hue_bins: 30
+  sat_bins: 32
+  val_bins: 16
+  hue_weight: 0.50
+  sat_weight: 0.40
+  val_weight: 0.10
+  min_sat: 30
+  min_val: 25
+  max_val: 245
+  max_views: 8
+  view_diff_threshold: 0.18
+  template_size: 48
+  hist_score_weight: 0.65
+  template_score_weight: 0.35
+  size_ema_alpha: 0.08
+  update_min_score: 0.60
+
+measurement:
+  roi_scale: 2.2
+  roi_scale_coasting: 2.6
+  min_roi_size: 64
+  backproj_threshold: 25
+  morph_kernel: 5
+  min_area_ratio: 0.25
+  max_area_ratio: 3.2
+  min_aspect_ratio: 0.35
+  max_aspect_ratio: 2.85
+  use_camshift: true
+  max_mahalanobis_dist: 4.2
+  max_pixel_dist_factor: 1.35
+  min_pixel_dist: 40.0
+  dist_penalty_weight: 0.08
+  structure_score_weight: 0.25
+  min_appearance_score: 0.35
+  relock_min_appearance_score: 0.50
+  lost_max_candidates: 8
+  full_scene_min_interval: 25
+  full_scene_max_interval: 60
+  full_scene_min_score: 0.58
+  full_scene_switch_margin: 0.12
+  full_scene_confirm_hits: 2
+  occlusion_score_drop_ratio: 0.65
+  occlusion_min_area_ratio: 0.45
+  occlusion_max_area_ratio: 1.90
+  occlusion_min_structure: 0.35
+
+kalman:
+  process_noise_pos: 1.0
+  process_noise_size: 0.25
+  process_noise_vel: 4.0
+  measurement_noise_pos: 4.0
+  measurement_noise_size: 9.0
+  init_error_cov: 10.0
+  max_coast_frames: 45
+  relock_confirm_frames: 5
+  velocity_damping: 0.90
+  coasting_velocity_damping: 0.96
+  occlusion_meas_noise_scale: 16.0
+  low_conf_meas_noise_max: 25.0
+
+auditor:
+  enabled: true
+  audit_every: 180
+  frame_stride: 60
+  sam_image_size: 512
+  max_side: 512
+  disagree_streak_limit: 2
+  agree_iou_threshold: 0.35
+  agree_center_dist_factor: 0.75
+  agree_min_center_px: 35.0
+  min_mask_score: 0.0
+  min_mask_area_px: 16
+  jpeg_quality: 75
+  async_loading_frames: true
+  offload_video_to_cpu: true
+  offload_state_to_cpu: true
+  poll_timeout_s: 0.001
+
+acp:
+  enabled: true
+  refresh_s: 12.0
+  closeup_cooldown_s: 4.0
+  closeup_area_ratio: 1.85
+  model_id: gemini-4-hydrogen-low
+
+viz:
+  show_hud: true
+  show_mask: false
+  show_roi: false
+  show_prediction: false
+  output_codec: mp4v
+  window_name: "Phase1 Tracker"
+  window_scale: 2.5
+  target_height: 720
+
+metrics:
+  fps_window: 60
+  log_level: INFO
